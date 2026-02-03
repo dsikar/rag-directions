@@ -1,0 +1,2341 @@
+iclr_2026_papers:
+- paper_type: ICLR_2026
+  title: 'AtlasKV: Augmenting LLMs with Billion-Scale Knowledge Graphs in 20GB VRAM'
+  paperId: b0f9963c8a274e8a3b44e3ca51547e9368ee8343
+  year: 2025
+  abstract: Retrieval-augmented generation (RAG) has shown some success in augmenting
+    large language models (LLMs) with external knowledge. However, as a non-parametric
+    knowledge integration paradigm for LLMs, RAG methods heavily rely on external
+    retrieval modules and the retrieved textual context prior. Especially for very
+    large scale knowledge augmentation, they would introduce substantial inference
+    latency due to expensive searches and much longer relevant context. In this paper,
+    we propose a parametric knowledge integration method, called \textbf{AtlasKV},
+    a scalable, effective, and general way to augment LLMs with billion-scale knowledge
+    graphs (KGs) (e.g. 1B triples) using very little GPU memory cost (e.g. less than
+    20GB VRAM). In AtlasKV, we introduce KG2KV and HiKVP to integrate KG triples into
+    LLMs at scale with sub-linear time and memory complexity. It maintains strong
+    knowledge grounding and generalization performance using the LLMs'inherent attention
+    mechanism, and requires no external retrievers, long context priors, or retraining
+    when adapting to new knowledge.
+  reference_count: 55
+  references:
+  - paper_type: REFERENCED
+    title: 'LeanRAG: Knowledge-Graph-Based Generation with Semantic Aggregation and
+      Hierarchical Retrieval'
+    paperId: e30c2fee3befe8b1b2dff1e1d84020d82758071d
+    year: 2025
+    abstract: 'Retrieval-Augmented Generation (RAG) plays a crucial role in grounding
+      Large Language Models by leveraging external knowledge, whereas the effectiveness
+      is often compromised by the retrieval of contextually flawed or incomplete information.
+      To address this, knowledge graph-based RAG methods have evolved towards hierarchical
+      structures, organizing knowledge into multi-level summaries. However, these
+      approaches still suffer from two critical, unaddressed challenges: high-level
+      conceptual summaries exist as disconnected ``semantic islands'''', lacking the
+      explicit relations needed for cross-community reasoning; and the retrieval process
+      itself remains structurally unaware, often degenerating into an inefficient
+      flat search that fails to exploit the graph''s rich topology. To overcome these
+      limitations, we introduce LeanRAG, a framework that features a deeply collaborative
+      design combining knowledge aggregation and retrieval strategies. LeanRAG first
+      employs a novel semantic aggregation algorithm that forms entity clusters and
+      constructs new explicit relations among aggregation-level summaries, creating
+      a fully navigable semantic network. Then, a bottom-up, structure-guided retrieval
+      strategy anchors queries to the most relevant fine-grained entities and then
+      systematically traverses the graph''s semantic pathways to gather concise yet
+      contextually comprehensive evidence sets. The LeanRAG can mitigate the substantial
+      overhead associated with path retrieval on graphs and minimizes redundant information
+      retrieval. Extensive experiments on four challenging QA benchmarks with different
+      domains demonstrate that LeanRAG significantly outperforming existing methods
+      in response quality while reducing 46\% retrieval redundancy. Code is available
+      at: https://github.com/RaZzzyz/LeanRAG'
+  - paper_type: REFERENCED
+    title: 'Memory Decoder: A Pretrained, Plug-and-Play Memory for Large Language
+      Models'
+    paperId: 78ee2f9ecf1774d1777e54a3b86e1ac94ade06c7
+    year: 2025
+    abstract: 'Large Language Models (LLMs) have shown strong abilities in general
+      language tasks, yet adapting them to specific domains remains a challenge. Current
+      method like Domain Adaptive Pretraining (DAPT) requires costly full-parameter
+      training and suffers from catastrophic forgetting. Meanwhile, Retrieval-Augmented
+      Generation (RAG) introduces substantial inference latency due to expensive nearest-neighbor
+      searches and longer context. This paper introduces Memory Decoder, a plug-and-play
+      pretrained memory that enables efficient domain adaptation without changing
+      the original model''s parameters. Memory Decoder employs a small transformer
+      decoder that learns to imitate the behavior of an external non-parametric retriever.
+      Once trained, Memory Decoder can be seamlessly integrated with any pretrained
+      language model that shares the same tokenizer, requiring no model-specific modifications.
+      Experimental results demonstrate that Memory Decoder enables effective adaptation
+      of various Qwen and Llama models to three distinct specialized domains: biomedicine,
+      finance, and law, reducing perplexity by an average of 6.17 points. Overall,
+      Memory Decoder introduces a novel paradigm centered on a specially pretrained
+      memory component designed for domain-specific adaptation. This memory architecture
+      can be integrated in a plug-and-play manner, consistently enhancing performance
+      across multiple models within the target domain.'
+  - paper_type: REFERENCED
+    title: GRAIL:Learning to Interact with Large Knowledge Graphs for Retrieval Augmented
+      Reasoning
+    paperId: 0859b3bfc28a8dcce29648bacb369dc0957d37dc
+    year: 2025
+    abstract: 'Large Language Models (LLMs) integrated with Retrieval-Augmented Generation
+      (RAG) techniques have exhibited remarkable performance across a wide range of
+      domains. However, existing RAG approaches primarily operate on unstructured
+      data and demonstrate limited capability in handling structured knowledge such
+      as knowledge graphs. Meanwhile, current graph retrieval methods fundamentally
+      struggle to capture holistic graph structures while simultaneously facing precision
+      control challenges that manifest as either critical information gaps or excessive
+      redundant connections, collectively undermining reasoning performance. To address
+      this challenge, we propose GRAIL: Graph-Retrieval Augmented Interactive Learning,
+      a framework designed to interact with large-scale graphs for retrieval-augmented
+      reasoning. Specifically, GRAIL integrates LLM-guided random exploration with
+      path filtering to establish a data synthesis pipeline, where a fine-grained
+      reasoning trajectory is automatically generated for each task. Based on the
+      synthesized data, we then employ a two-stage training process to learn a policy
+      that dynamically decides the optimal actions at each reasoning step. The overall
+      objective of precision-conciseness balance in graph retrieval is decoupled into
+      fine-grained process-supervised rewards to enhance data efficiency and training
+      stability. In practical deployment, GRAIL adopts an interactive retrieval paradigm,
+      enabling the model to autonomously explore graph paths while dynamically balancing
+      retrieval breadth and precision. Extensive experiments have shown that GRAIL
+      achieves an average accuracy improvement of 21.01% and F1 improvement of 22.43%
+      on three knowledge graph question-answering datasets. Our source code and datasets
+      is available at https://github.com/Changgeww/GRAIL.'
+  - paper_type: REFERENCED
+    title: 'Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation
+      Models'
+    paperId: 41a8c615b8fefdddbb28e1c0a9edcaa446d15451
+    year: 2025
+    abstract: In this work, we introduce the Qwen3 Embedding series, a significant
+      advancement over its predecessor, the GTE-Qwen series, in text embedding and
+      reranking capabilities, built upon the Qwen3 foundation models. Leveraging the
+      Qwen3 LLMs' robust capabilities in multilingual text understanding and generation,
+      our innovative multi-stage training pipeline combines large-scale unsupervised
+      pre-training with supervised fine-tuning on high-quality datasets. Effective
+      model merging strategies further ensure the robustness and adaptability of the
+      Qwen3 Embedding series. During the training process, the Qwen3 LLMs serve not
+      only as backbone models but also play a crucial role in synthesizing high-quality,
+      rich, and diverse training data across multiple domains and languages, thus
+      enhancing the training pipeline. The Qwen3 Embedding series offers a spectrum
+      of model sizes (0.6B, 4B, 8B) for both embedding and reranking tasks, addressing
+      diverse deployment scenarios where users can optimize for either efficiency
+      or effectiveness. Empirical evaluations demonstrate that the Qwen3 Embedding
+      series achieves state-of-the-art results across diverse benchmarks. Notably,
+      it excels on the multilingual evaluation benchmark MTEB for text embedding,
+      as well as in various retrieval tasks, including code retrieval, cross-lingual
+      retrieval and multilingual retrieval. To facilitate reproducibility and promote
+      community-driven research and development, the Qwen3 Embedding models are publicly
+      available under the Apache 2.0 license.
+  - paper_type: REFERENCED
+    title: How much do language models memorize?
+    paperId: 92c7e90d006c59e20f8ba093fd04189563dc474f
+    year: 2025
+    abstract: 'We propose a new method for estimating how much a model knows about
+      a datapoint and use it to measure the capacity of modern language models. Prior
+      studies of language model memorization have struggled to disentangle memorization
+      from generalization. We formally separate memorization into two components:
+      unintended memorization, the information a model contains about a specific dataset,
+      and generalization, the information a model contains about the true data-generation
+      process. When we completely eliminate generalization, we can compute the total
+      memorization, which provides an estimate of model capacity: our measurements
+      estimate that GPT-style models have a capacity of approximately 3.6 bits per
+      parameter. We train language models on datasets of increasing size and observe
+      that models memorize until their capacity fills, at which point"grokking"begins,
+      and unintended memorization decreases as models begin to generalize. We train
+      hundreds of transformer language models ranging from $500K$ to $1.5B$ parameters
+      and produce a series of scaling laws relating model capacity and data size to
+      membership inference.'
+  - paper_type: REFERENCED
+    title: 'AutoSchemaKG: Autonomous Knowledge Graph Construction through Dynamic
+      Schema Induction from Web-Scale Corpora'
+    paperId: 7d03ca6b5062f11d7992f5fb77a6c81a9dbd3029
+    year: 2025
+    abstract: We present AutoSchemaKG, a framework for fully autonomous knowledge
+      graph construction that eliminates the need for predefined schemas. Our system
+      leverages large language models to simultaneously extract knowledge triples
+      and induce comprehensive schemas directly from text, modeling both entities
+      and events while employing conceptualization to organize instances into semantic
+      categories. Processing over 50 million documents, we construct ATLAS (Automated
+      Triple Linking And Schema induction), a family of knowledge graphs with 900+
+      million nodes and 5.9 billion edges. This approach outperforms state-of-the-art
+      baselines on multi-hop QA tasks and enhances LLM factuality. Notably, our schema
+      induction achieves 92\% semantic alignment with human-crafted schemas with zero
+      manual intervention, demonstrating that billion-scale knowledge graphs with
+      dynamically induced schemas can effectively complement parametric knowledge
+      in large language models.
+  - paper_type: REFERENCED
+    title: 'Reason-Align-Respond: Aligning LLM Reasoning with Knowledge Graphs for
+      KGQA'
+    paperId: d404ac948ab82b7e38f9fe673ec930a67aa2b6a8
+    year: 2025
+    abstract: 'LLMs have demonstrated remarkable capabilities in complex reasoning
+      tasks, yet they often suffer from hallucinations and lack reliable factual grounding.
+      Meanwhile, knowledge graphs (KGs) provide structured factual knowledge but lack
+      the flexible reasoning abilities of LLMs. In this paper, we present Reason-Align-Respond
+      (RAR), a novel framework that systematically integrates LLM reasoning with knowledge
+      graphs for KGQA. Our approach consists of three key components: a Reasoner that
+      generates human-like reasoning chains, an Aligner that maps these chains to
+      valid KG paths, and a Responser that synthesizes the final answer. We formulate
+      this process as a probabilistic model and optimize it using the Expectation-Maximization
+      algorithm, which iteratively refines the reasoning chains and knowledge paths.
+      Extensive experiments on multiple benchmarks demonstrate the effectiveness of
+      RAR, achieving state-of-the-art performance with Hit@1 scores of 93.3% and 91.0%
+      on WebQSP and CWQ respectively. Human evaluation confirms that RAR generates
+      high-quality, interpretable reasoning chains well-aligned with KG paths. Furthermore,
+      RAR exhibits strong zero-shot generalization capabilities and maintains computational
+      efficiency during inference.'
+  - paper_type: REFERENCED
+    title: Retrieval-Augmented Generation with Hierarchical Knowledge
+    paperId: d00b9b7a22fa0f90a80bcdbd16f03d6a5f6017ba
+    year: 2025
+    abstract: Graph-based Retrieval-Augmented Generation (RAG) methods have significantly
+      enhanced the performance of large language models (LLMs) in domain-specific
+      tasks. However, existing RAG methods do not adequately utilize the naturally
+      inherent hierarchical knowledge in human cognition, which limits the capabilities
+      of RAG systems. In this paper, we introduce a new RAG approach, called HiRAG,
+      which utilizes hierarchical knowledge to enhance the semantic understanding
+      and structure capturing capabilities of RAG systems in the indexing and retrieval
+      processes. Our extensive experiments demonstrate that HiRAG achieves significant
+      performance improvements over the state-of-the-art baseline methods.
+  - paper_type: REFERENCED
+    title: 'KGGen: Extracting Knowledge Graphs from Plain Text with Language Models'
+    paperId: 98def1a1f6a3eb10475c1c40164a1ebc02c5502a
+    year: 2025
+    abstract: 'Recent interest in building foundation models for KGs has highlighted
+      a fundamental challenge: knowledge-graph data is relatively scarce. The best-known
+      KGs are primarily human-labeled, created by pattern-matching, or extracted using
+      early NLP techniques. While human-generated KGs are in short supply, automatically
+      extracted KGs are of questionable quality. We present a solution to this data
+      scarcity problem in the form of a text-to-KG generator (KGGen), a package that
+      uses language models to create high-quality graphs from plaintext. Unlike other
+      KG extractors, KGGen clusters related entities to reduce sparsity in extracted
+      KGs. KGGen is available as a Python library (\texttt{pip install kg-gen}), making
+      it accessible to everyone. Along with KGGen, we release the first benchmark,
+      Measure of of Information in Nodes and Edges (MINE), that tests an extractor''s
+      ability to produce a useful KG from plain text. We benchmark our new tool against
+      existing extractors and demonstrate far superior performance.'
+  - paper_type: REFERENCED
+    title: 'SiReRAG: Indexing Similar and Related Information for Multihop Reasoning'
+    paperId: bf8041729f716bc6d9b3d838b5efe5500a4e567b
+    year: 2024
+    abstract: Indexing is an important step towards strong performance in retrieval-augmented
+      generation (RAG) systems. However, existing methods organize data based on either
+      semantic similarity (similarity) or related information (relatedness), but do
+      not cover both perspectives comprehensively. Our analysis reveals that modeling
+      only one perspective results in insufficient knowledge synthesis, leading to
+      suboptimal performance on complex tasks requiring multihop reasoning. In this
+      paper, we propose SiReRAG, a novel RAG indexing approach that explicitly considers
+      both similar and related information. On the similarity side, we follow existing
+      work and explore some variances to construct a similarity tree based on recursive
+      summarization. On the relatedness side, SiReRAG extracts propositions and entities
+      from texts, groups propositions via shared entities, and generates recursive
+      summaries to construct a relatedness tree. We index and flatten both similarity
+      and relatedness trees into a unified retrieval pool. Our experiments demonstrate
+      that SiReRAG consistently outperforms state-of-the-art indexing methods on three
+      multihop datasets (MuSiQue, 2WikiMultiHopQA, and HotpotQA), with an average
+      1.9% improvement in F1 scores. As a reasonably efficient solution, SiReRAG enhances
+      existing reranking methods significantly, with up to 7.8% improvement in average
+      F1 scores. Our code is available at https://github.com/SalesforceAIResearch/SiReRAG
+      .
+  - paper_type: REFERENCED
+    title: Can LLMs be Good Graph Judge for Knowledge Graph Construction?
+    paperId: e4229dc38f25e40df92bb3d4ed96ca72a3bf7f89
+    year: 2024
+    abstract: 'In real-world scenarios, most of the data obtained from the information
+      retrieval (IR) system is unstructured. Converting natural language sentences
+      into structured Knowledge Graphs (KGs) remains a critical challenge. We identified
+      three limitations with respect to existing KG construction methods: (1) There
+      could be a large amount of noise in real-world documents, which could result
+      in extracting messy information. (2) Naive LLMs usually extract inaccurate knowledge
+      from some domain-specific documents. (3) Hallucination phenomenon cannot be
+      overlooked when directly using LLMs to construct KGs. In this paper, we propose
+      \textbf{GraphJudge}, a KG construction framework to address the aforementioned
+      challenges. In this framework, we designed an entity-centric strategy to eliminate
+      the noise information in the documents. And we fine-tuned a LLM as a graph judge
+      to finally enhance the quality of generated KGs. Experiments conducted on two
+      general and one domain-specific text-graph pair datasets demonstrate state-of-the-art
+      performance against various baseline methods with strong generalization abilities.
+      Our code is available at \href{https://github.com/hhy-huang/GraphJudge}{https://github.com/hhy-huang/GraphJudge}.'
+  - paper_type: REFERENCED
+    title: GPT-4o System Card
+    paperId: 7943ec4a67151a559b25cd34369e661c9a7924c8
+    year: 2024
+    abstract: GPT-4o is an autoregressive omni model that accepts as input any combination
+      of text, audio, image, and video, and generates any combination of text, audio,
+      and image outputs. It's trained end-to-end across text, vision, and audio, meaning
+      all inputs and outputs are processed by the same neural network. GPT-4o can
+      respond to audio inputs in as little as 232 milliseconds, with an average of
+      320 milliseconds, which is similar to human response time in conversation. It
+      matches GPT-4 Turbo performance on text in English and code, with significant
+      improvement on text in non-English languages, while also being much faster and
+      50\% cheaper in the API. GPT-4o is especially better at vision and audio understanding
+      compared to existing models. In line with our commitment to building AI safely
+      and consistent with our voluntary commitments to the White House, we are sharing
+      the GPT-4o System Card, which includes our Preparedness Framework evaluations.
+      In this System Card, we provide a detailed look at GPT-4o's capabilities, limitations,
+      and safety evaluations across multiple categories, focusing on speech-to-speech
+      while also evaluating text and image capabilities, and measures we've implemented
+      to ensure the model is safe and aligned. We also include third-party assessments
+      on dangerous capabilities, as well as discussion of potential societal impacts
+      of GPT-4o's text and vision capabilities.
+  - paper_type: REFERENCED
+    title: 'KBLaM: Knowledge Base augmented Language Model'
+    paperId: 8a4fda653f2e58471f21c79ae980ab0e3135f39e
+    year: 2024
+    abstract: In this paper, we propose Knowledge Base augmented Language Model (KBLaM),
+      a new method for augmenting Large Language Models (LLMs) with external knowledge.
+      KBLaM works with a knowledge base (KB) constructed from a corpus of documents,
+      transforming each piece of knowledge in the KB into continuous key-value vector
+      pairs via pre-trained sentence encoders with linear adapters and integrating
+      them into pre-trained LLMs via a specialized rectangular attention mechanism.
+      Unlike Retrieval-Augmented Generation, KBLaM eliminates external retrieval modules,
+      and unlike in-context learning, its computational overhead scales linearly with
+      KB size rather than quadratically. Our approach enables integrating a large
+      KB of more than 10K triples into an 8B pre-trained LLM of only 8K context window
+      on one single A100 80GB GPU and allows for dynamic updates without model fine-tuning
+      or retraining. Experiments demonstrate KBLaM's effectiveness in various tasks,
+      including question-answering and open-ended reasoning, while providing interpretable
+      insights into its use of the augmented knowledge. Code and datasets are available
+      at https://github.com/microsoft/KBLaM/
+  - paper_type: REFERENCED
+    title: 'LightRAG: Simple and Fast Retrieval-Augmented Generation'
+    paperId: 1ea143c34b9bc359780f79ba4d68dee68bcc1129
+    year: 2024
+    abstract: 'Retrieval-Augmented Generation (RAG) systems enhance large language
+      models (LLMs) by integrating external knowledge sources, enabling more accurate
+      and contextually relevant responses tailored to user needs. However, existing
+      RAG systems have significant limitations, including reliance on flat data representations
+      and inadequate contextual awareness, which can lead to fragmented answers that
+      fail to capture complex inter-dependencies. To address these challenges, we
+      propose LightRAG, which incorporates graph structures into text indexing and
+      retrieval processes. This innovative framework employs a dual-level retrieval
+      system that enhances comprehensive information retrieval from both low-level
+      and high-level knowledge discovery. Additionally, the integration of graph structures
+      with vector representations facilitates efficient retrieval of related entities
+      and their relationships, significantly improving response times while maintaining
+      contextual relevance. This capability is further enhanced by an incremental
+      update algorithm that ensures the timely integration of new data, allowing the
+      system to remain effective and responsive in rapidly changing data environments.
+      Extensive experimental validation demonstrates considerable improvements in
+      retrieval accuracy and efficiency compared to existing approaches. We have made
+      our LightRAG open-source and available at the link: https://github.com/HKUDS/LightRAG'
+  - paper_type: REFERENCED
+    title: The Llama 3 Herd of Models
+    paperId: 40e8af970329135ec95057d73e239dab805ad128
+    year: 2024
+    abstract: Modern artificial intelligence (AI) systems are powered by foundation
+      models. This paper presents a new set of foundation models, called Llama 3.
+      It is a herd of language models that natively support multilinguality, coding,
+      reasoning, and tool usage. Our largest model is a dense Transformer with 405B
+      parameters and a context window of up to 128K tokens. This paper presents an
+      extensive empirical evaluation of Llama 3. We find that Llama 3 delivers comparable
+      quality to leading language models such as GPT-4 on a plethora of tasks. We
+      publicly release Llama 3, including pre-trained and post-trained versions of
+      the 405B parameter language model and our Llama Guard 3 model for input and
+      output safety. The paper also presents the results of experiments in which we
+      integrate image, video, and speech capabilities into Llama 3 via a compositional
+      approach. We observe this approach performs competitively with the state-of-the-art
+      on image, video, and speech recognition tasks. The resulting models are not
+      yet being broadly released as they are still under development.
+  - paper_type: REFERENCED
+    title: Knowledge Graph-Enhanced Large Language Models via Path Selection
+    paperId: 3dea23e10eeff848f7352b17bbc1fdce38112acc
+    year: 2024
+    abstract: Large Language Models (LLMs) have shown unprecedented performance in
+      various real-world applications. However, they are known to generate factually
+      inaccurate outputs, a.k.a. the hallucination problem. In recent years, incorporating
+      external knowledge extracted from Knowledge Graphs (KGs) has become a promising
+      strategy to improve the factual accuracy of LLM-generated outputs. Nevertheless,
+      most existing explorations rely on LLMs themselves to perform KG knowledge extraction,
+      which is highly inflexible as LLMs can only provide binary judgment on whether
+      a certain knowledge (e.g., a knowledge path in KG) should be used. In addition,
+      LLMs tend to pick only knowledge with direct semantic relationship with the
+      input text, while potentially useful knowledge with indirect semantics can be
+      ignored. In this work, we propose a principled framework KELP with three stages
+      to handle the above problems. Specifically, KELP is able to achieve finer granularity
+      of flexible knowledge extraction by generating scores for knowledge paths with
+      input texts via latent semantic matching. Meanwhile, knowledge paths with indirect
+      semantic relationships with the input text can also be considered via trained
+      encoding between the selected paths in KG and the input text. Experiments on
+      real-world datasets validate the effectiveness of KELP.
+  - paper_type: REFERENCED
+    title: 'GNN-RAG: Graph Neural Retrieval for Large Language Model Reasoning'
+    paperId: 336605fc899aab6c5b375d1129bf656d246b9013
+    year: 2024
+    abstract: Knowledge Graphs (KGs) represent human-crafted factual knowledge in
+      the form of triplets (head, relation, tail), which collectively form a graph.
+      Question Answering over KGs (KGQA) is the task of answering natural questions
+      grounding the reasoning to the information provided by the KG. Large Language
+      Models (LLMs) are the state-of-the-art models for QA tasks due to their remarkable
+      ability to understand natural language. On the other hand, Graph Neural Networks
+      (GNNs) have been widely used for KGQA as they can handle the complex graph information
+      stored in the KG. In this work, we introduce GNN-RAG, a novel method for combining
+      language understanding abilities of LLMs with the reasoning abilities of GNNs
+      in a retrieval-augmented generation (RAG) style. First, a GNN reasons over a
+      dense KG subgraph to retrieve answer candidates for a given question. Second,
+      the shortest paths in the KG that connect question entities and answer candidates
+      are extracted to represent KG reasoning paths. The extracted paths are verbalized
+      and given as input for LLM reasoning with RAG. In our GNN-RAG framework, the
+      GNN acts as a dense subgraph reasoner to extract useful graph information, while
+      the LLM leverages its natural language processing ability for ultimate KGQA.
+      Furthermore, we develop a retrieval augmentation (RA) technique to further boost
+      KGQA performance with GNN-RAG. Experimental results show that GNN-RAG achieves
+      state-of-the-art performance in two widely used KGQA benchmarks (WebQSP and
+      CWQ), outperforming or matching GPT-4 performance with a 7B tuned LLM. In addition,
+      GNN-RAG excels on multi-hop and multi-entity questions outperforming competing
+      approaches by 8.9--15.5% points at answer F1.
+  - paper_type: REFERENCED
+    title: 'A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language
+      Models'
+    paperId: eb9c4a07a336e8deefe7b399c550d3af0241238e
+    year: 2024
+    abstract: 'As one of the most advanced techniques in AI, Retrieval-Augmented Generation
+      (RAG) can offer reliable and up-to-date external knowledge, providing huge convenience
+      for numerous tasks. Particularly in the era of AI-Generated Content (AIGC),
+      the powerful capacity of retrieval in providing additional knowledge enables
+      RAG to assist existing generative AI in producing high-quality outputs. Recently,
+      Large Language Models (LLMs) have demonstrated revolutionary abilities in language
+      understanding and generation, while still facing inherent limitations such as
+      hallucinations and out-of-date internal knowledge. Given the powerful abilities
+      of RAG in providing the latest and helpful auxiliary information, Retrieval-Augmented
+      Large Language Models (RA-LLMs) have emerged to harness external and authoritative
+      knowledge bases, rather than solely relying on the model''s internal knowledge,
+      to augment the quality of the generated content of LLMs. In this survey, we
+      comprehensively review existing research studies in RA-LLMs, covering three
+      primary technical perspectives: Furthermore, to deliver deeper insights, we
+      discuss current limitations and several promising directions for future research.
+      Updated information about this survey can be found at: https://advanced-recommender-systems.github.io/RAG-Meets-LLMs/'
+  - paper_type: REFERENCED
+    title: 'From Local to Global: A Graph RAG Approach to Query-Focused Summarization'
+    paperId: c1799bf28d1ae93e1631be5b59196ee1e568f538
+    year: 2024
+    abstract: 'The use of retrieval-augmented generation (RAG) to retrieve relevant
+      information from an external knowledge source enables large language models
+      (LLMs) to answer questions over private and/or previously unseen document collections.
+      However, RAG fails on global questions directed at an entire text corpus, such
+      as"What are the main themes in the dataset?", since this is inherently a query-focused
+      summarization (QFS) task, rather than an explicit retrieval task. Prior QFS
+      methods, meanwhile, do not scale to the quantities of text indexed by typical
+      RAG systems. To combine the strengths of these contrasting methods, we propose
+      GraphRAG, a graph-based approach to question answering over private text corpora
+      that scales with both the generality of user questions and the quantity of source
+      text. Our approach uses an LLM to build a graph index in two stages: first,
+      to derive an entity knowledge graph from the source documents, then to pregenerate
+      community summaries for all groups of closely related entities. Given a question,
+      each community summary is used to generate a partial response, before all partial
+      responses are again summarized in a final response to the user. For a class
+      of global sensemaking questions over datasets in the 1 million token range,
+      we show that GraphRAG leads to substantial improvements over a conventional
+      RAG baseline for both the comprehensiveness and diversity of generated answers.'
+  - paper_type: REFERENCED
+    title: 'RAGCache: Efficient Knowledge Caching for Retrieval-Augmented Generation'
+    paperId: 7326329c09c11aac423ef4910222a16952bb01dc
+    year: 2024
+    abstract: Retrieval-Augmented Generation (RAG) has demonstrated substantial advancements
+      in various natural language processing tasks by integrating the strengths of
+      large language models (LLMs) and external knowledge databases. However, the
+      retrieval step introduces long sequence generation and extra data dependency,
+      resulting in long end-to-end latency. Our analysis benchmarks current RAG systems
+      and reveals that, while the retrieval step poses performance challenges, it
+      also offers optimization opportunities through its retrieval pattern and streaming
+      search behavior. We propose RAGCache, a latency-optimized serving system tailored
+      for RAG. RAGCache leverages the retrieval pattern to organize and cache the
+      intermediate states of retrieved knowledge in a knowledge tree across the GPU
+      and host memory hierarchy, reducing LLM generation time. RAGCache employs dynamic
+      speculative pipelining to exploit the streaming search behavior, overlapping
+      retrieval with LLM generation to minimize end-to-end latency. We implement RAGCache
+      based on vLLM and Faiss, and evaluate it on both open-source and production
+      datasets. Experimental results demonstrate that RAGCache reduces the time to
+      first token (TTFT) by up to 4 × and improves the throughput by up to 2.1 × compared
+      to vLLM integrated with Faiss.
+  - paper_type: REFERENCED
+    title: Set-Aligning Framework for Auto-Regressive Event Temporal Graph Generation
+    paperId: 191e672ac615035d7ae7971e253529161642c94a
+    year: 2024
+    abstract: Event temporal graphs have been shown as convenient and effective representations
+      of complex temporal relations between events in text. Recent studies, which
+      employ pre-trained language models to auto-regressively generate linearised
+      graphs for constructing event temporal graphs, have shown promising results.
+      However, these methods have often led to suboptimal graph generation as the
+      linearised graphs exhibit set characteristics which are instead treated sequentially
+      by language models. This discrepancy stems from the conventional text generation
+      objectives, leading to erroneous penalisation of correct predictions caused
+      by the misalignment of elements in target sequences. To address these challenges,
+      we reframe the task as a conditional set generation problem, proposing a Set-aligning
+      Framework tailored for the effective utilisation of Large Language Models (LLMs).
+      The framework incorporates data augmentations and set-property regularisations
+      designed to alleviate text generation loss penalties associated with the linearised
+      graph edge sequences, thus encouraging the generation of more relation edges.
+      Experimental results show that our framework surpasses existing baselines for
+      event temporal graph generation. Furthermore, under zero-shot settings, the
+      structural knowledge introduced through our framework notably improves model
+      generalisation, particularly when the training examples available are limited.
+  - paper_type: REFERENCED
+    title: Structured information extraction from scientific text with large language
+      models
+    paperId: da54bda4ef0ba0f013ac639fb6a3dea1e4745ad4
+    year: 2024
+    abstract: 'Extracting structured knowledge from scientific text remains a challenging
+      task for machine learning models. Here, we present a simple approach to joint
+      named entity recognition and relation extraction and demonstrate how pretrained
+      large language models (GPT-3, Llama-2) can be fine-tuned to extract useful records
+      of complex scientific knowledge. We test three representative tasks in materials
+      chemistry: linking dopants and host materials, cataloging metal-organic frameworks,
+      and general composition/phase/morphology/application information extraction.
+      Records are extracted from single sentences or entire paragraphs, and the output
+      can be returned as simple English sentences or a more structured format such
+      as a list of JSON objects. This approach represents a simple, accessible, and
+      highly flexible route to obtaining large databases of structured specialized
+      scientific knowledge extracted from research papers.'
+  - paper_type: REFERENCED
+    title: 'RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval'
+    paperId: 1d40f07569482d24e3335ffb31394d4bf1567e6f
+    year: 2024
+    abstract: Retrieval-augmented language models can better adapt to changes in world
+      state and incorporate long-tail knowledge. However, most existing methods retrieve
+      only short contiguous chunks from a retrieval corpus, limiting holistic understanding
+      of the overall document context. We introduce the novel approach of recursively
+      embedding, clustering, and summarizing chunks of text, constructing a tree with
+      differing levels of summarization from the bottom up. At inference time, our
+      RAPTOR model retrieves from this tree, integrating information across lengthy
+      documents at different levels of abstraction. Controlled experiments show that
+      retrieval with recursive summaries offers significant improvements over traditional
+      retrieval-augmented LMs on several tasks. On question-answering tasks that involve
+      complex, multi-step reasoning, we show state-of-the-art results; for example,
+      by coupling RAPTOR retrieval with the use of GPT-4, we can improve the best
+      performance on the QuALITY benchmark by 20% in absolute accuracy.
+  - paper_type: REFERENCED
+    title: 'Retrieval-Augmented Generation for Large Language Models: A Survey'
+    paperId: 46f9f7b8f88f72e12cbdb21e3311f995eb6e65c5
+    year: 2023
+    abstract: Large Language Models (LLMs) showcase impressive capabilities but encounter
+      challenges like hallucination, outdated knowledge, and non-transparent, untraceable
+      reasoning processes. Retrieval-Augmented Generation (RAG) has emerged as a promising
+      solution by incorporating knowledge from external databases. This enhances the
+      accuracy and credibility of the generation, particularly for knowledge-intensive
+      tasks, and allows for continuous knowledge updates and integration of domain-specific
+      information. RAG synergistically merges LLMs' intrinsic knowledge with the vast,
+      dynamic repositories of external databases. This comprehensive review paper
+      offers a detailed examination of the progression of RAG paradigms, encompassing
+      the Naive RAG, the Advanced RAG, and the Modular RAG. It meticulously scrutinizes
+      the tripartite foundation of RAG frameworks, which includes the retrieval, the
+      generation and the augmentation techniques. The paper highlights the state-of-the-art
+      technologies embedded in each of these critical components, providing a profound
+      understanding of the advancements in RAG systems. Furthermore, this paper introduces
+      up-to-date evaluation framework and benchmark. At the end, this article delineates
+      the challenges currently faced and points out prospective avenues for research
+      and development.
+  - paper_type: REFERENCED
+    title: 'KnowGPT: Knowledge Graph based Prompting for Large Language Models'
+    paperId: 4b465122275ad42c36e5cc151370c07569819b62
+    year: 2023
+    abstract: Large Language Models (LLMs) have demonstrated remarkable capabilities
+      in many real-world applications. Nonetheless, LLMs are often criticized for
+      their tendency to produce hallucinations, wherein the models fabricate incorrect
+      statements on tasks beyond their knowledge and perception. To alleviate this
+      issue, researchers have explored leveraging the factual knowledge in knowledge
+      graphs (KGs) to ground the LLM's responses in established facts and principles.
+      However, most state-of-the-art LLMs are closed-source, making it challenging
+      to develop a prompting framework that can efficiently and effectively integrate
+      KGs into LLMs with hard prompts only. Generally, existing KG-enhanced LLMs usually
+      suffer from three critical issues, including huge search space, high API costs,
+      and laborious prompt engineering, that impede their widespread application in
+      practice. To this end, we introduce a novel Knowledge Graph based PrompTing
+      framework, namely KnowGPT, to enhance LLMs with domain knowledge. KnowGPT contains
+      a knowledge extraction module to extract the most informative knowledge from
+      KGs, and a context-aware prompt construction module to automatically convert
+      extracted knowledge into effective prompts. Experiments on three benchmarks
+      demonstrate that KnowGPT significantly outperforms all competitors. Notably,
+      KnowGPT achieves a 92.6% accuracy on OpenbookQA leaderboard, comparable to human-level
+      performance.
+  - paper_type: REFERENCED
+    title: 'RAGAs: Automated Evaluation of Retrieval Augmented Generation'
+    paperId: f5e9e5bbe22f0263be1f1ce88c66978a2b927772
+    year: 2023
+    abstract: 'We introduce RAGAs (Retrieval Augmented Generation Assessment), a framework
+      for reference-free evaluation of Retrieval Augmented Generation (RAG) pipelines.
+      RAGAs is available at [https://github.com/explodinggradients/ragas]. RAG systems
+      are composed of a retrieval and an LLM based generation module. They provide
+      LLMs with knowledge from a reference textual database, enabling them to act
+      as a natural language layer between a user and textual databases, thus reducing
+      the risk of hallucinations. Evaluating RAG architectures is challenging due
+      to several dimensions to consider: the ability of the retrieval system to identify
+      relevant and focused context passages, the ability of the LLM to exploit such
+      passages faithfully, and the quality of the generation itself. With RAGAs, we
+      introduce a suite of metrics that can evaluate these different dimensions without
+      relying on ground truth human annotations. We posit that such a framework can
+      contribute crucially to faster evaluation cycles of RAG architectures, which
+      is especially important given the fast adoption of LLMs.'
+  - paper_type: REFERENCED
+    title: 'Lost in the Middle: How Language Models Use Long Contexts'
+    paperId: 1733eb7792f7a43dd21f51f4d1017a1bffd217b5
+    year: 2023
+    abstract: 'While recent language models have the ability to take long contexts
+      as input, relatively little is known about how well they use longer context.
+      We analyze the performance of language models on two tasks that require identifying
+      relevant information in their input contexts: multi-document question answering
+      and key-value retrieval. We find that performance can degrade significantly
+      when changing the position of relevant information, indicating that current
+      language models do not robustly make use of information in long input contexts.
+      In particular, we observe that performance is often highest when relevant information
+      occurs at the beginning or end of the input context, and significantly degrades
+      when models must access relevant information in the middle of long contexts,
+      even for explicitly long-context models. Our analysis provides a better understanding
+      of how language models use their input context and provides new evaluation protocols
+      for future long-context language models.'
+  - paper_type: REFERENCED
+    title: 'Mixture-of-Domain-Adapters: Decoupling and Injecting Domain Knowledge
+      to Pre-trained Language Models’ Memories'
+    paperId: 9618aa98729670f74418d2087f5e47ab137856b4
+    year: 2023
+    abstract: 'Pre-trained language models (PLMs) demonstrate excellent abilities
+      to understand texts in the generic domain while struggling in a specific domain.
+      Although continued pre-training on a large domain-specific corpus is effective,
+      it is costly to tune all the parameters on the domain. In this paper, we investigate
+      whether we can adapt PLMs both effectively and efficiently by only tuning a
+      few parameters. Specifically, we decouple the feed-forward networks (FFNs) of
+      the Transformer architecture into two parts: the original pre-trained FFNs to
+      maintain the old-domain knowledge and our novel domain-specific adapters to
+      inject domain-specific knowledge in parallel.Then we adopt a mixture-of-adapters
+      gate to fuse the knowledge from different domain adapters dynamically. Our proposed
+      Mixture-of-Domain-Adapters (MixDA) employs a two-stage adapter-tuning strategy
+      that leverages both unlabeled data and labeled data to help the domain adaptation:
+      i) domain-specific adapter on unlabeled data; followed by ii) the task-specific
+      adapter on labeled data. MixDA can be seamlessly plugged into the pretraining-finetuning
+      paradigm and our experiments demonstrate that MixDA achieves superior performance
+      on in-domain tasks (GLUE), out-of-domain tasks (ChemProt, RCT, IMDB, Amazon),
+      and knowledge-intensive tasks (KILT).Further analyses demonstrate the reliability,
+      scalability, and efficiency of our method.'
+  - paper_type: REFERENCED
+    title: 'Sparks of Artificial General Intelligence: Early experiments with GPT-4'
+    paperId: 8dbd57469bb32e6d57f23f5e765bf1c9ac8e080c
+    year: 2023
+    abstract: Artificial intelligence (AI) researchers have been developing and refining
+      large language models (LLMs) that exhibit remarkable capabilities across a variety
+      of domains and tasks, challenging our understanding of learning and cognition.
+      The latest model developed by OpenAI, GPT-4, was trained using an unprecedented
+      scale of compute and data. In this paper, we report on our investigation of
+      an early version of GPT-4, when it was still in active development by OpenAI.
+      We contend that (this early version of) GPT-4 is part of a new cohort of LLMs
+      (along with ChatGPT and Google's PaLM for example) that exhibit more general
+      intelligence than previous AI models. We discuss the rising capabilities and
+      implications of these models. We demonstrate that, beyond its mastery of language,
+      GPT-4 can solve novel and difficult tasks that span mathematics, coding, vision,
+      medicine, law, psychology and more, without needing any special prompting. Moreover,
+      in all of these tasks, GPT-4's performance is strikingly close to human-level
+      performance, and often vastly surpasses prior models such as ChatGPT. Given
+      the breadth and depth of GPT-4's capabilities, we believe that it could reasonably
+      be viewed as an early (yet still incomplete) version of an artificial general
+      intelligence (AGI) system. In our exploration of GPT-4, we put special emphasis
+      on discovering its limitations, and we discuss the challenges ahead for advancing
+      towards deeper and more comprehensive versions of AGI, including the possible
+      need for pursuing a new paradigm that moves beyond next-word prediction. We
+      conclude with reflections on societal influences of the recent technological
+      leap and future research directions.
+  - paper_type: REFERENCED
+    title: 'LLaMA: Open and Efficient Foundation Language Models'
+    paperId: 57e849d0de13ed5f91d086936296721d4ff75a75
+    year: 2023
+    abstract: We introduce LLaMA, a collection of foundation language models ranging
+      from 7B to 65B parameters. We train our models on trillions of tokens, and show
+      that it is possible to train state-of-the-art models using publicly available
+      datasets exclusively, without resorting to proprietary and inaccessible datasets.
+      In particular, LLaMA-13B outperforms GPT-3 (175B) on most benchmarks, and LLaMA-65B
+      is competitive with the best models, Chinchilla-70B and PaLM-540B. We release
+      all our models to the research community.
+  - paper_type: REFERENCED
+    title: In-Context Retrieval-Augmented Language Models
+    paperId: 465471bb5bf1a945549d6291c2d23367966b4957
+    year: 2023
+    abstract: 'Abstract Retrieval-Augmented Language Modeling (RALM) methods, which
+      condition a language model (LM) on relevant documents from a grounding corpus
+      during generation, were shown to significantly improve language modeling performance.
+      In addition, they can mitigate the problem of factually inaccurate text generation
+      and provide natural source attribution mechanism. Existing RALM approaches focus
+      on modifying the LM architecture in order to facilitate the incorporation of
+      external information, significantly complicating deployment. This paper considers
+      a simple alternative, which we dub In-Context RALM: leaving the LM architecture
+      unchanged and prepending grounding documents to the input, without any further
+      training of the LM. We show that In-Context RALM that builds on off-the-shelf
+      general purpose retrievers provides surprisingly large LM gains across model
+      sizes and diverse corpora. We also demonstrate that the document retrieval and
+      ranking mechanism can be specialized to the RALM setting to further boost performance.
+      We conclude that In-Context RALM has considerable potential to increase the
+      prevalence of LM grounding, particularly in settings where a pretrained LM must
+      be used without modification or even via API access.1'
+  - paper_type: REFERENCED
+    title: 'REPLUG: Retrieval-Augmented Black-Box Language Models'
+    paperId: 07b14c24833400b79978b0a5f084803337e30a15
+    year: 2023
+    abstract: We introduce REPLUG, a retrieval-augmented language modeling framework
+      that treats the language model (LM) as a black box and augments it with a tuneable
+      retrieval model. Unlike prior retrieval-augmented LMs that train language models
+      with special cross-attention mechanisms to encode the retrieved text, REPLUG
+      simply prepends retrieved documents to the input for the frozen black-box LM.
+      This simple design can be easily applied to any existing language models. Furthermore,
+      we show that the LM can be used to supervise the retrieval model, which can
+      then find documents that help the LM make better predictions. Our experiments
+      demonstrate that REPLUG with the tuned retriever significantly improves the
+      performance of GPT-3 (175B) on language modeling by 6.3%, as well as the performance
+      of Codex on five-shot MMLU by 5.1%. Code is publicly released at github.com/swj0419/REPLUG.
+  - paper_type: REFERENCED
+    title: 'Performance of ChatGPT on USMLE: Potential for AI-assisted medical education
+      using large language models'
+    paperId: cf1f26e7cbed3958b3c2870656568c299fece6e3
+    year: 2022
+    abstract: 'We evaluated the performance of a large language model called ChatGPT
+      on the United States Medical Licensing Exam (USMLE), which consists of three
+      exams: Step 1, Step 2CK, and Step 3. ChatGPT performed at or near the passing
+      threshold for all three exams without any specialized training or reinforcement.
+      Additionally, ChatGPT demonstrated a high level of concordance and insight in
+      its explanations. These results suggest that large language models may have
+      the potential to assist with medical education, and potentially, even clinical
+      decision-making.'
+  - paper_type: REFERENCED
+    title: 'Pre-Trained Language Models for Text Generation: A Survey'
+    paperId: 0c181f508ec9de8e48f62523ba8a9bcb1f51f83a
+    year: 2022
+    abstract: 'Text Generation aims to produce plausible and readable text in human
+      language from input data. The resurgence of deep learning has greatly advanced
+      this field, in particular, with the help of neural generation models based on
+      pre-trained language models (PLMs). Text generation based on PLMs is viewed
+      as a promising approach in both academia and industry. In this article, we provide
+      a survey on the utilization of PLMs in text generation. We begin with introducing
+      two key aspects of applying PLMs to text generation: (1) how to design an effective
+      PLM to serve as the generation model; and (2) how to effectively optimize PLMs
+      given the reference text and to ensure that the generated texts satisfy special
+      text properties. Then, we show the major challenges that have arisen in these
+      aspects, as well as possible solutions for them. We also include a summary of
+      various useful resources and typical text generation applications based on PLMs.
+      Finally, we highlight the future research directions which will further improve
+      these PLMs for text generation. This comprehensive survey is intended to help
+      researchers interested in text generation problems to learn the core concepts,
+      the main techniques and the latest developments in this area based on PLMs.'
+  - paper_type: REFERENCED
+    title: Unsupervised Dense Information Retrieval with Contrastive Learning
+    paperId: 4f4a409f701f7552d45c46a5b0fea69dca6f8e84
+    year: 2021
+    abstract: Recently, information retrieval has seen the emergence of dense retrievers,
+      using neural networks, as an alternative to classical sparse methods based on
+      term-frequency. These models have obtained state-of-the-art results on datasets
+      and tasks where large training sets are available. However, they do not transfer
+      well to new applications with no training data, and are outperformed by unsupervised
+      term-frequency methods such as BM25. In this work, we explore the limits of
+      contrastive learning as a way to train unsupervised dense retrievers and show
+      that it leads to strong performance in various retrieval settings. On the BEIR
+      benchmark our unsupervised model outperforms BM25 on 11 out of 15 datasets for
+      the Recall@100. When used as pre-training before fine-tuning, either on a few
+      thousands in-domain examples or on the large MS~MARCO dataset, our contrastive
+      model leads to improvements on the BEIR benchmark. Finally, we evaluate our
+      approach for multi-lingual retrieval, where training data is even scarcer than
+      for English, and show that our approach leads to strong unsupervised performance.
+      Our model also exhibits strong cross-lingual transfer when fine-tuned on supervised
+      English data only and evaluated on low resources language such as Swahili. We
+      show that our unsupervised models can perform cross-lingual retrieval between
+      different scripts, such as retrieving English documents from Arabic queries,
+      which would not be possible with term matching methods.
+  - paper_type: REFERENCED
+    title: 'Scaling Language Models: Methods, Analysis & Insights from Training Gopher'
+    paperId: 68f141724814839d556a989646194be88641b143
+    year: 2021
+    abstract: Language modelling provides a step towards intelligent communication
+      systems by harnessing large repositories of written human knowledge to better
+      predict and understand the world. In this paper, we present an analysis of Transformer-based
+      language model performance across a wide range of model scales -- from models
+      with tens of millions of parameters up to a 280 billion parameter model called
+      Gopher. These models are evaluated on 152 diverse tasks, achieving state-of-the-art
+      performance across the majority. Gains from scale are largest in areas such
+      as reading comprehension, fact-checking, and the identification of toxic language,
+      but logical and mathematical reasoning see less benefit. We provide a holistic
+      analysis of the training dataset and model's behaviour, covering the intersection
+      of model scale with bias and toxicity. Finally we discuss the application of
+      language models to AI safety and the mitigation of downstream harms.
+  - paper_type: REFERENCED
+    title: Efficient Nearest Neighbor Language Models
+    paperId: 0c47eb31b2dd76d8dc986173a1d3f00da1c9c74d
+    year: 2021
+    abstract: Non-parametric neural language models (NLMs) learn predictive distributions
+      of text utilizing an external datastore, which allows them to learn through
+      explicitly memorizing the training datapoints. While effective, these models
+      often require retrieval from a large datastore at test time, significantly increasing
+      the inference overhead and thus limiting the deployment of non-parametric NLMs
+      in practical applications. In this paper, we take the recently proposed k-nearest
+      neighbors language model as an example, exploring methods to improve its efficiency
+      along various dimensions. Experiments on the standard WikiText-103 benchmark
+      and domain-adaptation datasets show that our methods are able to achieve up
+      to a 6x speed-up in inference speed while retaining comparable performance.
+      The empirical analysis we present may provide guidelines for future research
+      seeking to develop or deploy more efficient non-parametric NLMs.
+  - paper_type: REFERENCED
+    title: On the Effectiveness of Adapter-based Tuning for Pretrained Language Model
+      Adaptation
+    paperId: 448af0627240e46df757e7b9c640ee30507c18e9
+    year: 2021
+    abstract: Adapter-based tuning has recently arisen as an alternative to fine-tuning.
+      It works by adding light-weight adapter modules to a pretrained language model
+      (PrLM) and only updating the parameters of adapter modules when learning on
+      a downstream task. As such, it adds only a few trainable parameters per new
+      task, allowing a high degree of parameter sharing. Prior studies have shown
+      that adapter-based tuning often achieves comparable results to fine-tuning.
+      However, existing work only focuses on the parameter-efficient aspect of adapter-based
+      tuning while lacking further investigation on its effectiveness. In this paper,
+      we study the latter. We first show that adapter-based tuning better mitigates
+      forgetting issues than fine-tuning since it yields representations with less
+      deviation from those generated by the initial PrLM. We then empirically compare
+      the two tuning methods on several downstream NLP tasks and settings. We demonstrate
+      that 1) adapter-based tuning outperforms fine-tuning on low-resource and cross-lingual
+      tasks; 2) it is more robust to overfitting and less sensitive to changes in
+      learning rates.
+  - paper_type: REFERENCED
+    title: 'MiniLMv2: Multi-Head Self-Attention Relation Distillation for Compressing
+      Pretrained Transformers'
+    paperId: b5b006dc558cb7fbd532d67e989173b536e8ac80
+    year: 2020
+    abstract: We generalize deep self-attention distillation in MiniLM (Wang et al.,
+      2020) by only using self-attention relation distillation for task-agnostic compression
+      of pretrained Transformers. In particular, we define multi-head self-attention
+      relations as scaled dot-product between the pairs of query, key, and value vectors
+      within each self-attention module. Then we employ the above relational knowledge
+      to train the student model. Besides its simplicity and unified principle, more
+      favorably, there is no restriction in terms of the number of student's attention
+      heads, while most previous work has to guarantee the same head number between
+      teacher and student. Moreover, the fine-grained self-attention relations tend
+      to fully exploit the interaction knowledge learned by Transformer. In addition,
+      we thoroughly examine the layer selection strategy for teacher models, rather
+      than just relying on the last layer as in MiniLM. We conduct extensive experiments
+      on compressing both monolingual and multilingual pretrained models. Experimental
+      results demonstrate that our models distilled from base-size and large-size
+      teachers (BERT, RoBERTa and XLM-R) outperform the state-of-the-art.
+  - paper_type: REFERENCED
+    title: Transformer Feed-Forward Layers Are Key-Value Memories
+    paperId: 4a54d58a4b20e4f3af25cea3c188a12082a95e02
+    year: 2020
+    abstract: Feed-forward layers constitute two-thirds of a transformer model’s parameters,
+      yet their role in the network remains under-explored. We show that feed-forward
+      layers in transformer-based language models operate as key-value memories, where
+      each key correlates with textual patterns in the training examples, and each
+      value induces a distribution over the output vocabulary. Our experiments show
+      that the learned patterns are human-interpretable, and that lower layers tend
+      to capture shallow patterns, while upper layers learn more semantic ones. The
+      values complement the keys’ input patterns by inducing output distributions
+      that concentrate probability mass on tokens likely to appear immediately after
+      each pattern, particularly in the upper layers. Finally, we demonstrate that
+      the output of a feed-forward layer is a composition of its memories, which is
+      subsequently refined throughout the model’s layers via residual connections
+      to produce the final output distribution.
+  - paper_type: REFERENCED
+    title: 'Facts as Experts: Adaptable and Interpretable Neural Memory over Symbolic
+      Knowledge'
+    paperId: bcbac71ac64cd6a6aaae41e37ebe960f508ab741
+    year: 2020
+    abstract: Massive language models are the core of modern NLP modeling and have
+      been shown to encode impressive amounts of commonsense and factual information.
+      However, that knowledge exists only within the latent parameters of the model,
+      inaccessible to inspection and interpretation, and even worse, factual information
+      memorized from the training corpora is likely to become stale as the world changes.
+      Knowledge stored as parameters will also inevitably exhibit all of the biases
+      inherent in the source materials. To address these problems, we develop a neural
+      language model that includes an explicit interface between symbolically interpretable
+      factual information and subsymbolic neural knowledge. We show that this model
+      dramatically improves performance on two knowledge-intensive question-answering
+      tasks. More interestingly, the model can be updated without re-training by manipulating
+      its symbolic representations. In particular this model allows us to add new
+      facts and overwrite existing ones in ways that are not possible for earlier
+      models.
+  - paper_type: REFERENCED
+    title: Language Models are Few-Shot Learners
+    paperId: 90abbc2cf38462b954ae1b772fac9532e2ccd8b0
+    year: 2020
+    abstract: Recent work has demonstrated substantial gains on many NLP tasks and
+      benchmarks by pre-training on a large corpus of text followed by fine-tuning
+      on a specific task. While typically task-agnostic in architecture, this method
+      still requires task-specific fine-tuning datasets of thousands or tens of thousands
+      of examples. By contrast, humans can generally perform a new language task from
+      only a few examples or from simple instructions - something which current NLP
+      systems still largely struggle to do. Here we show that scaling up language
+      models greatly improves task-agnostic, few-shot performance, sometimes even
+      reaching competitiveness with prior state-of-the-art fine-tuning approaches.
+      Specifically, we train GPT-3, an autoregressive language model with 175 billion
+      parameters, 10x more than any previous non-sparse language model, and test its
+      performance in the few-shot setting. For all tasks, GPT-3 is applied without
+      any gradient updates or fine-tuning, with tasks and few-shot demonstrations
+      specified purely via text interaction with the model. GPT-3 achieves strong
+      performance on many NLP datasets, including translation, question-answering,
+      and cloze tasks, as well as several tasks that require on-the-fly reasoning
+      or domain adaptation, such as unscrambling words, using a novel word in a sentence,
+      or performing 3-digit arithmetic. At the same time, we also identify some datasets
+      where GPT-3's few-shot learning still struggles, as well as some datasets where
+      GPT-3 faces methodological issues related to training on large web corpora.
+      Finally, we find that GPT-3 can generate samples of news articles which human
+      evaluators have difficulty distinguishing from articles written by humans. We
+      discuss broader societal impacts of this finding and of GPT-3 in general.
+  - paper_type: REFERENCED
+    title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+    paperId: 659bf9ce7175e1ec266ff54359e2bd76e0b7ff31
+    year: 2020
+    abstract: Large pre-trained language models have been shown to store factual knowledge
+      in their parameters, and achieve state-of-the-art results when fine-tuned on
+      downstream NLP tasks. However, their ability to access and precisely manipulate
+      knowledge is still limited, and hence on knowledge-intensive tasks, their performance
+      lags behind task-specific architectures. Additionally, providing provenance
+      for their decisions and updating their world knowledge remain open research
+      problems. Pre-trained models with a differentiable access mechanism to explicit
+      non-parametric memory can overcome this issue, but have so far been only investigated
+      for extractive downstream tasks. We explore a general-purpose fine-tuning recipe
+      for retrieval-augmented generation (RAG) -- models which combine pre-trained
+      parametric and non-parametric memory for language generation. We introduce RAG
+      models where the parametric memory is a pre-trained seq2seq model and the non-parametric
+      memory is a dense vector index of Wikipedia, accessed with a pre-trained neural
+      retriever. We compare two RAG formulations, one which conditions on the same
+      retrieved passages across the whole generated sequence, the other can use different
+      passages per token. We fine-tune and evaluate our models on a wide range of
+      knowledge-intensive NLP tasks and set the state-of-the-art on three open domain
+      QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract
+      architectures. For language generation tasks, we find that RAG models generate
+      more specific, diverse and factual language than a state-of-the-art parametric-only
+      seq2seq baseline.
+  - paper_type: REFERENCED
+    title: 'Don’t Stop Pretraining: Adapt Language Models to Domains and Tasks'
+    paperId: e816f788767eec6a8ef0ea9eddd0e902435d4271
+    year: 2020
+    abstract: Language models pretrained on text from a wide variety of sources form
+      the foundation of today’s NLP. In light of the success of these broad-coverage
+      models, we investigate whether it is still helpful to tailor a pretrained model
+      to the domain of a target task. We present a study across four domains (biomedical
+      and computer science publications, news, and reviews) and eight classification
+      tasks, showing that a second phase of pretraining in-domain (domain-adaptive
+      pretraining) leads to performance gains, under both high- and low-resource settings.
+      Moreover, adapting to the task’s unlabeled data (task-adaptive pretraining)
+      improves performance even after domain-adaptive pretraining. Finally, we show
+      that adapting to a task corpus augmented using simple data selection strategies
+      is an effective alternative, especially when resources for domain-adaptive pretraining
+      might be unavailable. Overall, we consistently find that multi-phase adaptive
+      pretraining offers large gains in task performance.
+  - paper_type: REFERENCED
+    title: 'MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression
+      of Pre-Trained Transformers'
+    paperId: c6c734e16f66fbfcefac7625cc64599e83292c1e
+    year: 2020
+    abstract: Pre-trained language models (e.g., BERT (Devlin et al., 2018) and its
+      variants) have achieved remarkable success in varieties of NLP tasks. However,
+      these models usually consist of hundreds of millions of parameters which brings
+      challenges for fine-tuning and online serving in real-life applications due
+      to latency and capacity constraints. In this work, we present a simple and effective
+      approach to compress large Transformer (Vaswani et al., 2017) based pre-trained
+      models, termed as deep self-attention distillation. The small model (student)
+      is trained by deeply mimicking the self-attention module, which plays a vital
+      role in Transformer networks, of the large model (teacher). Specifically, we
+      propose distilling the self-attention module of the last Transformer layer of
+      the teacher, which is effective and flexible for the student. Furthermore, we
+      introduce the scaled dot-product between values in the self-attention module
+      as the new deep self-attention knowledge, in addition to the attention distributions
+      (i.e., the scaled dot-product of queries and keys) that have been used in existing
+      works. Moreover, we show that introducing a teacher assistant (Mirzadeh et al.,
+      2019) also helps the distillation of large pre-trained Transformer models. Experimental
+      results demonstrate that our monolingual model outperforms state-of-the-art
+      baselines in different parameter size of student models. In particular, it retains
+      more than 99% accuracy on SQuAD 2.0 and several GLUE benchmark tasks using 50%
+      of the Transformer parameters and computations of the teacher model. We also
+      obtain competitive results in applying deep self-attention distillation to multilingual
+      pre-trained models.
+  - paper_type: REFERENCED
+    title: How Can We Know What Language Models Know?
+    paperId: a75649771901a4881b44c0ceafa469fcc6e6f968
+    year: 2019
+    abstract: Abstract Recent work has presented intriguing results examining the
+      knowledge contained in language models (LMs) by having the LM fill in the blanks
+      of prompts such as “Obama is a __ by profession”. These prompts are usually
+      manually created, and quite possibly sub-optimal; another prompt such as “Obama
+      worked as a __ ” may result in more accurately predicting the correct profession.
+      Because of this, given an inappropriate prompt, we might fail to retrieve facts
+      that the LM does know, and thus any given prompt only provides a lower bound
+      estimate of the knowledge contained in an LM. In this paper, we attempt to more
+      accurately estimate the knowledge contained in LMs by automatically discovering
+      better prompts to use in this querying process. Specifically, we propose mining-based
+      and paraphrasing-based methods to automatically generate high-quality and diverse
+      prompts, as well as ensemble methods to combine answers from different prompts.
+      Extensive experiments on the LAMA benchmark for extracting relational knowledge
+      from LMs demonstrate that our methods can improve accuracy from 31.1% to 39.6%,
+      providing a tighter lower bound on what LMs know. We have released the code
+      and the resulting LM Prompt And Query Archive (LPAQA) at https://github.com/jzbjyb/LPAQA.
+  - paper_type: REFERENCED
+    title: 'Generalization through Memorization: Nearest Neighbor Language Models'
+    paperId: 7be8c119dbe065c52125ee7716601751f3116844
+    year: 2019
+    abstract: We introduce $k$NN-LMs, which extend a pre-trained neural language model
+      (LM) by linearly interpolating it with a $k$-nearest neighbors ($k$NN) model.
+      The nearest neighbors are computed according to distance in the pre-trained
+      LM embedding space, and can be drawn from any text collection, including the
+      original LM training data. Applying this augmentation to a strong Wikitext-103
+      LM, with neighbors drawn from the original training set, our $k$NN-LM achieves
+      a new state-of-the-art perplexity of 15.79 - a 2.9 point improvement with no
+      additional training. We also show that this approach has implications for efficiently
+      scaling up to larger training sets and allows for effective domain adaptation,
+      by simply varying the nearest neighbor datastore, again without further training.
+      Qualitatively, the model is particularly helpful in predicting rare patterns,
+      such as factual knowledge. Together, these results strongly suggest that learning
+      similarity between sequences of text is easier than predicting the next word,
+      and that nearest neighbor search is an effective approach for language modeling
+      in the long tail.
+  - paper_type: REFERENCED
+    title: Language Models as Knowledge Bases?
+    paperId: d0086b86103a620a86bc918746df0aa642e2a8a3
+    year: 2019
+    abstract: 'Recent progress in pretraining language models on large textual corpora
+      led to a surge of improvements for downstream NLP tasks. Whilst learning linguistic
+      knowledge, these models may also be storing relational knowledge present in
+      the training data, and may be able to answer queries structured as “fill-in-the-blank”
+      cloze statements. Language models have many advantages over structured knowledge
+      bases: they require no schema engineering, allow practitioners to query about
+      an open class of relations, are easy to extend to more data, and require no
+      human supervision to train. We present an in-depth analysis of the relational
+      knowledge already present (without fine-tuning) in a wide range of state-of-the-art
+      pretrained language models. We find that (i) without fine-tuning, BERT contains
+      relational knowledge competitive with traditional NLP methods that have some
+      access to oracle knowledge, (ii) BERT also does remarkably well on open-domain
+      question answering against a supervised baseline, and (iii) certain types of
+      factual knowledge are learned much more readily than others by standard language
+      model pretraining approaches. The surprisingly strong ability of these models
+      to recall factual knowledge without any fine-tuning demonstrates their potential
+      as unsupervised open-domain QA systems. The code to reproduce our analysis is
+      available at https://github.com/facebookresearch/LAMA.'
+  - paper_type: REFERENCED
+    title: 'Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks'
+    paperId: 93d63ec754f29fa22572615320afe0521f7ec66d
+    year: 2019
+    abstract: 'BERT (Devlin et al., 2018) and RoBERTa (Liu et al., 2019) has set a
+      new state-of-the-art performance on sentence-pair regression tasks like semantic
+      textual similarity (STS). However, it requires that both sentences are fed into
+      the network, which causes a massive computational overhead: Finding the most
+      similar pair in a collection of 10,000 sentences requires about 50 million inference
+      computations (~65 hours) with BERT. The construction of BERT makes it unsuitable
+      for semantic similarity search as well as for unsupervised tasks like clustering.
+      In this publication, we present Sentence-BERT (SBERT), a modification of the
+      pretrained BERT network that use siamese and triplet network structures to derive
+      semantically meaningful sentence embeddings that can be compared using cosine-similarity.
+      This reduces the effort for finding the most similar pair from 65 hours with
+      BERT / RoBERTa to about 5 seconds with SBERT, while maintaining the accuracy
+      from BERT. We evaluate SBERT and SRoBERTa on common STS tasks and transfer learning
+      tasks, where it outperforms other state-of-the-art sentence embeddings methods.'
+  - paper_type: REFERENCED
+    title: 'ASER: A Large-scale Eventuality Knowledge Graph'
+    paperId: 7c5e77461f796ab460ae5daa97c1323d2e25c893
+    year: 2019
+    abstract: Understanding human’s language requires complex world knowledge. However,
+      existing large-scale knowledge graphs mainly focus on knowledge about entities
+      while ignoring knowledge about activities, states, or events, which are used
+      to describe how entities or things act in the real world. To fill this gap,
+      we develop ASER (activities, states, events, and their relations), a large-scale
+      eventuality knowledge graph extracted from more than 11-billion-token unstructured
+      textual data. ASER contains 15 relation types belonging to five categories,
+      194-million unique eventualities, and 64-million unique edges among them. Both
+      intrinsic and extrinsic evaluations demonstrate the quality and effectiveness
+      of ASER.
+  - paper_type: REFERENCED
+    title: Decoupled Weight Decay Regularization
+    paperId: d07284a6811f1b2745d91bdb06b040b57f226882
+    year: 2017
+    abstract: null
+  - paper_type: REFERENCED
+    title: Attention is All you Need
+    paperId: 204e3073870fae3d05bcbc2f6a8e263d9b72e776
+    year: 2017
+    abstract: The dominant sequence transduction models are based on complex recurrent
+      or convolutional neural networks in an encoder-decoder configuration. The best
+      performing models also connect the encoder and decoder through an attention
+      mechanism. We propose a new simple network architecture, the Transformer, based
+      solely on attention mechanisms, dispensing with recurrence and convolutions
+      entirely. Experiments on two machine translation tasks show these models to
+      be superior in quality while being more parallelizable and requiring significantly
+      less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German
+      translation task, improving over the existing best results, including ensembles
+      by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model
+      establishes a new single-model state-of-the-art BLEU score of 41.8 after training
+      for 3.5 days on eight GPUs, a small fraction of the training costs of the best
+      models from the literature. We show that the Transformer generalizes well to
+      other tasks by applying it successfully to English constituency parsing both
+      with large and limited training data.
+  - paper_type: REFERENCED
+    title: Leveraging Linguistic Structure For Open Domain Information Extraction
+    paperId: 3171ec184b5fec0bc7b47356ad74d8598e858ddc
+    year: 2015
+    abstract: Relation triples produced by open domain information extraction (open
+      IE) systems are useful for question answering, inference, and other IE tasks.
+      Traditionally these are extracted using a large set of patterns; however, this
+      approach is brittle on out-of-domain text and long-range dependencies, and gives
+      no insight into the substructure of the arguments. We replace this large pattern
+      set with a few patterns for canonically structured sentences, and shift the
+      focus to a classifier which learns to extract self-contained clauses from longer
+      sentences. We then run natural logic inference over these short clauses to determine
+      the maximally specific arguments for each candidate triple. We show that our
+      approach outperforms a state-of-the-art open IE system on the end-to-end TAC-KBP
+      2013 Slot Filling task.
+  - paper_type: REFERENCED
+    title: 'The Enron Corpus: A New Dataset for Email Classification Research'
+    paperId: 98d7207066b61c15e007dac9758530b99ac06cb9
+    year: 2004
+    abstract: null
+  - paper_type: REFERENCED
+    title: 'Retrieval and Reasoning on KGs: Integrate Knowledge Graphs into Large
+      Language Models for Complex Question Answering'
+    paperId: 08b88dc9324b95caa250bdcc91433c02ac07761f
+    year: 2024
+    abstract: ','
+- paper_type: ICLR_2026
+  title: 'Attributing Response to Context: A Jensen-Shannon Divergence Driven Mechanistic
+    Study of Context Attribution in Retrieval-Augmented Generation'
+  paperId: b2394b12c21b9c01a73f3fa21e633d61bd52fb02
+  year: 2025
+  abstract: Retrieval-Augmented Generation (RAG) leverages large language models (LLMs)
+    combined with external contexts to enhance the accuracy and reliability of generated
+    responses. However, reliably attributing generated content to specific context
+    segments, context attribution, remains challenging due to the computationally
+    intensive nature of current methods, which often require extensive fine-tuning
+    or human annotation. In this work, we introduce a novel Jensen-Shannon Divergence
+    driven method to Attribute Response to Context (ARC-JSD), enabling efficient and
+    accurate identification of essential context sentences without additional fine-tuning,
+    gradient-calculation or surrogate modelling. Evaluations on a wide range of RAG
+    benchmarks, such as TyDi QA, Hotpot QA, and Musique, using instruction-tuned LLMs
+    in different scales demonstrate superior accuracy and significant computational
+    efficiency improvements compared to the previous surrogate-based method. Furthermore,
+    our mechanistic analysis reveals specific attention heads and multilayer perceptron
+    (MLP) layers responsible for context attribution, providing valuable insights
+    into the internal workings of RAG models and how they affect RAG behaviours. Our
+    code is available at https://github.com/ruizheliUOA/ARC_JSD.
+  reference_count: 47
+  references:
+  - paper_type: REFERENCED
+    title: Learning to Attribute with Attention
+    paperId: ad69e994b87fc67328daad309d2183d4b73d0c24
+    year: 2025
+    abstract: Given a sequence of tokens generated by a language model, we may want
+      to identify the preceding tokens that influence the model to generate this sequence.
+      Performing such token attribution is expensive; a common approach is to ablate
+      preceding tokens and directly measure their effects. To reduce the cost of token
+      attribution, we revisit attention weights as a heuristic for how a language
+      model uses previous tokens. Naive approaches to attribute model behavior with
+      attention (e.g., averaging attention weights across attention heads to estimate
+      a token's influence) have been found to be unreliable. To attain faithful attributions,
+      we propose treating the attention weights of different attention heads as features.
+      This way, we can learn how to effectively leverage attention weights for attribution
+      (using signal from ablations). Our resulting method, Attribution with Attention
+      (AT2), reliably performs on par with approaches that involve many ablations,
+      while being significantly more efficient. To showcase the utility of AT2, we
+      use it to prune less important parts of a provided context in a question answering
+      setting, improving answer quality. We provide code for AT2 at https://github.com/MadryLab/AT2
+      .
+  - paper_type: REFERENCED
+    title: 'SelfCite: Self-Supervised Alignment for Context Attribution in Large Language
+      Models'
+    paperId: b5b283f02810d1ab94e9ddfaecdca02e39f93011
+    year: 2025
+    abstract: 'We introduce SelfCite, a novel self-supervised approach that aligns
+      LLMs to generate high-quality, fine-grained, sentence-level citations for the
+      statements in their generated responses. Instead of only relying on costly and
+      labor-intensive annotations, SelfCite leverages a reward signal provided by
+      the LLM itself through context ablation: If a citation is necessary, removing
+      the cited text from the context should prevent the same response; if sufficient,
+      retaining the cited text alone should preserve the same response. This reward
+      can guide the inference-time best-of-N sampling strategy to improve citation
+      quality significantly, as well as be used in preference optimization to directly
+      fine-tune the models for generating better citations. The effectiveness of SelfCite
+      is demonstrated by increasing citation F1 up to 5.3 points on the LongBench-Cite
+      benchmark across five long-form question answering tasks. The source code is
+      available at https://github.com/facebookresearch/SelfCite'
+  - paper_type: REFERENCED
+    title: DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning
+    paperId: 2eed1fad9bbf887d4395de40f20144c4fafefd7f
+    year: 2025
+    abstract: General reasoning represents a long-standing and formidable challenge
+      in artificial intelligence (AI). Recent breakthroughs, exemplified by large
+      language models (LLMs)1,2 and chain-of-thought (CoT) prompting3, have achieved
+      considerable success on foundational reasoning tasks. However, this success
+      is heavily contingent on extensive human-annotated demonstrations and the capabilities
+      of models are still insufficient for more complex problems. Here we show that
+      the reasoning abilities of LLMs can be incentivized through pure reinforcement
+      learning (RL), obviating the need for human-labelled reasoning trajectories.
+      The proposed RL framework facilitates the emergent development of advanced reasoning
+      patterns, such as self-reflection, verification and dynamic strategy adaptation.
+      Consequently, the trained model achieves superior performance on verifiable
+      tasks such as mathematics, coding competitions and STEM fields, surpassing its
+      counterparts trained through conventional supervised learning on human demonstrations.
+      Moreover, the emergent reasoning patterns exhibited by these large-scale models
+      can be systematically used to guide and enhance the reasoning capabilities of
+      smaller models. A new artificial intelligence model, DeepSeek-R1, is introduced,
+      demonstrating that the reasoning abilities of large language models can be incentivized
+      through pure reinforcement learning, removing the need for human-annotated demonstrations.
+  - paper_type: REFERENCED
+    title: Qwen2.5 Technical Report
+    paperId: 88aa6b1f37d1fd8e0a40499ce9bb87873f03aaa8
+    year: 2024
+    abstract: 'In this report, we introduce Qwen2.5, a comprehensive series of large
+      language models (LLMs) designed to meet diverse needs. Compared to previous
+      iterations, Qwen 2.5 has been significantly improved during both the pre-training
+      and post-training stages. In terms of pre-training, we have scaled the high-quality
+      pre-training datasets from the previous 7 trillion tokens to 18 trillion tokens.
+      This provides a strong foundation for common sense, expert knowledge, and reasoning
+      capabilities. In terms of post-training, we implement intricate supervised finetuning
+      with over 1 million samples, as well as multistage reinforcement learning. Post-training
+      techniques enhance human preference, and notably improve long text generation,
+      structural data analysis, and instruction following. To handle diverse and varied
+      use cases effectively, we present Qwen2.5 LLM series in rich sizes. Open-weight
+      offerings include base and instruction-tuned models, with quantized versions
+      available. In addition, for hosted solutions, the proprietary models currently
+      include two mixture-of-experts (MoE) variants: Qwen2.5-Turbo and Qwen2.5-Plus,
+      both available from Alibaba Cloud Model Studio. Qwen2.5 has demonstrated top-tier
+      performance on a wide range of benchmarks evaluating language understanding,
+      reasoning, mathematics, coding, human preference alignment, etc. Specifically,
+      the open-weight flagship Qwen2.5-72B-Instruct outperforms a number of open and
+      proprietary models and demonstrates competitive performance to the state-of-the-art
+      open-weight model, Llama-3-405B-Instruct, which is around 5 times larger. Qwen2.5-Turbo
+      and Qwen2.5-Plus offer superior cost-effectiveness while performing competitively
+      against GPT-4o-mini and GPT-4o respectively. Additionally, as the foundation,
+      Qwen2.5 models have been instrumental in training specialized models such as
+      Qwen2.5-Math, Qwen2.5-Coder, QwQ, and multimodal models.'
+  - paper_type: REFERENCED
+    title: 'AttriBoT: A Bag of Tricks for Efficiently Approximating Leave-One-Out
+      Context Attribution'
+    paperId: 1ea6fd882be428f7a98220599edf19c113c24bd3
+    year: 2024
+    abstract: The influence of contextual input on the behavior of large language
+      models (LLMs) has prompted the development of context attribution methods that
+      aim to quantify each context span's effect on an LLM's generations. The leave-one-out
+      (LOO) error, which measures the change in the likelihood of the LLM's response
+      when a given span of the context is removed, provides a principled way to perform
+      context attribution, but can be prohibitively expensive to compute for large
+      models. In this work, we introduce AttriBoT, a series of novel techniques for
+      efficiently computing an approximation of the LOO error for context attribution.
+      Specifically, AttriBoT uses cached activations to avoid redundant operations,
+      performs hierarchical attribution to reduce computation, and emulates the behavior
+      of large target models with smaller proxy models. Taken together, AttriBoT can
+      provide a>300x speedup while remaining more faithful to a target model's LOO
+      error than prior context attribution methods. This stark increase in performance
+      makes computing context attributions for a given response 30x faster than generating
+      the response itself, empowering real-world applications that require computing
+      attributions at scale. We release a user-friendly and efficient implementation
+      of AttriBoT to enable efficient LLM interpretability as well as encourage future
+      development of efficient context attribution methods.
+  - paper_type: REFERENCED
+    title: Do I Know This Entity? Knowledge Awareness and Hallucinations in Language
+      Models
+    paperId: ee480ff85412144887ab8f48eef37db273d9d952
+    year: 2024
+    abstract: 'Hallucinations in large language models are a widespread problem, yet
+      the mechanisms behind whether models will hallucinate are poorly understood,
+      limiting our ability to solve this problem. Using sparse autoencoders as an
+      interpretability tool, we discover that a key part of these mechanisms is entity
+      recognition, where the model detects if an entity is one it can recall facts
+      about. Sparse autoencoders uncover meaningful directions in the representation
+      space, these detect whether the model recognizes an entity, e.g. detecting it
+      doesn''t know about an athlete or a movie. This suggests that models can have
+      self-knowledge: internal representations about their own capabilities. These
+      directions are causally relevant: capable of steering the model to refuse to
+      answer questions about known entities, or to hallucinate attributes of unknown
+      entities when it would otherwise refuse. We demonstrate that despite the sparse
+      autoencoders being trained on the base model, these directions have a causal
+      effect on the chat model''s refusal behavior, suggesting that chat finetuning
+      has repurposed this existing mechanism. Furthermore, we provide an initial exploration
+      into the mechanistic role of these directions in the model, finding that they
+      disrupt the attention of downstream heads that typically move entity attributes
+      to the final token.'
+  - paper_type: REFERENCED
+    title: 'The Semantic Hub Hypothesis: Language Models Share Semantic Representations
+      Across Languages and Modalities'
+    paperId: ba2fa0d58d379000d428d69ba2cfc428b1f2cdef
+    year: 2024
+    abstract: Modern language models can process inputs across diverse languages and
+      modalities. We hypothesize that models acquire this capability through learning
+      a shared representation space across heterogeneous data types (e.g., different
+      languages and modalities), which places semantically similar inputs near one
+      another, even if they are from different modalities/languages. We term this
+      the semantic hub hypothesis, following the hub-and-spoke model from neuroscience
+      (Patterson et al., 2007) which posits that semantic knowledge in the human brain
+      is organized through a transmodal semantic"hub"which integrates information
+      from various modality-specific"spokes"regions. We first show that model representations
+      for semantically equivalent inputs in different languages are similar in the
+      intermediate layers, and that this space can be interpreted using the model's
+      dominant pretraining language via the logit lens. This tendency extends to other
+      data types, including arithmetic expressions, code, and visual/audio inputs.
+      Interventions in the shared representation space in one data type also predictably
+      affect model outputs in other data types, suggesting that this shared representations
+      space is not simply a vestigial byproduct of large-scale training on broad data,
+      but something that is actively utilized by the model during input processing.
+  - paper_type: REFERENCED
+    title: 'ReDeEP: Detecting Hallucination in Retrieval-Augmented Generation via
+      Mechanistic Interpretability'
+    paperId: f3658afcd181e4078e1e96ff86eac224fd92faab
+    year: 2024
+    abstract: Retrieval-Augmented Generation (RAG) models are designed to incorporate
+      external knowledge, reducing hallucinations caused by insufficient parametric
+      (internal) knowledge. However, even with accurate and relevant retrieved content,
+      RAG models can still produce hallucinations by generating outputs that conflict
+      with the retrieved information. Detecting such hallucinations requires disentangling
+      how Large Language Models (LLMs) utilize external and parametric knowledge.
+      Current detection methods often focus on one of these mechanisms or without
+      decoupling their intertwined effects, making accurate detection difficult. In
+      this paper, we investigate the internal mechanisms behind hallucinations in
+      RAG scenarios. We discover hallucinations occur when the Knowledge FFNs in LLMs
+      overemphasize parametric knowledge in the residual stream, while Copying Heads
+      fail to effectively retain or integrate external knowledge from retrieved content.
+      Based on these findings, we propose ReDeEP, a novel method that detects hallucinations
+      by decoupling LLM's utilization of external context and parametric knowledge.
+      Our experiments show that ReDeEP significantly improves RAG hallucination detection
+      accuracy. Additionally, we introduce AARF, which mitigates hallucinations by
+      modulating the contributions of Knowledge FFNs and Copying Heads.
+  - paper_type: REFERENCED
+    title: Inference Scaling for Long-Context Retrieval Augmented Generation
+    paperId: 29528d8cb030a65f62a35b1237f1f5483077ad0a
+    year: 2024
+    abstract: 'The scaling of inference computation has unlocked the potential of
+      long-context large language models (LLMs) across diverse settings. For knowledge-intensive
+      tasks, the increased compute is often allocated to incorporate more external
+      knowledge. However, without effectively utilizing such knowledge, solely expanding
+      context does not always enhance performance. In this work, we investigate inference
+      scaling for retrieval augmented generation (RAG), exploring the combination
+      of multiple strategies beyond simply increasing the quantity of knowledge, including
+      in-context learning and iterative prompting. These strategies provide additional
+      flexibility to scale test-time computation (e.g., by increasing retrieved documents
+      or generation steps), thereby enhancing LLMs'' ability to effectively acquire
+      and utilize contextual information. We address two key questions: (1) How does
+      RAG performance benefit from the scaling of inference computation when optimally
+      configured? (2) Can we predict the optimal test-time compute allocation for
+      a given budget by modeling the relationship between RAG performance and inference
+      parameters? Our observations reveal that increasing inference computation leads
+      to nearly linear gains in RAG performance when optimally allocated, a relationship
+      we describe as the inference scaling laws for RAG. Building on this, we further
+      develop the computation allocation model to estimate RAG performance across
+      different inference configurations. The model predicts optimal inference parameters
+      under various computation constraints, which align closely with the experimental
+      results. By applying these optimal configurations, we demonstrate that scaling
+      inference compute on long-context LLMs achieves up to 58.9% gains on benchmark
+      datasets compared to standard RAG.'
+  - paper_type: REFERENCED
+    title: Measuring and Enhancing Trustworthiness of LLMs in RAG through Grounded
+      Attributions and Learning to Refuse
+    paperId: da55dae285d8a71752accb00cb4ce1b41bc647eb
+    year: 2024
+    abstract: LLMs are an integral component of retrieval-augmented generation (RAG)
+      systems. While many studies focus on evaluating the overall quality of end-to-end
+      RAG systems, there is a gap in understanding the appropriateness of LLMs for
+      the RAG task. To address this, we introduce Trust-Score, a holistic metric that
+      evaluates the trustworthiness of LLMs within the RAG framework. Our results
+      show that various prompting methods, such as in-context learning, fail to effectively
+      adapt LLMs to the RAG task as measured by Trust-Score. Consequently, we propose
+      Trust-Align, a method to align LLMs for improved Trust-Score performance. 26
+      out of 27 models aligned using Trust-Align substantially outperform competitive
+      baselines on ASQA, QAMPARI, and ELI5. Specifically, in LLaMA-3-8b, Trust-Align
+      outperforms FRONT on ASQA (up 12.56), QAMPARI (up 36.04), and ELI5 (up 17.69).
+      Trust-Align also significantly enhances models' ability to correctly refuse
+      and provide quality citations. We also demonstrate the effectiveness of Trust-Align
+      across different open-weight models, including the LLaMA series (1b to 8b),
+      Qwen-2.5 series (0.5b to 7b), and Phi3.5 (3.8b). We release our code at https://github.com/declare-lab/trust-align.
+  - paper_type: REFERENCED
+    title: 'ContextCite: Attributing Model Generation to Context'
+    paperId: 8f9e36fec68bdac12807140f7f105021bb9d8121
+    year: 2024
+    abstract: 'How do language models use information provided as context when generating
+      a response? Can we infer whether a particular generated statement is actually
+      grounded in the context, a misinterpretation, or fabricated? To help answer
+      these questions, we introduce the problem of context attribution: pinpointing
+      the parts of the context (if any) that led a model to generate a particular
+      statement. We then present ContextCite, a simple and scalable method for context
+      attribution that can be applied on top of any existing language model. Finally,
+      we showcase the utility of ContextCite through three applications: (1) helping
+      verify generated statements (2) improving response quality by pruning the context
+      and (3) detecting poisoning attacks. We provide code for ContextCite at https://github.com/MadryLab/context-cite.'
+  - paper_type: REFERENCED
+    title: 'Gemma 2: Improving Open Language Models at a Practical Size'
+    paperId: ec2ce4e38af8bc82f1b8928ba51a84911bad0cc6
+    year: 2024
+    abstract: In this work, we introduce Gemma 2, a new addition to the Gemma family
+      of lightweight, state-of-the-art open models, ranging in scale from 2 billion
+      to 27 billion parameters. In this new version, we apply several known technical
+      modifications to the Transformer architecture, such as interleaving local-global
+      attentions (Beltagy et al., 2020a) and group-query attention (Ainslie et al.,
+      2023). We also train the 2B and 9B models with knowledge distillation (Hinton
+      et al., 2015) instead of next token prediction. The resulting models deliver
+      the best performance for their size, and even offer competitive alternatives
+      to models that are 2-3 times bigger. We release all our models to the community.
+  - paper_type: REFERENCED
+    title: 'Answer, Assemble, Ace: Understanding How LMs Answer Multiple Choice Questions'
+    paperId: be897bb00435f9189bd0305f1b9522d6de0177f8
+    year: 2024
+    abstract: 'Multiple-choice question answering (MCQA) is a key competence of performant
+      transformer language models that is tested by mainstream benchmarks. However,
+      recent evidence shows that models can have quite a range of performance, particularly
+      when the task format is diversified slightly (such as by shuffling answer choice
+      order). In this work we ask: how do successful models perform formatted MCQA?
+      We employ vocabulary projection and activation patching methods to localize
+      key hidden states that encode relevant information for predicting the correct
+      answer. We find that the prediction of a specific answer symbol is causally
+      attributed to a few middle layers, and specifically their multi-head self-attention
+      mechanisms. We show that subsequent layers increase the probability of the predicted
+      answer symbol in vocabulary space, and that this probability increase is associated
+      with a sparse set of attention heads with unique roles. We additionally uncover
+      differences in how different models adjust to alternative symbols. Finally,
+      we demonstrate that a synthetic task can disentangle sources of model error
+      to pinpoint when a model has learned formatted MCQA, and show that logit differences
+      between answer choice tokens continue to grow over the course of training.'
+  - paper_type: REFERENCED
+    title: 'Eliminating Position Bias of Language Models: A Mechanistic Approach'
+    paperId: 6baf554c223cb4eea666efa2d1eb507a60823808
+    year: 2024
+    abstract: 'Position bias has proven to be a prevalent issue of modern language
+      models (LMs), where the models prioritize content based on its position within
+      the given context. This bias often leads to unexpected model failures and hurts
+      performance, robustness, and reliability across various applications. Our mechanistic
+      analysis attributes the position bias to two components employed in nearly all
+      state-of-the-art LMs: causal attention and relative positional encodings. Based
+      on the analyses, we propose to eliminate position bias (e.g., different retrieved
+      documents'' orders in QA affect performance) with a training-free zero-shot
+      approach. Our method changes the causal attention to bidirectional attention
+      between documents and utilizes model attention values to decide the relative
+      orders of documents instead of using the order provided in input prompts, therefore
+      enabling Position-INvariant inferencE (PINE) at the document level. By eliminating
+      position bias, models achieve better performance and reliability in downstream
+      tasks, including LM-as-a-judge, retrieval-augmented QA, molecule generation,
+      and math reasoning. Notably, PINE is especially useful when adapting LMs for
+      evaluating reasoning pairs: it consistently provides 8 to 10 percentage points
+      performance gains, making Llama-3-70B-Instruct perform even better than GPT-4-0125-preview
+      and GPT-4o-2024-08-06 on the RewardBench reasoning set.'
+  - paper_type: REFERENCED
+    title: Model Internals-based Answer Attribution for Trustworthy Retrieval-Augmented
+      Generation
+    paperId: 90193735c3a84cf608409007df1bf409fd6635c6
+    year: 2024
+    abstract: Ensuring the verifiability of model answers is a fundamental challenge
+      for retrieval-augmented generation (RAG) in the question answering (QA) domain.
+      Recently, self-citation prompting was proposed to make large language models
+      (LLMs) generate citations to supporting documents along with their answers.
+      However, self-citing LLMs often struggle to match the required format, refer
+      to non-existent sources, and fail to faithfully reflect LLMs’ context usage
+      throughout the generation. In this work, we present MIRAGE – Model Internals-based
+      RAG Explanations – a plug-and-play approach using model internals for faithful
+      answer attribution in RAG applications. MIRAGE detects context-sensitive answer
+      tokens and pairs them with retrieved documents contributing to their prediction
+      via saliency methods. We evaluate our proposed approach on a multilingual extractive
+      QA dataset, finding high agreement with human answer attribution. On open-ended
+      QA, MIRAGE achieves citation quality and efficiency comparable to self-citation
+      while also allowing for a finer-grained control of attribution parameters. Our
+      qualitative evaluation highlights the faithfulness of MIRAGE’s attributions
+      and underscores the promising application of model internals for RAG answer
+      attribution. Code and data released at https://github.com/Betswish/MIRAGE.
+  - paper_type: REFERENCED
+    title: 'Anchored Answers: Unravelling Positional Bias in GPT-2''s Multiple-Choice
+      Questions'
+    paperId: 8ef5a5465bf310717ec737adfe1ccdc7a8108bcb
+    year: 2024
+    abstract: Large Language Models (LLMs), such as the GPT-4 and LLaMA families,
+      have demonstrated considerable success across diverse tasks, including multiple-choice
+      questions (MCQs). However, these models exhibit a positional bias, particularly
+      an even worse anchored bias in the GPT-2 family, where they consistently favour
+      the first choice 'A' in MCQs during inference. This anchored bias challenges
+      the integrity of GPT-2's decision-making process, as it skews performance based
+      on the position rather than the content of the choices in MCQs. In this study,
+      we utilise the mechanistic interpretability approach to identify the internal
+      modules within GPT-2 models responsible for this bias. We focus on the Multi-Layer
+      Perceptron (MLP) layers and attention heads, using the"logit lens"method to
+      trace and modify the specific value vectors that contribute to the bias. By
+      updating these vectors within MLP and recalibrating attention patterns to neutralise
+      the preference for the first choice 'A', we effectively mitigate the anchored
+      bias. Our interventions not only mitigate the bias but also improve the overall
+      MCQ prediction accuracy for the GPT-2 family across various datasets. This work
+      represents the first comprehensive mechanistic analysis of anchored bias from
+      the failing cases in MCQs within the GPT-2 models, introducing targeted, minimal-intervention
+      strategies that significantly enhance GPT2 model robustness and accuracy in
+      MCQs. Our code is available at https://github.com/ruizheliUOA/Anchored_Bias_GPT2.
+  - paper_type: REFERENCED
+    title: Retrieval Head Mechanistically Explains Long-Context Factuality
+    paperId: edd705ebe3546272b7fe952e2ed6088200adad76
+    year: 2024
+    abstract: 'Despite the recent progress in long-context language models, it remains
+      elusive how transformer-based models exhibit the capability to retrieve relevant
+      information from arbitrary locations within the long context. This paper aims
+      to address this question. Our systematic investigation across a wide spectrum
+      of models reveals that a special type of attention heads are largely responsible
+      for retrieving information, which we dub retrieval heads. We identify intriguing
+      properties of retrieval heads:(1) universal: all the explored models with long-context
+      capability have a set of retrieval heads; (2) sparse: only a small portion (less
+      than 5\%) of the attention heads are retrieval. (3) intrinsic: retrieval heads
+      already exist in models pretrained with short context. When extending the context
+      length by continual pretraining, it is still the same set of heads that perform
+      information retrieval. (4) dynamically activated: take Llama-2 7B for example,
+      12 retrieval heads always attend to the required information no matter how the
+      context is changed. The rest of the retrieval heads are activated in different
+      contexts. (5) causal: completely pruning retrieval heads leads to failure in
+      retrieving relevant information and results in hallucination, while pruning
+      random non-retrieval heads does not affect the model''s retrieval ability. We
+      further show that retrieval heads strongly influence chain-of-thought (CoT)
+      reasoning, where the model needs to frequently refer back the question and previously-generated
+      context. Conversely, tasks where the model directly generates the answer using
+      its intrinsic knowledge are less impacted by masking out retrieval heads. These
+      observations collectively explain which internal part of the model seeks information
+      from the input tokens. We believe our insights will foster future research on
+      reducing hallucination, improving reasoning, and compressing the KV cache.'
+  - paper_type: REFERENCED
+    title: 'Attribute First, then Generate: Locally-attributable Grounded Text Generation'
+    paperId: a54204cbbf2b117cb472fd0557ef13d1b3d8bead
+    year: 2024
+    abstract: 'Recent efforts to address hallucinations in Large Language Models (LLMs)
+      have focused on attributed text generation, which supplements generated texts
+      with citations of supporting sources for post-generation fact-checking and corrections.
+      Yet, these citations often point to entire documents or paragraphs, burdening
+      users with extensive verification work. In this paper, we introduce a locally-attributable
+      text generation approach, prioritizing concise attributions. Our method, named"Attribute
+      First, then Generate", breaks down the conventional end-to-end generation process
+      into three intuitive steps: content selection, sentence planning, and sequential
+      sentence generation. By initially identifying relevant source segments ("select
+      first") and then conditioning the generation process on them ("then generate"),
+      we ensure these segments also act as the output''s fine-grained attributions
+      ("select"becomes"attribute"). Tested on Multi-document Summarization and Long-form
+      Question-answering, our method not only yields more concise citations than the
+      baselines but also maintains - and in some cases enhances - both generation
+      quality and attribution accuracy. Furthermore, it significantly reduces the
+      time required for fact verification by human assessors.'
+  - paper_type: REFERENCED
+    title: 'Backtracing: Retrieving the Cause of the Query'
+    paperId: c41b8b9d8784051c1f50da9ffa11e33f7dbbde75
+    year: 2024
+    abstract: 'Many online content portals allow users to ask questions to supplement
+      their understanding (e.g., of lectures). While information retrieval (IR) systems
+      may provide answers for such user queries, they do not directly assist content
+      creators—such as lecturers who want to improve their content—identify segments
+      that caused a user to ask those questions.We introduce the task of backtracing,
+      in which systems retrieve the text segment that most likely caused a user query.We
+      formalize three real-world domains for which backtracing is important in improving
+      content delivery and communication: understanding the cause of (a) student confusion
+      in the Lecture domain, (b) reader curiosity in the News Article domain, and
+      (c) user emotion in the Conversation domain.We evaluate the zero-shot performance
+      of popular information retrieval methods and language modeling methods, including
+      bi-encoder, re-ranking and likelihood-based methods and ChatGPT.While traditional
+      IR systems retrieve semantically relevant information (e.g., details on “projection
+      matrices” for a query “does projecting multiple times still lead to the same
+      point?”), they often miss the causally relevant context (e.g., the lecturer
+      states “projecting twice gets me the same answer as one projection”). Our results
+      show that there is room for improvement on backtracing and it requires new retrieval
+      approaches.We hope our benchmark serves to improve future retrieval systems
+      for backtracing, spawning systems that refine content generation and identify
+      linguistic triggers influencing user queries.'
+  - paper_type: REFERENCED
+    title: 'Backward Lens: Projecting Language Model Gradients into the Vocabulary
+      Space'
+    paperId: a893c8d9eac0b562161278ef5b135f4b15fc6738
+    year: 2024
+    abstract: Understanding how Transformer-based Language Models (LMs) learn and
+      recall information is a key goal of the deep learning community. Recent interpretability
+      methods project weights and hidden states obtained from the forward pass to
+      the models’ vocabularies, helping to uncover how information flows within LMs.
+      In this work, we extend this methodology to LMs’ backward pass and gradients.
+      We first prove that a gradient matrix can be cast as a low-rank linear combination
+      of its forward and backward passes’ inputs. We then develop methods to project
+      these gradients into vocabulary items and explore the mechanics of how new information
+      is stored in the LMs’ neurons.
+  - paper_type: REFERENCED
+    title: Grounding Language Model with Chunking-Free In-Context Retrieval
+    paperId: 84e6665a27552a46a18ae18833ebf7e6871d5cc3
+    year: 2024
+    abstract: This paper presents a novel Chunking-Free In-Context (CFIC) retrieval
+      approach, specifically tailored for Retrieval-Augmented Generation (RAG) systems.
+      Traditional RAG systems often struggle with grounding responses using precise
+      evidence text due to the challenges of processing lengthy documents and filtering
+      out irrelevant content. Commonly employed solutions, such as document chunking
+      and adapting language models to handle longer contexts, have their limitations.
+      These methods either disrupt the semantic coherence of the text or fail to effectively
+      address the issues of noise and inaccuracy in evidence retrieval. CFIC addresses
+      these challenges by circumventing the conventional chunking process. It utilizes
+      the encoded hidden states of documents for in-context retrieval, employing auto-aggressive
+      decoding to accurately identify the specific evidence text required for user
+      queries, eliminating the need for chunking. CFIC is further enhanced by incorporating
+      two decoding strategies, namely Constrained Sentence Prefix Decoding and Skip
+      Decoding. These strategies not only improve the efficiency of the retrieval
+      process but also ensure that the fidelity of the generated grounding text evidence
+      is maintained. Our evaluations of CFIC on a range of open QA datasets demonstrate
+      its superiority in retrieving relevant and accurate evidence, offering a significant
+      improvement over traditional methods. By doing away with the need for document
+      chunking, CFIC presents a more streamlined, effective, and efficient retrieval
+      solution, making it a valuable advancement in the field of RAG systems.
+  - paper_type: REFERENCED
+    title: Unifying Corroborative and Contributive Attributions in Large Language
+      Models
+    paperId: cd370a4b149a3ffcebc8f2973952e82f723a973b
+    year: 2023
+    abstract: 'As businesses, products, and services spring up around large language
+      models, the trustworthiness of these models hinges on the verifiability of their
+      outputs. However, methods for explaining language model outputs largely fall
+      across two distinct fields of study which both use the term "attribution" to
+      refer to entirely separate techniques: citation generation and training data
+      attribution. In many modern applications, such as legal document generation
+      and medical question answering, both types of attributions are important. In
+      this work, we argue for and present a unified framework of large language model
+      attributions. We show how existing methods of different types of attribution
+      fall under the unified framework. We also use the framework to discuss real-world
+      use cases where one or both types of attributions are required. We believe that
+      this unified framework will guide the use case driven development of systems
+      that leverage both types of attribution, as well as the standardization of their
+      evaluation.'
+  - paper_type: REFERENCED
+    title: Effective Large Language Model Adaptation for Improved Grounding and Citation
+      Generation
+    paperId: b2ec73899bec2c8ca4c8d96dee39ff2612c9aa57
+    year: 2023
+    abstract: Large language models (LLMs) have achieved remarkable advancements in
+      natural language understanding and generation. However, one major issue towards
+      their widespread deployment in the real world is that they can generate “hallucinated”
+      answers that are not factual.Towards this end, this paper focuses on improving
+      LLMs by grounding their responses in retrieved passages and by providing citations.
+      We propose a new framework, AGREE, Adaptation for GRounding EnhancEment, that
+      improves the grounding from a holistic perspective. Our framework tunes LLMs
+      to self-ground the claims in their responses and provide accurate citations
+      to retrieved documents. This tuning on top of the pre-trained LLMs requires
+      well-grounded responses (with citations) for paired queries, for which we introduce
+      a method that can automatically construct such data from unlabeled queries.
+      The self-grounding capability of tuned LLMs further grants them a test-time
+      adaptation (TTA) capability that can actively retrieve passages to support the
+      claims that have not been grounded, which iteratively improves the responses
+      of LLMs. Across five datasets and two LLMs, our results show that the proposed
+      tuning-based framework generates superior grounded responses with more accurate
+      citations compared to prompting-based approaches and post-hoc citing-based approaches.
+  - paper_type: REFERENCED
+    title: 'Attention Satisfies: A Constraint-Satisfaction Lens on Factual Errors
+      of Language Models'
+    paperId: fdc75b7b51ca98e555a4a8f0bc261e76bac6fb70
+    year: 2023
+    abstract: We investigate the internal behavior of Transformer-based Large Language
+      Models (LLMs) when they generate factually incorrect text. We propose modeling
+      factual queries as constraint satisfaction problems and use this framework to
+      investigate how the LLM interacts internally with factual constraints. We find
+      a strong positive relationship between the LLM's attention to constraint tokens
+      and the factual accuracy of generations. We curate a suite of 10 datasets containing
+      over 40,000 prompts to study the task of predicting factual errors with the
+      Llama-2 family across all scales (7B, 13B, 70B). We propose SAT Probe, a method
+      probing attention patterns, that can predict factual errors and fine-grained
+      constraint satisfaction, and allow early error identification. The approach
+      and findings take another step towards using the mechanistic understanding of
+      LLMs to enhance their reliability.
+  - paper_type: REFERENCED
+    title: 'PURR: Efficiently Editing Language Model Hallucinations by Denoising Language
+      Model Corruptions'
+    paperId: 7db7653c581d7823cb9c328f2d742ec70d7a0ce4
+    year: 2023
+    abstract: 'The remarkable capabilities of large language models have been accompanied
+      by a persistent drawback: the generation of false and unsubstantiated claims
+      commonly known as"hallucinations". To combat this issue, recent research has
+      introduced approaches that involve editing and attributing the outputs of language
+      models, particularly through prompt-based editing. However, the inference cost
+      and speed of using large language models for editing currently bottleneck prompt-based
+      methods. These bottlenecks motivate the training of compact editors, which is
+      challenging due to the scarcity of training data for this purpose. To overcome
+      these challenges, we exploit the power of large language models to introduce
+      corruptions (i.e., noise) into text and subsequently fine-tune compact editors
+      to denoise the corruptions by incorporating relevant evidence. Our methodology
+      is entirely unsupervised and provides us with faux hallucinations for training
+      in any domain. Our Petite Unsupervised Research and Revision model, PURR, not
+      only improves attribution over existing editing methods based on fine-tuning
+      and prompting, but also achieves faster execution times by orders of magnitude.'
+  - paper_type: REFERENCED
+    title: Enabling Large Language Models to Generate Text with Citations
+    paperId: e7c97e953849f1a8e5d85ceb4cfcc0a5d54d2365
+    year: 2023
+    abstract: Large language models (LLMs) have emerged as a widely-used tool for
+      information seeking, but their generated outputs are prone to hallucination.
+      In this work, our aim is to allow LLMs to generate text with citations, improving
+      their factual correctness and verifiability. Existing work mainly relies on
+      commercial search engines and human evaluation, making it challenging to reproduce
+      and compare different modeling approaches. We propose ALCE, the first benchmark
+      for Automatic LLMs' Citation Evaluation. ALCE collects a diverse set of questions
+      and retrieval corpora and requires building end-to-end systems to retrieve supporting
+      evidence and generate answers with citations. We develop automatic metrics along
+      three dimensions -- fluency, correctness, and citation quality -- and demonstrate
+      their strong correlation with human judgements. Our experiments with state-of-the-art
+      LLMs and novel prompting strategies show that current systems have considerable
+      room for improvement -- For example, on the ELI5 dataset, even the best models
+      lack complete citation support 50% of the time. Our analyses further highlight
+      promising future directions, including developing better retrievers, advancing
+      long-context LLMs, and improving the ability to synthesize information from
+      multiple sources.
+  - paper_type: REFERENCED
+    title: Explaining How Transformers Use Context to Build Predictions
+    paperId: 01a659968a6511e590f0e37a81eb25e53fa2c752
+    year: 2023
+    abstract: Language Generation Models produce words based on the previous context.
+      Although existing methods offer input attributions as explanations for a model’s
+      prediction, it is still unclear how prior words affect the model’s decision
+      throughout the layers. In this work, we leverage recent advances in explainability
+      of the Transformer and present a procedure to analyze models for language generation.
+      Using contrastive examples, we compare the alignment of our explanations with
+      evidence of the linguistic phenomena, and show that our method consistently
+      aligns better than gradient-based and perturbation-based baselines. Then, we
+      investigate the role of MLPs inside the Transformer and show that they learn
+      features that help the model predict words that are grammatically acceptable.
+      Lastly, we apply our method to Neural Machine Translation models, and demonstrate
+      that they generate human-like source-target alignments for building predictions.
+  - paper_type: REFERENCED
+    title: Automatic Evaluation of Attribution by Large Language Models
+    paperId: acf90b4d165690fe27c62c4af1a28d540c784000
+    year: 2023
+    abstract: 'A recent focus of large language model (LLM) development, as exemplified
+      by generative search engines, is to incorporate external references to generate
+      and support its claims. However, evaluating the attribution, i.e., verifying
+      whether the generated statement is fully supported by the cited reference, remains
+      an open problem. Although human evaluation is common practice, it is costly
+      and time-consuming. In this paper, we investigate the automatic evaluation of
+      attribution given by LLMs. We begin by defining different types of attribution
+      errors, and then explore two approaches for automatic evaluation: prompting
+      LLMs and fine-tuning smaller LMs. The fine-tuning data is repurposed from related
+      tasks such as question answering, fact-checking, natural language inference,
+      and summarization. We manually curate a set of test examples covering 12 domains
+      from a generative search engine, New Bing. Our results on this curated test
+      set and simulated examples from existing benchmarks highlight both promising
+      signals and challenges. We hope our problem formulation, testbeds, and findings
+      will help lay the foundation for future studies on this important problem.'
+  - paper_type: REFERENCED
+    title: Mass-Editing Memory in a Transformer
+    paperId: 2fe1ac0b09cc0f50eb83eef6c7c6b45ac8b12413
+    year: 2022
+    abstract: Recent work has shown exciting promise in updating large language models
+      with new memories, so as to replace obsolete information or add specialized
+      knowledge. However, this line of work is predominantly limited to updating single
+      associations. We develop MEMIT, a method for directly updating a language model
+      with many memories, demonstrating experimentally that it can scale up to thousands
+      of associations for GPT-J (6B) and GPT-NeoX (20B), exceeding prior work by orders
+      of magnitude. Our code and data are at https://memit.baulab.info.
+  - paper_type: REFERENCED
+    title: Training Compute-Optimal Large Language Models
+    paperId: 8342b592fe238f3d230e4959b06fd10153c45db1
+    year: 2022
+    abstract: 'We investigate the optimal model size and number of tokens for training
+      a transformer language model under a given compute budget. We find that current
+      large language models are significantly undertrained, a consequence of the recent
+      focus on scaling language models whilst keeping the amount of training data
+      constant. By training over 400 language models ranging from 70 million to over
+      16 billion parameters on 5 to 500 billion tokens, we find that for compute-optimal
+      training, the model size and the number of training tokens should be scaled
+      equally: for every doubling of model size the number of training tokens should
+      also be doubled. We test this hypothesis by training a predicted compute-optimal
+      model, Chinchilla, that uses the same compute budget as Gopher but with 70B
+      parameters and 4$\times$ more more data. Chinchilla uniformly and significantly
+      outperforms Gopher (280B), GPT-3 (175B), Jurassic-1 (178B), and Megatron-Turing
+      NLG (530B) on a large range of downstream evaluation tasks. This also means
+      that Chinchilla uses substantially less compute for fine-tuning and inference,
+      greatly facilitating downstream usage. As a highlight, Chinchilla reaches a
+      state-of-the-art average accuracy of 67.5% on the MMLU benchmark, greater than
+      a 7% improvement over Gopher.'
+  - paper_type: REFERENCED
+    title: Transformer Feed-Forward Layers Build Predictions by Promoting Concepts
+      in the Vocabulary Space
+    paperId: cf36236015c9f93f15bfafbf282f69e08bdc9c16
+    year: 2022
+    abstract: Transformer-based language models (LMs) are at the core of modern NLP,
+      but their internal prediction construction process is opaque and largely not
+      understood. In this work, we make a substantial step towards unveiling this
+      underlying prediction process, by reverse-engineering the operation of the feed-forward
+      network (FFN) layers, one of the building blocks of transformer models. We view
+      the token representation as a changing distribution over the vocabulary, and
+      the output from each FFN layer as an additive update to that distribution. Then,
+      we analyze the FFN updates in the vocabulary space, showing that each update
+      can be decomposed to sub-updates corresponding to single FFN parameter vectors,
+      each promoting concepts that are often human-interpretable. We then leverage
+      these findings for controlling LM predictions, where we reduce the toxicity
+      of GPT2 by almost 50%, and for improving computation efficiency with a simple
+      early exit rule, saving 20% of computation on average.
+  - paper_type: REFERENCED
+    title: Teaching language models to support answers with verified quotes
+    paperId: 8666f9f379389a5dff31e72fb0f992a37763ba41
+    year: 2022
+    abstract: 'Recent large language models often answer factual questions correctly.
+      But users can''t trust any given claim a model makes without fact-checking,
+      because language models can hallucinate convincing nonsense. In this work we
+      use reinforcement learning from human preferences (RLHP) to train"open-book"QA
+      models that generate answers whilst also citing specific evidence for their
+      claims, which aids in the appraisal of correctness. Supporting evidence is drawn
+      from multiple documents found via a search engine, or from a single user-provided
+      document. Our 280 billion parameter model, GopherCite, is able to produce answers
+      with high quality supporting evidence and abstain from answering when unsure.
+      We measure the performance of GopherCite by conducting human evaluation of answers
+      to questions in a subset of the NaturalQuestions and ELI5 datasets. The model''s
+      response is found to be high-quality 80\% of the time on this Natural Questions
+      subset, and 67\% of the time on the ELI5 subset. Abstaining from the third of
+      questions for which it is most unsure improves performance to 90\% and 80\%
+      respectively, approaching human baselines. However, analysis on the adversarial
+      TruthfulQA dataset shows why citation is only one part of an overall strategy
+      for safety and trustworthiness: not all claims supported by evidence are true.'
+  - paper_type: REFERENCED
+    title: Locating and Editing Factual Associations in GPT
+    paperId: 996445d847f06e99b0bd259345408a0cf1bce87e
+    year: 2022
+    abstract: We analyze the storage and recall of factual associations in autoregressive
+      transformer language models, finding evidence that these associations correspond
+      to localized, directly-editable computations. We first develop a causal intervention
+      for identifying neuron activations that are decisive in a model's factual predictions.
+      This reveals a distinct set of steps in middle-layer feed-forward modules that
+      mediate factual predictions while processing subject tokens. To test our hypothesis
+      that these computations correspond to factual association recall, we modify
+      feed-forward weights to update specific factual associations using Rank-One
+      Model Editing (ROME). We find that ROME is effective on a standard zero-shot
+      relation extraction (zsRE) model-editing task, comparable to existing methods.
+      To perform a more sensitive evaluation, we also evaluate ROME on a new dataset
+      of counterfactual assertions, on which it simultaneously maintains both specificity
+      and generalization, whereas other methods sacrifice one or another. Our results
+      confirm an important role for mid-layer feed-forward modules in storing factual
+      associations and suggest that direct manipulation of computational mechanisms
+      may be a feasible approach for model editing. The code, dataset, visualizations,
+      and an interactive demo notebook are available at https://rome.baulab.info/
+  - paper_type: REFERENCED
+    title: '♫ MuSiQue: Multihop Questions via Single-hop Question Composition'
+    paperId: ec307b17f193b14292206b65a1bcc95bfd8f02ed
+    year: 2021
+    abstract: Multihop reasoning remains an elusive goal as existing multihop benchmarks
+      are known to be largely solvable via shortcuts. Can we create a question answering
+      (QA) dataset that, by construction, requires proper multihop reasoning? To this
+      end, we introduce a bottom–up approach that systematically selects composable
+      pairs of single-hop questions that are connected, that is, where one reasoning
+      step critically relies on information from another. This bottom–up methodology
+      lets us explore a vast space of questions and add stringent filters as well
+      as other mechanisms targeting connected reasoning. It provides fine-grained
+      control over the construction process and the properties of the resulting k-hop
+      questions. We use this methodology to create MuSiQue-Ans, a new multihop QA
+      dataset with 25K 2–4 hop questions. Relative to existing datasets, MuSiQue-Ans
+      is more difficult overall (3× increase in human–machine gap), and harder to
+      cheat via disconnected reasoning (e.g., a single-hop model has a 30-point drop
+      in F1). We further add unanswerable contrast questions to produce a more stringent
+      dataset, MuSiQue-Full. We hope our datasets will help the NLP community develop
+      models that perform genuine multihop reasoning.1
+  - paper_type: REFERENCED
+    title: Knowledge Neurons in Pretrained Transformers
+    paperId: 2c871df72c52b58f05447fcb3afc838168d94505
+    year: 2021
+    abstract: Large-scale pretrained language models are surprisingly good at recalling
+      factual knowledge presented in the training corpus. In this paper, we present
+      preliminary studies on how factual knowledge is stored in pretrained Transformers
+      by introducing the concept of knowledge neurons. Specifically, we examine the
+      fill-in-the-blank cloze task for BERT. Given a relational fact, we propose a
+      knowledge attribution method to identify the neurons that express the fact.
+      We find that the activation of such knowledge neurons is positively correlated
+      to the expression of their corresponding facts. In our case studies, we attempt
+      to leverage knowledge neurons to edit (such as update, and erase) specific factual
+      knowledge without fine-tuning. Our results shed light on understanding the storage
+      of knowledge within pretrained Transformers.
+  - paper_type: REFERENCED
+    title: Transformer Feed-Forward Layers Are Key-Value Memories
+    paperId: 4a54d58a4b20e4f3af25cea3c188a12082a95e02
+    year: 2020
+    abstract: Feed-forward layers constitute two-thirds of a transformer model’s parameters,
+      yet their role in the network remains under-explored. We show that feed-forward
+      layers in transformer-based language models operate as key-value memories, where
+      each key correlates with textual patterns in the training examples, and each
+      value induces a distribution over the output vocabulary. Our experiments show
+      that the learned patterns are human-interpretable, and that lower layers tend
+      to capture shallow patterns, while upper layers learn more semantic ones. The
+      values complement the keys’ input patterns by inducing output distributions
+      that concentrate probability mass on tokens likely to appear immediately after
+      each pattern, particularly in the upper layers. Finally, we demonstrate that
+      the output of a feed-forward layer is a composition of its memories, which is
+      subsequently refined throughout the model’s layers via residual connections
+      to produce the final output distribution.
+  - paper_type: REFERENCED
+    title: 'TyDi QA: A Benchmark for Information-Seeking Question Answering in Typologically
+      Diverse Languages'
+    paperId: 83a820fe19944a7621238b8cfcc0b8a0cbc0f4b6
+    year: 2020
+    abstract: Abstract Confidently making progress on multilingual modeling requires
+      challenging, trustworthy evaluations. We present TyDi QA—a question answering
+      dataset covering 11 typologically diverse languages with 204K question-answer
+      pairs. The languages of TyDi QA are diverse with regard to their typology—the
+      set of linguistic features each language expresses—such that we expect models
+      performing well on this set to generalize across a large number of the world’s
+      languages. We present a quantitative analysis of the data quality and example-level
+      qualitative linguistic analyses of observed language phenomena that would not
+      be found in English-only corpora. To provide a realistic information-seeking
+      task and avoid priming effects, questions are written by people who want to
+      know the answer, but don’t know the answer yet, and the data is collected directly
+      in each language without the use of translation.
+  - paper_type: REFERENCED
+    title: Scaling Laws for Neural Language Models
+    paperId: e6c561d02500b2596a230b341a8eb8b921ca5bf2
+    year: 2020
+    abstract: We study empirical scaling laws for language model performance on the
+      cross-entropy loss. The loss scales as a power-law with model size, dataset
+      size, and the amount of compute used for training, with some trends spanning
+      more than seven orders of magnitude. Other architectural details such as network
+      width or depth have minimal effects within a wide range. Simple equations govern
+      the dependence of overfitting on model/dataset size and the dependence of training
+      speed on model size. These relationships allow us to determine the optimal allocation
+      of a fixed compute budget. Larger models are significantly more sample-efficient,
+      such that optimally compute-efficient training involves training very large
+      models on a relatively modest amount of data and stopping significantly before
+      convergence.
+  - paper_type: REFERENCED
+    title: 'HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering'
+    paperId: 22655979df781d222eaf812b0d325fa9adf11594
+    year: 2018
+    abstract: 'Existing question answering (QA) datasets fail to train QA systems
+      to perform complex reasoning and provide explanations for answers. We introduce
+      HotpotQA, a new dataset with 113k Wikipedia-based question-answer pairs with
+      four key features: (1) the questions require finding and reasoning over multiple
+      supporting documents to answer; (2) the questions are diverse and not constrained
+      to any pre-existing knowledge bases or knowledge schemas; (3) we provide sentence-level
+      supporting facts required for reasoning, allowing QA systems to reason with
+      strong supervision and explain the predictions; (4) we offer a new type of factoid
+      comparison questions to test QA systems’ ability to extract relevant facts and
+      perform necessary comparison. We show that HotpotQA is challenging for the latest
+      QA systems, and the supporting facts enable models to improve performance and
+      make explainable predictions.'
+  - paper_type: REFERENCED
+    title: Attention is All you Need
+    paperId: 204e3073870fae3d05bcbc2f6a8e263d9b72e776
+    year: 2017
+    abstract: The dominant sequence transduction models are based on complex recurrent
+      or convolutional neural networks in an encoder-decoder configuration. The best
+      performing models also connect the encoder and decoder through an attention
+      mechanism. We propose a new simple network architecture, the Transformer, based
+      solely on attention mechanisms, dispensing with recurrence and convolutions
+      entirely. Experiments on two machine translation tasks show these models to
+      be superior in quality while being more parallelizable and requiring significantly
+      less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German
+      translation task, improving over the existing best results, including ensembles
+      by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model
+      establishes a new single-model state-of-the-art BLEU score of 41.8 after training
+      for 3.5 days on eight GPUs, a small fraction of the training costs of the best
+      models from the literature. We show that the Transformer generalizes well to
+      other tasks by applying it successfully to English constituency parsing both
+      with large and limited training data.
+  - paper_type: REFERENCED
+    title: 'Steven Bird, Ewan Klein and Edward Loper: Natural Language Processing
+      with Python, Analyzing Text with the Natural Language Toolkit'
+    paperId: cfdd423c8672a7b178ea85d56079328df4eea647
+    year: 2010
+    abstract: null
+- paper_type: ICLR_2026
+  title: Automated Formalization via Conceptual Retrieval-Augmented LLMs
+  paperId: 0f6cf1dd8f7b5de47af24f0d9be653cde676a168
+  year: 2025
+  abstract: 'Interactive theorem provers (ITPs) require manual formalization, which
+    is labor-intensive and demands expert knowledge. While automated formalization
+    offers a potential solution, it faces two major challenges: model hallucination
+    (e.g., undefined predicates, symbol misuse, and version incompatibility) and the
+    semantic gap caused by ambiguous or missing premises in natural language descriptions.
+    To address these issues, we propose CRAMF, a Concept-driven Retrieval-Augmented
+    Mathematical Formalization framework. CRAMF enhances LLM-based autoformalization
+    by retrieving formal definitions of core mathematical concepts, providing contextual
+    grounding during code generation. However, applying retrieval-augmented generation
+    (RAG) in this setting is non-trivial due to the lack of structured knowledge bases,
+    the polymorphic nature of mathematical concepts, and the high precision required
+    in formal retrieval. We introduce a framework for automatically constructing a
+    concept-definition knowledge base from Mathlib4, the standard mathematical library
+    for the Lean 4 theorem prover, indexing over 26,000 formal definitions and 1,000+
+    core mathematical concepts. To address conceptual polymorphism, we propose contextual
+    query augmentation with domain- and application-level signals. In addition, we
+    design a dual-channel hybrid retrieval strategy with reranking to ensure accurate
+    and relevant definition retrieval. Experiments on miniF2F, ProofNet, and our newly
+    proposed AdvancedMath benchmark show that CRAMF can be seamlessly integrated into
+    LLM-based autoformalizers, yielding consistent improvements in translation accuracy,
+    achieving up to 62.1% and an average of 29.9% relative improvement.'
+  reference_count: 33
+  references:
+  - paper_type: REFERENCED
+    title: 'Mathesis: Towards Formal Theorem Proving from Natural Languages'
+    paperId: 819c9a89d99d9099b3237b27f8cebc7808be6b87
+    year: 2025
+    abstract: Recent advances in large language models show strong promise for formal
+      reasoning. However, most LLM-based theorem provers have long been constrained
+      by the need for expert-written formal statements as inputs, limiting their applicability
+      to real-world problems expressed in natural language. We tackle this gap with
+      Mathesis, the first end-to-end theorem proving pipeline processing informal
+      problem statements. It contributes Mathesis-Autoformalizer, the first autoformalizer
+      using reinforcement learning to enhance the formalization ability of natural
+      language problems, aided by our novel LeanScorer framework for nuanced formalization
+      quality assessment. It also proposes a Mathesis-Prover, which generates formal
+      proofs from the formalized statements. To evaluate the real-world applicability
+      of end-to-end formal theorem proving, we introduce Gaokao-Formal, a benchmark
+      of 488 complex problems from China's national college entrance exam. Our approach
+      is carefully designed, with a thorough study of each component. Experiments
+      demonstrate Mathesis's effectiveness, with the autoformalizer outperforming
+      the best baseline by 22% in pass-rate on Gaokao-Formal. The full system surpasses
+      other model combinations, achieving 64% accuracy on MiniF2F with pass@32 and
+      a state-of-the-art 18% on Gaokao-Formal.
+  - paper_type: REFERENCED
+    title: 'Right Is Not Enough: The Pitfalls of Outcome Supervision in Training LLMs
+      for Math Reasoning'
+    paperId: 9c61e82fe2e202e7e342bd02f50a5ed7d0a463c2
+    year: 2025
+    abstract: 'Outcome-rewarded Large Language Models (LLMs) have demonstrated remarkable
+      success in mathematical problem-solving. However, this success often masks a
+      critical issue: models frequently achieve correct answers through fundamentally
+      unsound reasoning processes, a phenomenon indicative of reward hacking. We introduce
+      MathOlympiadEval, a new dataset with fine-grained annotations, which reveals
+      a significant gap between LLMs''answer correctness and their low process correctness.
+      Existing automated methods like LLM-as-a-judge struggle to reliably detect these
+      reasoning flaws. To address this, we propose ParaStepVerifier, a novel methodology
+      for meticulous, step-by-step verification of mathematical solutions. ParaStepVerifier
+      identifies incorrect reasoning steps. Empirical results demonstrate that ParaStepVerifier
+      substantially improves the accuracy of identifying flawed solutions compared
+      to baselines, especially for complex, multi-step problems. This offers a more
+      robust path towards evaluating and training LLMs with genuine mathematical reasoning.'
+  - paper_type: REFERENCED
+    title: 'Autoformalization in the Era of Large Language Models: A Survey'
+    paperId: d6af11e864234d959db19eecd4425d0c5972fe67
+    year: 2025
+    abstract: Autoformalization, the process of transforming informal mathematical
+      propositions into verifiable formal representations, is a foundational task
+      in automated theorem proving, offering a new perspective on the use of mathematics
+      in both theoretical and applied domains. Driven by the rapid progress in artificial
+      intelligence, particularly large language models (LLMs), this field has witnessed
+      substantial growth, bringing both new opportunities and unique challenges. In
+      this survey, we provide a comprehensive overview of recent advances in autoformalization
+      from both mathematical and LLM-centric perspectives. We examine how autoformalization
+      is applied across various mathematical domains and levels of difficulty, and
+      analyze the end-to-end workflow from data preprocessing to model design and
+      evaluation. We further explore the emerging role of autoformalization in enhancing
+      the verifiability of LLM-generated outputs, highlighting its potential to improve
+      both the trustworthiness and reasoning capabilities of LLMs. Finally, we summarize
+      key open-source models and datasets supporting current research, and discuss
+      open challenges and promising future directions for the field.
+  - paper_type: REFERENCED
+    title: 'Knowledge Augmented Complex Problem Solving with Large Language Models:
+      A Survey'
+    paperId: c97dd05b3d7cc56fd560a493c7607d7df89a4adc
+    year: 2025
+    abstract: Problem-solving has been a fundamental driver of human progress in numerous
+      domains. With advancements in artificial intelligence, Large Language Models
+      (LLMs) have emerged as powerful tools capable of tackling complex problems across
+      diverse domains. Unlike traditional computational systems, LLMs combine raw
+      computational power with an approximation of human reasoning, allowing them
+      to generate solutions, make inferences, and even leverage external computational
+      tools. However, applying LLMs to real-world problem-solving presents significant
+      challenges, including multi-step reasoning, domain knowledge integration, and
+      result verification. This survey explores the capabilities and limitations of
+      LLMs in complex problem-solving, examining techniques including Chain-of-Thought
+      (CoT) reasoning, knowledge augmentation, and various LLM-based and tool-based
+      verification techniques. Additionally, we highlight domain-specific challenges
+      in various domains, such as software engineering, mathematical reasoning and
+      proving, data analysis and modeling, and scientific research. The paper further
+      discusses the fundamental limitations of the current LLM solutions and the future
+      directions of LLM-based complex problems solving from the perspective of multi-step
+      reasoning, domain knowledge integration and result verification.
+  - paper_type: REFERENCED
+    title: 'Kimina-Prover Preview: Towards Large Formal Reasoning Models with Reinforcement
+      Learning'
+    paperId: d6fa3cfde46c45d746853b39d7cc420ec96d8f97
+    year: 2025
+    abstract: 'We introduce Kimina-Prover Preview, a large language model that pioneers
+      a novel reasoning-driven exploration paradigm for formal theorem proving, as
+      showcased in this preview release. Trained with a large-scale reinforcement
+      learning pipeline from Qwen2.5-72B, Kimina-Prover demonstrates strong performance
+      in Lean 4 proof generation by employing a structured reasoning pattern we term
+      \textit{formal reasoning pattern}. This approach allows the model to emulate
+      human problem-solving strategies in Lean, iteratively generating and refining
+      proof steps. Kimina-Prover sets a new state-of-the-art on the miniF2F benchmark,
+      reaching 80.7% with pass@8192. Beyond improved benchmark performance, our work
+      yields several key insights: (1) Kimina-Prover exhibits high sample efficiency,
+      delivering strong results even with minimal sampling (pass@1) and scaling effectively
+      with computational budget, stemming from its unique reasoning pattern and RL
+      training; (2) we demonstrate clear performance scaling with model size, a trend
+      previously unobserved for neural theorem provers in formal mathematics; (3)
+      the learned reasoning style, distinct from traditional search algorithms, shows
+      potential to bridge the gap between formal verification and informal mathematical
+      intuition. We open source distilled versions with 1.5B and 7B parameters of
+      Kimina-Prover'
+  - paper_type: REFERENCED
+    title: Autoformalize Mathematical Statements by Symbolic Equivalence and Semantic
+      Consistency
+    paperId: 865e08c41499c29e5152e84551228ec6f59f013a
+    year: 2024
+    abstract: 'Autoformalization, the task of automatically translating natural language
+      descriptions into a formal language, poses a significant challenge across various
+      domains, especially in mathematics. Recent advancements in large language models
+      (LLMs) have unveiled their promising capabilities to formalize even competition-level
+      math problems. However, we observe a considerable discrepancy between pass@1
+      and pass@k accuracies in LLM-generated formalizations. To address this gap,
+      we introduce a novel framework that scores and selects the best result from
+      k autoformalization candidates based on two complementary self-consistency methods:
+      symbolic equivalence and semantic consistency. Elaborately, symbolic equivalence
+      identifies the logical homogeneity among autoformalization candidates using
+      automated theorem provers, and semantic consistency evaluates the preservation
+      of the original meaning by informalizing the candidates and computing the similarity
+      between the embeddings of the original and informalized texts. Our extensive
+      experiments on the MATH and miniF2F datasets demonstrate that our approach significantly
+      enhances autoformalization accuracy, achieving up to 0.22-1.35x relative improvements
+      across various LLMs and baseline methods.'
+  - paper_type: REFERENCED
+    title: 'Herald: A Natural Language Annotated Lean 4 Dataset'
+    paperId: 5df637418045754795b0a4cb84d56b64db2e0572
+    year: 2024
+    abstract: Verifiable formal languages like Lean have profoundly impacted mathematical
+      reasoning, particularly through the use of large language models (LLMs) for
+      automated reasoning. A significant challenge in training LLMs for these formal
+      languages is the lack of parallel datasets that align natural language with
+      formal language proofs. To address this challenge, this paper introduces a novel
+      framework for translating the Mathlib4 corpus (a unified library of mathematics
+      in formal language Lean 4) into natural language. Building upon this, we employ
+      a dual augmentation strategy that combines tactic-based and informal-based approaches,
+      leveraging the Lean-jixia system, a Lean 4 analyzer. We present the results
+      of this pipeline on Mathlib4 as Herald (Hierarchy and Retrieval-based Translated
+      Lean Dataset). We also propose the Herald Translator, which is fine-tuned on
+      Herald. Herald translator achieves a 93.2% accuracy (Pass@128) on formalizing
+      statements in the miniF2F-test and a 22.5% accuracy on our internal graduate-level
+      textbook dataset, outperforming InternLM2-Math-Plus-7B (74.0% and 7.5%) and
+      TheoremLlama (50.1% and 4.0%). Furthermore, we propose a section-level translation
+      framework for real-world applications. As a direct application of Herald translator,
+      we have successfully translated a template section in the Stack project, marking
+      a notable progress in the automatic formalization of graduate-level mathematical
+      literature. Our model, along with the datasets, are open-sourced to the public.
+  - paper_type: REFERENCED
+    title: 'LEAN-GitHub: Compiling GitHub LEAN repositories for a versatile LEAN prover'
+    paperId: 85c4ada888e7c363e671a6398d8a7b99cf890317
+    year: 2024
+    abstract: Recently, large language models have presented promising results in
+      aiding formal mathematical reasoning. However, their performance is restricted
+      due to the scarcity of formal theorem-proving data, which requires additional
+      effort to be extracted from raw formal language corpora. Meanwhile, a significant
+      amount of human-written formal language corpora remains underutilized. To address
+      this issue, we propose LEAN-GitHub, a dataset consisting of large-scale formal
+      data extracted from almost all Lean 4 repositories on GitHub. After fine-tuning
+      InternLM-math-plus on this dataset, our model achieved accuracies of 48.8% with
+      a single pass and 54.5% with 64 passes on the Lean 4 miniF2F test, surpassing
+      state-of-the-art method at 52%. And it also achieves state-of-the-art on two
+      other Lean 4 benchmarks (ProofNet and Putnam) targeting different fields/levels
+      of math. These results demonstrate that our proposed dataset is beneficial for
+      formal reasoning on a wide range of math topics. We open-source our model at
+      https://GitHub. com/InternLM/InternLM-Math and our data at https://huggingface.co/
+      datasets/InternLM/Lean-GitHub
+  - paper_type: REFERENCED
+    title: 'Lean Workbook: A large-scale Lean problem set formalized from natural
+      language math problems'
+    paperId: 1977056dc5b7cbbc26b2210a6d6d1a1e3ce2dad3
+    year: 2024
+    abstract: Large language models have demonstrated impressive capabilities across
+      various natural language processing tasks, especially in solving mathematical
+      problems. However, large language models are not good at math theorem proving
+      using formal languages like Lean. A significant challenge in this area is the
+      scarcity of training data available in these formal languages. To address this
+      issue, we propose a novel pipeline that iteratively generates and filters synthetic
+      data to translate natural language mathematical problems into Lean 4 statements,
+      and vice versa. Our results indicate that the synthetic data pipeline can provide
+      useful training data and improve the performance of LLMs in translating and
+      understanding complex mathematical problems and proofs. Our final dataset contains
+      about 57K formal-informal question pairs along with searched proof from the
+      math contest forum and 21 new IMO questions. We open-source our code at https://github.com/InternLM/InternLM-Math
+      and our data at https://huggingface.co/datasets/InternLM/Lean-Workbook.
+  - paper_type: REFERENCED
+    title: Toward Mitigating Misinformation and Social Media Manipulation in LLM Era
+    paperId: 66c6cbb1b152fb7bd7d8d40872267048d29b80df
+    year: 2024
+    abstract: The pervasive abuse of misinformation to influence public opinion on
+      social media has become increasingly evident in various domains, encompassing
+      politics, as seen in presidential elections, and healthcare, most notably during
+      the recent COVID-19 pandemic. This threat has grown in severity as the development
+      of Large Language Models (LLMs) empowers manipulators to generate highly convincing
+      deceptive content with greater efficiency. Furthermore, the recent strides in
+      chatbots integrated with LLMs, such as ChatGPT, have enabled the creation of
+      human-like interactive social bots, posing a significant challenge to both human
+      users and the social-bot-detection systems of social media platforms.These challenges
+      motivate researchers to develop algorithms to mitigate misinformation and social
+      media manipulations. This tutorial introduces the advanced machine learning
+      researches that are helpful for this goal, including (1) detection of social
+      manipulators, (2) learning causal models of misinformation and social manipulation,
+      and (3) LLM-generated misinformation detection. In addition, we also present
+      possible future directions.
+  - paper_type: REFERENCED
+    title: 'GFLean: An Autoformalisation Framework for Lean via GF'
+    paperId: 7852aa1613a5eeaf791376c71ad306f5e17fc853
+    year: 2024
+    abstract: We present an autoformalisation framework for the Lean theorem prover,
+      called GFLean. GFLean uses a high-level grammar writing tool called Grammatical
+      Framework (GF) for parsing and linearisation. GFLean is implemented in Haskell.
+      We explain the functionalities of GFLean, its inner working and discuss its
+      limitations. We also discuss how we can use neural network based translation
+      programs and rule based translation programs together complimenting each other
+      to build robust autoformalisation frameworks.
+  - paper_type: REFERENCED
+    title: 'Enhancing LLM Factual Accuracy with RAG to Counter Hallucinations: A Case
+      Study on Domain-Specific Queries in Private Knowledge-Bases'
+    paperId: fa6618681476b6bec51b4233ab83658f1f9a6db7
+    year: 2024
+    abstract: We proposed an end-to-end system design towards utilizing Retrieval
+      Augmented Generation (RAG) to improve the factual accuracy of Large Language
+      Models (LLMs) for domain-specific and time-sensitive queries related to private
+      knowledge-bases. Our system integrates RAG pipeline with upstream datasets processing
+      and downstream performance evaluation. Addressing the challenge of LLM hallucinations,
+      we finetune models with a curated dataset which originates from CMU's extensive
+      resources and annotated with the teacher model. Our experiments demonstrate
+      the system's effectiveness in generating more accurate answers to domain-specific
+      and time-sensitive inquiries. The results also revealed the limitations of fine-tuning
+      LLMs with small-scale and skewed datasets. This research highlights the potential
+      of RAG systems in augmenting LLMs with external datasets for improved performance
+      in knowledge-intensive tasks. Our code and models are available on Github.
+  - paper_type: REFERENCED
+    title: 'InternLM-Math: Open Math Large Language Models Toward Verifiable Reasoning'
+    paperId: af1d4a4141eaf52384ca85f1d468443f8f3d5c06
+    year: 2024
+    abstract: The math abilities of large language models can represent their abstract
+      reasoning ability. In this paper, we introduce and open-source our math reasoning
+      LLMs InternLM-Math which is continue pre-trained from InternLM2. We unify chain-of-thought
+      reasoning, reward modeling, formal reasoning, data augmentation, and code interpreter
+      in a unified seq2seq format and supervise our model to be a versatile math reasoner,
+      verifier, prover, and augmenter. These abilities can be used to develop the
+      next math LLMs or self-iteration. InternLM-Math obtains open-sourced state-of-the-art
+      performance under the setting of in-context learning, supervised fine-tuning,
+      and code-assisted reasoning in various informal and formal benchmarks including
+      GSM8K, MATH, Hungary math exam, MathBench-ZH, and MiniF2F. Our pre-trained model
+      achieves 30.3 on the MiniF2F test set without fine-tuning. We further explore
+      how to use LEAN to solve math problems and study its performance under the setting
+      of multi-task learning which shows the possibility of using LEAN as a unified
+      platform for solving and proving in math. Our models, codes, and data are released
+      at \url{https://github.com/InternLM/InternLM-Math}.
+  - paper_type: REFERENCED
+    title: 'Text2Analysis: A Benchmark of Table Question Answering with Advanced Data
+      Analysis and Unclear Queries'
+    paperId: eed4111fb7d7c50aa0a2429bb8954eb5b6f49df2
+    year: 2023
+    abstract: Tabular data analysis is crucial in various fields, and large language
+      models show promise in this area. However, current research mostly focuses on
+      rudimentary tasks like Text2SQL and TableQA, neglecting advanced analysis like
+      forecasting and chart generation. To address this gap, we developed the Text2Analysis
+      benchmark, incorporating advanced analysis tasks that go beyond the SQL-compatible
+      operations and require more in-depth analysis. We also develop five innovative
+      and effective annotation methods, harnessing the capabilities of large language
+      models to enhance data quality and quantity. Additionally, we include unclear
+      queries that resemble real-world user questions to test how well models can
+      understand and tackle such challenges. Finally, we collect 2249 query-result
+      pairs with 347 tables. We evaluate five state-of-the-art models using three
+      different metrics and the results show that our benchmark presents introduces
+      considerable challenge in the field of tabular data analysis, paving the way
+      for more advanced research opportunities.
+  - paper_type: REFERENCED
+    title: 'Retrieval-Augmented Generation for Large Language Models: A Survey'
+    paperId: 46f9f7b8f88f72e12cbdb21e3311f995eb6e65c5
+    year: 2023
+    abstract: Large Language Models (LLMs) showcase impressive capabilities but encounter
+      challenges like hallucination, outdated knowledge, and non-transparent, untraceable
+      reasoning processes. Retrieval-Augmented Generation (RAG) has emerged as a promising
+      solution by incorporating knowledge from external databases. This enhances the
+      accuracy and credibility of the generation, particularly for knowledge-intensive
+      tasks, and allows for continuous knowledge updates and integration of domain-specific
+      information. RAG synergistically merges LLMs' intrinsic knowledge with the vast,
+      dynamic repositories of external databases. This comprehensive review paper
+      offers a detailed examination of the progression of RAG paradigms, encompassing
+      the Naive RAG, the Advanced RAG, and the Modular RAG. It meticulously scrutinizes
+      the tripartite foundation of RAG frameworks, which includes the retrieval, the
+      generation and the augmentation techniques. The paper highlights the state-of-the-art
+      technologies embedded in each of these critical components, providing a profound
+      understanding of the advancements in RAG systems. Furthermore, this paper introduces
+      up-to-date evaluation framework and benchmark. At the end, this article delineates
+      the challenges currently faced and points out prospective avenues for research
+      and development.
+  - paper_type: REFERENCED
+    title: 'LeanDojo: Theorem Proving with Retrieval-Augmented Language Models'
+    paperId: 87875a07976c26f82705de1fc70041169e5d652b
+    year: 2023
+    abstract: 'Large language models (LLMs) have shown promise in proving formal theorems
+      using proof assistants such as Lean. However, existing methods are difficult
+      to reproduce or build on, due to private code, data, and large compute requirements.
+      This has created substantial barriers to research on machine learning methods
+      for theorem proving. This paper removes these barriers by introducing LeanDojo:
+      an open-source Lean playground consisting of toolkits, data, models, and benchmarks.
+      LeanDojo extracts data from Lean and enables interaction with the proof environment
+      programmatically. It contains fine-grained annotations of premises in proofs,
+      providing valuable data for premise selection: a key bottleneck in theorem proving.
+      Using this data, we develop ReProver (Retrieval-Augmented Prover): an LLM-based
+      prover augmented with retrieval for selecting premises from a vast math library.
+      It is inexpensive and needs only one GPU week of training. Our retriever leverages
+      LeanDojo''s program analysis capability to identify accessible premises and
+      hard negative examples, which makes retrieval much more effective. Furthermore,
+      we construct a new benchmark consisting of 98,734 theorems and proofs extracted
+      from Lean''s math library. It features challenging data split requiring the
+      prover to generalize to theorems relying on novel premises that are never used
+      in training. We use this benchmark for training and evaluation, and experimental
+      results demonstrate the effectiveness of ReProver over non-retrieval baselines
+      and GPT-4. We thus provide the first set of open-source LLM-based theorem provers
+      without any proprietary datasets and release it under a permissive MIT license
+      to facilitate further research.'
+  - paper_type: REFERENCED
+    title: Precise Zero-Shot Dense Retrieval without Relevance Labels
+    paperId: 5c32c653735b43a0a8923ca65ac191bd4bf15311
+    year: 2022
+    abstract: While dense retrieval has been shown to be effective and efficient across
+      tasks and languages, it remains difficult to create effective fully zero-shot
+      dense retrieval systems when no relevance labels are available. In this paper,
+      we recognize the difficulty of zero-shot learning and encoding relevance. Instead,
+      we propose to pivot through Hypothetical Document Embeddings (HyDE). Given a
+      query, HyDE first zero-shot prompts an instruction-following language model
+      (e.g., InstructGPT) to generate a hypothetical document. The document captures
+      relevance patterns but is “fake” and may contain hallucinations. Then, an unsupervised
+      contrastively learned encoder (e.g., Contriever) encodes the document into an
+      embedding vector. This vector identifies a neighborhood in the corpus embedding
+      space, from which similar real documents are retrieved based on vector similarity.
+      This second step grounds the generated document to the actual corpus, with the
+      encoder’s dense bottleneck filtering out the hallucinations. Our experiments
+      show that HyDE significantly outperforms the state-of-the-art unsupervised dense
+      retriever Contriever and shows strong performance comparable to fine-tuned retrievers
+      across various tasks (e.g. web search, QA, fact verification) and in non-English
+      languages (e.g., sw, ko, ja, bn).
+  - paper_type: REFERENCED
+    title: 'MiniF2F: a cross-system benchmark for formal Olympiad-level mathematics'
+    paperId: 7ba98b00a224094c09676090f5d6d69498f5b299
+    year: 2021
+    abstract: We present miniF2F, a dataset of formal Olympiad-level mathematics problems
+      statements intended to provide a unified cross-system benchmark for neural theorem
+      proving. The miniF2F benchmark currently targets Metamath, Lean, Isabelle (partially)
+      and HOL Light (partially) and consists of 488 problem statements drawn from
+      the AIME, AMC, and the International Mathematical Olympiad (IMO), as well as
+      material from high-school and undergraduate mathematics courses. We report baseline
+      results using GPT-f, a neural theorem prover based on GPT-3 and provide an analysis
+      of its performance. We intend for miniF2F to be a community-driven effort and
+      hope that our benchmark will help spur advances in neural theorem proving.
+  - paper_type: REFERENCED
+    title: Exploration of neural machine translation in autoformalization of mathematics
+      in Mizar
+    paperId: a3afb3795f7054fc5b334d2d6feb92f0999942c7
+    year: 2019
+    abstract: In this paper we share several experiments trying to automatically translate
+      informal mathematics into formal mathematics. In our context informal mathematics
+      refers to human-written mathematical sentences in the LaTeX format; and formal
+      mathematics refers to statements in the Mizar language. We conducted our experiments
+      against three established neural network-based machine translation models that
+      are known to deliver competitive results on translating between natural languages.
+      To train these models we also prepared four informal-to-formal datasets. We
+      compare and analyze our results according to whether the model is supervised
+      or unsupervised. In order to augment the data available for auto-formalization
+      and improve the results, we develop a custom type-elaboration mechanism and
+      integrate it in the supervised translation.
+  - paper_type: REFERENCED
+    title: 'The Probabilistic Relevance Framework: BM25 and Beyond'
+    paperId: 47ced790a563344efae66588b5fb7fe6cca29ed3
+    year: 2009
+    abstract: null
+  - paper_type: REFERENCED
+    title: 'Isabelle: A Generic Theorem Prover'
+    paperId: 7ee54cd7419f1f90912508fdbdc37fdd47dc0947
+    year: 1994
+    abstract: null
+  - paper_type: REFERENCED
+    title: 'Rethinking and Improving Autoformalization: Towards a Faithful Metric
+      and a Dependency Retrieval-based Approach'
+    paperId: d0df8b3a9db0756b8c63e5d0f3c3503c6478c09b
+    year: 2025
+    abstract: null
+  - paper_type: REFERENCED
+    title: The Lean 4 Theorem Prover and Programming Language
+    paperId: c4c0d6ffd70081d143b32be53b06fec1259b3ad8
+    year: 2021
+    abstract: 'Lean 4 is a reimplementation of the Lean interactive theorem prover
+      (ITP) in Lean itself. It addresses many shortcomings of the previous versions
+      and contains many new features. Lean 4 is fully extensible: users can modify
+      and extend the parser, elaborator, tactics, decision procedures, pretty printer,
+      and code generator. The new system has a hygienic macro system custom-built
+      for ITPs. It contains a new typeclass resolution procedure based on tabled resolution,
+      addressing significant performance problems reported by the growing user base.
+      Lean 4 is also an efficient functional programming language based on a novel
+      programming paradigm called functional but in-place. Efficient code generation
+      is crucial for Lean users because many write custom proof automation procedures
+      in Lean itself.'
+  - paper_type: REFERENCED
+    title: The Coq Proof Assistant A Tutorial
+    paperId: d301437f2db2523bdfea904166bc6cc02fe65085
+    year: 2005
+    abstract: null
+  - paper_type: REFERENCED
+    title: An Overview of the MIZAR Project
+    paperId: 9752584444922cd31083df8429c872a993aa6410
+    year: 1992
+    abstract: null
+summary:
+  total_iclr_2026_papers: 3
+  total_references_fetched: 121

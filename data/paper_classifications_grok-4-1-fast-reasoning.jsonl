@@ -1,0 +1,355 @@
+{"paperId": "a38a3460a68c50270548977e66162e92f195334c", "year": 2025, "problem_focus": "Agent Memory Limitations", "solution_type": "Multi Agent Memory"}
+{"paperId": "80a0548be8c857421aaf0602c6d83d3ef934a251", "year": 2025, "problem_focus": "Long Context Processing", "solution_type": "Memory Agent"}
+{"paperId": "6c5f3dd82ee674d929a8eb4b256ca2045e02ae60", "year": 2025, "problem_focus": "Unbounded Memory", "solution_type": "Memory Consolidation"}
+{"paperId": "0f0ef6641e8dc476a80e04e097f89cc2d3f64b41", "year": 2025, "problem_focus": "Long-term Memory", "solution_type": "Dynamic Benchmark"}
+{"paperId": "41a8c615b8fefdddbb28e1c0a9edcaa446d15451", "year": 2025, "problem_focus": "Embedding Reranking", "solution_type": "Foundation Models"}
+{"paperId": "680ce7341b47e2979073142e4a7388b34257cdbc", "year": 2025, "problem_focus": "LLM Memory Limits", "solution_type": "Memory Operating System"}
+{"paperId": "283af0e280a23fe076379a3f703b7ed61f3b2fe5", "year": 2025, "problem_focus": "KG-LLM Interface", "solution_type": "Hyperparameter Optimization"}
+{"paperId": "dead4faccd5d800c3e06ea378e1da468cae7afd3", "year": 2025, "problem_focus": "domain generalization", "solution_type": "hierarchical framework"}
+{"paperId": "1d9c21a0fdb1cc16a32c5d490ebaf98436a23382", "year": 2025, "problem_focus": "Long-term Memory", "solution_type": "Memory Architecture"}
+{"paperId": "a70f75ccedb7b6eb769b959ec9d58a59d44d1cf5", "year": 2025, "problem_focus": "test time scaling", "solution_type": "sleep time compute"}
+{"paperId": "b79b3a401119bc610b6e2db738aeee531b40aaf0", "year": 2025, "problem_focus": "RAG limitations", "solution_type": "enhanced RAG"}
+{"paperId": "e60efdeabda83a321708224681aceecf54a53f32", "year": 2025, "problem_focus": "long term conversations", "solution_type": "real world dataset"}
+{"paperId": "1f35a15fe9df43d24ec6ea551ec6c9766c17eccf", "year": 2025, "problem_focus": "agent memory organization", "solution_type": "agentic memory"}
+{"paperId": "60d3856bcf01c382a7a1b41aa6d8c95665397779", "year": 2025, "problem_focus": "literal match exploitation", "solution_type": "NoLiMa benchmark"}
+{"paperId": "8a85ef6b1063972f873d99ce19fe31a0c02657bf", "year": 2025, "problem_focus": "Long-term Retention", "solution_type": "Co-trained Retriever"}
+{"paperId": "12407be490a4e4633da7f25a93af000be573a288", "year": 2025, "problem_focus": "Agent Memory", "solution_type": "Temporal Knowledge Graph"}
+{"paperId": "06796ca506bb28419a734f777f069ea2f42c1eb9", "year": 2024, "problem_focus": "long-context reasoning", "solution_type": "benchmark suite"}
+{"paperId": "1d1beece295703c0cb3e545edaa12a4336b407bc", "year": 2024, "problem_focus": "Iterative Retrieval", "solution_type": "Autonomous LLM"}
+{"paperId": "fd48dc6b433cfcd220b6e769c6179d8ef6fcf862", "year": 2024, "problem_focus": "long term memory", "solution_type": "evaluation benchmark"}
+{"paperId": "f212ca51d941ee686341d43eb167fcbd7e78807c", "year": 2024, "problem_focus": "knowledge disruption", "solution_type": "null space projection"}
+{"paperId": "4a2c19f0cfc48f166a8fd34cb8fb2bcfcb275569", "year": 2024, "problem_focus": "LCLM benchmarks", "solution_type": "Comprehensive benchmark"}
+{"paperId": "d24f2b7c7a6b356a7855430443fd4b468d73dc56", "year": 2024, "problem_focus": "Experience Integration", "solution_type": "Parameter Distillation"}
+{"paperId": "12fca89dc57c1162c62f9c24b2a2c8a2d3d2abd3", "year": 2024, "problem_focus": "Lifelong Retention", "solution_type": "Hybrid Integration"}
+{"paperId": "31ba8551422570f16e0c60fc3f7ac7cdcbbd99d3", "year": 2024, "problem_focus": "Long Context Processing", "solution_type": "Memory Augmented RAG"}
+{"paperId": "e54c89a8e665170b07c28b87cdbb08750ff2a550", "year": 2024, "problem_focus": "Long Context Reasoning", "solution_type": "Evaluation Dataset"}
+{"paperId": "9d01320da9f6c421e925c3911d5c5819abb1a9be", "year": 2024, "problem_focus": "BM25 Limitations", "solution_type": "Enhanced BM25"}
+{"paperId": "1d07e5b6f978cf69c0186f3d5f434fa92d471e46", "year": 2024, "problem_focus": "Generalist AI Agents", "solution_type": "Open Platform"}
+{"paperId": "9061cc45c64846498f572c9ad2cb14f76324d665", "year": 2024, "problem_focus": "long context benchmarks", "solution_type": "multi doc benchmark"}
+{"paperId": "344fa52471306a25133c9536992be15eecdd1c60", "year": 2024, "problem_focus": "long-context reasoning", "solution_type": "claim verification benchmark"}
+{"paperId": "cde48b24264e44355abb0e548a2cf7c70bb072b4", "year": 2024, "problem_focus": "Text Embeddings", "solution_type": "LLM Training"}
+{"paperId": "b1c0a7a595c1c2cca63eaf9aab80ef3bc75dc786", "year": 2024, "problem_focus": "Knowledge Unlearning", "solution_type": "MLP Editing"}
+{"paperId": "8cfb990489950eb5734198ef163410a387081c20", "year": 2024, "problem_focus": "long context ICL", "solution_type": "empirical analysis"}
+{"paperId": "c1799bf28d1ae93e1631be5b59196ee1e568f538", "year": 2024, "problem_focus": "Query Focused Summarization", "solution_type": "Graph RAG"}
+{"paperId": "ac5824e9ff924a937d9eef379d0b581de2417678", "year": 2024, "problem_focus": "Long-context Evaluation", "solution_type": "Synthetic Benchmark"}
+{"paperId": "0bf3a1867f7245b8a702093901c66b08b518eafc", "year": 2024, "problem_focus": "Long-term Memory", "solution_type": "Evaluation Benchmark"}
+{"paperId": "f05e84702562cb693dd68d3d1c88072519a7bd71", "year": 2024, "problem_focus": "long context evaluation", "solution_type": "long context benchmark"}
+{"paperId": "12c27a40fbcc9dfbf483185291e7c80114a2a9ae", "year": 2024, "problem_focus": "Static LLMs", "solution_type": "Latent Memory Pool"}
+{"paperId": "1d40f07569482d24e3335ffb31394d4bf1567e6f", "year": 2024, "problem_focus": "Chunk Retrieval", "solution_type": "Tree Retrieval"}
+{"paperId": "ab8169d6e4dfabfe7c30ebec1bb871bf3e1551cd", "year": 2023, "problem_focus": "General AI Tasks", "solution_type": "Benchmark"}
+{"paperId": "0484f05b6b3c11a9344cb623649ae867f172046f", "year": 2023, "problem_focus": "Long-context understanding", "solution_type": "Evaluation benchmark"}
+{"paperId": "ddbd8fe782ac98e9c64dd98710687a962195dd9b", "year": 2023, "problem_focus": "LLM Hallucinations", "solution_type": "Self Reflection"}
+{"paperId": "908dad62c0e43d80e3e3cb3c0402f7c71c70499c", "year": 2023, "problem_focus": "Context Window Limits", "solution_type": "Hierarchical Memory Management"}
+{"paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe", "year": 2023, "problem_focus": "GitHub Issue Resolution", "solution_type": "Evaluation Benchmark"}
+{"paperId": "b31a5884a8ebe96b6300839b28608b97f8f8ef76", "year": 2023, "problem_focus": "Long Context Understanding", "solution_type": "Multitask Benchmark"}
+{"paperId": "79395f4ef32b925381f7ec9a824b05bdb982fd33", "year": 2023, "problem_focus": "Conversational Recommendation", "solution_type": "Zero-Shot LLMs"}
+{"paperId": "56e952fd463accff09cf2e35432aaabd7c7c57f3", "year": 2023, "problem_focus": "knowledge editing evaluation", "solution_type": "external memory prompting"}
+{"paperId": "ba3ef3c9e2a7178b6414f9e71cfdc537c75ec62d", "year": 2024, "problem_focus": "Explicit Memory", "solution_type": "Expectation Maximization"}
+{"paperId": "57a6b749ef0029fa3c6167f944ec956985dc3bfe", "year": 2025, "problem_focus": "Story Visualization Benchmarks", "solution_type": "Benchmark Suite"}
+{"paperId": "6fb03b24f4c1e153c8d82858ef5789b48dd361e7", "year": 2025, "problem_focus": "GenAI Filmmaking", "solution_type": "Survey"}
+{"paperId": "6d4def9e60c21ccf6e7620f619cd621b50363c5b", "year": 2025, "problem_focus": "Intrinsic Faithfulness", "solution_type": "Benchmark Suite"}
+{"paperId": "d074c18e0369c160922660815d626fac3cc46d12", "year": 2025, "problem_focus": "Movie Generation", "solution_type": "Multi Agent CoT"}
+{"paperId": "8eeeee5ebb0ebf2baa4316c5d61c0116d6bf2535", "year": 2025, "problem_focus": "Virtual Film Production", "solution_type": "Multi-Agent Framework"}
+{"paperId": "1fa298e3f745099d39ca5bd088fcb62f87e8cc2f", "year": 2024, "problem_focus": "Video Generation Gap", "solution_type": "Open Source Framework"}
+{"paperId": "370d77bb6bb79c62a748d1f86513de4f7a6fd3e4", "year": 2024, "problem_focus": "Long Video Comprehension", "solution_type": "Retrieval Augmented Generation"}
+{"paperId": "b4587e49f5b431c897d7a945e1b017322961be8b", "year": 2024, "problem_focus": "Controllable Animation", "solution_type": "LMM Agent"}
+{"paperId": "7b248d78573ccf0dca6aa2cec2743d3eccaa9d1a", "year": 2024, "problem_focus": "Text Video Generation", "solution_type": "Diffusion Transformer"}
+{"paperId": "84fb0925816876fbab967f06ecf2f2157aec9ff4", "year": 2024, "problem_focus": "Generalist Video Generation", "solution_type": "Multi-Agent Framework"}
+{"paperId": "0c4f46e4dcae5527018e6432fb60cfe8c3354e97", "year": 2023, "problem_focus": "zero shot video", "solution_type": "multimodal LLM"}
+{"paperId": "46f9f7b8f88f72e12cbdb21e3311f995eb6e65c5", "year": 2023, "problem_focus": "LLM Limitations", "solution_type": "Retrieval Augmentation"}
+{"paperId": "985f0c89c5a607742ec43c1fdc2cbfe54541cbad", "year": 2023, "problem_focus": "LLM Visual Generation", "solution_type": "Video Tokenizer"}
+{"paperId": "bfeda6c7aa7899a80adb01894555b09d24756a59", "year": 2023, "problem_focus": "Complex Reasoning", "solution_type": "Multi Model Collaboration"}
+{"paperId": "16753e0317730e8c1b297338300a8c6163dd06f2", "year": 2023, "problem_focus": "multi scene consistency", "solution_type": "LLM guided planning"}
+{"paperId": "9ea0757c750ab1222a7442d3485a74d1c526b04c", "year": 2023, "problem_focus": "LLM App Development", "solution_type": "Multi Agent Framework"}
+{"paperId": "84f0a99d0f0015a6145c94468870d43ab1d166fd", "year": 2023, "problem_focus": "text video synthesis", "solution_type": "diffusion model"}
+{"paperId": "f5a0c57f90c6abe31482e9f320ccac5ee789b135", "year": 2023, "problem_focus": "Video Synthesis", "solution_type": "Latent Diffusion"}
+{"paperId": "923a03032014a12c4e8b26511c0394e1b915fe74", "year": 2023, "problem_focus": "text to video", "solution_type": "zero shot adaptation"}
+{"paperId": "26c6090b7e7ba4513f82aa28d41360c60770c618", "year": 2023, "problem_focus": "Video Generation", "solution_type": "Decomposed Diffusion"}
+{"paperId": "2a3213cb3c755f036d5dfec7261d726a819c78c1", "year": 2023, "problem_focus": "Text Image Generation", "solution_type": "Masked Transformers"}
+{"paperId": "d2d84d56f730f81d276a02b48d5d44db5bde0b4a", "year": 2025, "problem_focus": "Model Switching", "solution_type": "Unified Framework"}
+{"paperId": "f716a18b462826004899010dfc30947f9c01ef90", "year": 2025, "problem_focus": "RAG Safety", "solution_type": "Comparative Analysis"}
+{"paperId": "96cd145b56f4a9073b778037419e328a1bf74e17", "year": 2025, "problem_focus": "Knowledge Poisoning", "solution_type": "Attack Framework"}
+{"paperId": "5560b6f57a7ee0657a313122193ee2a3527dcaac", "year": 2025, "problem_focus": "Data Poisoning", "solution_type": "Metadata Manipulation"}
+{"paperId": "88aa6b1f37d1fd8e0a40499ce9bb87873f03aaa8", "year": 2024, "problem_focus": "LLM capabilities", "solution_type": "enhanced training"}
+{"paperId": "852f307fb0cd2ccd3edd4ee00dc60af64655841c", "year": 2024, "problem_focus": "RAG Membership Inference", "solution_type": "Mask-Based Attack"}
+{"paperId": "40e8af970329135ec95057d73e239dab805ad128", "year": 2024, "problem_focus": "Foundation Model Performance", "solution_type": "Llama 3 Models"}
+{"paperId": "a5d5a3a9b3c31d03c4ab863b01a18120b0a847d1", "year": 2024, "problem_focus": "Long Context Retrieval", "solution_type": "TRM Reranker"}
+{"paperId": "b6948a9e8b3eec5a56a80c69727154fcd7ececce", "year": 2024, "problem_focus": "Agent Vulnerabilities", "solution_type": "Backdoor Attack"}
+{"paperId": "99b364eaf55295f53f6afaf6fce7c61dcd567eb9", "year": 2024, "problem_focus": "RAG Membership Privacy", "solution_type": "Semantic Similarity Attack"}
+{"paperId": "21dc5aa608721f7e8a09e7dd9de8e48a71d9f0c9", "year": 2024, "problem_focus": "RAG Membership Inference", "solution_type": "Attack Method"}
+{"paperId": "7b00cb1fe1773f964d123dab6d4812c7bc63de06", "year": 2024, "problem_focus": "Datastore Leakage", "solution_type": "Bias Elimination"}
+{"paperId": "ea89b058ce619ed16d4de633126b02a8179457c8", "year": 2024, "problem_focus": "RAG Privacy", "solution_type": "Empirical Attacks"}
+{"paperId": "b798cf6af813638fab09a8af6ad0f3df6c241485", "year": 2024, "problem_focus": "Medical RAG", "solution_type": "Evaluation Benchmark"}
+{"paperId": "f4e06256ab07727ff4e0465deea83fcf45012354", "year": 2024, "problem_focus": "RAG Security", "solution_type": "Poisoning Attack"}
+{"paperId": "c072d217732edb066de2192ab9ad6b02aec9c7a0", "year": 2024, "problem_focus": "RAG Chunking", "solution_type": "Structural Chunking"}
+{"paperId": "677f89b61eff0f5ad3ae10c2b9208aaa16aa4239", "year": 2024, "problem_focus": "Versatile Text Embeddings", "solution_type": "Self Knowledge Distillation"}
+{"paperId": "d4999c6f04c357414f66066f0fa06be14faa8efc", "year": 2024, "problem_focus": "Vector Similarity Search", "solution_type": "Indexing Library"}
+{"paperId": "3422d5e0cdfdc935d6a84a1e3d3f96659265fe3a", "year": 2023, "problem_focus": "Pretraining Data Detection", "solution_type": "Low Probability Outliers"}
+{"paperId": "104b0bb1da562d53cbda87aec79ef6a2827d191a", "year": 2023, "problem_focus": "chat LLMs", "solution_type": "fine tuned LLMs"}
+{"paperId": "7c1707db9aafd209aa93db3251e7ebd593d55876", "year": 2023, "problem_focus": "LLM Hallucinations", "solution_type": "Sampling Consistency"}
+{"paperId": "163b4d6a79a5b19af88b8585456363340d9efd04", "year": 2023, "problem_focus": "Model Scaling", "solution_type": "Infrastructure Optimization"}
+{"paperId": "430aa6966c15c4a20a4fb2d8383e136b9cb6cde7", "year": 2023, "problem_focus": "Clinical LLM Hallucinations", "solution_type": "Retrieval Augmented LLMs"}
+{"paperId": "638d402d7c097391d154043554467d077f45f4b1", "year": 2025, "problem_focus": "Noisy Costly Retrieval", "solution_type": "Simulated Retrieval RL"}
+{"paperId": "23f655a7a596ab5f431ab9e18d5c641de3f8afb9", "year": 2025, "problem_focus": "Static Knowledge Limits", "solution_type": "Web Research Agent"}
+{"paperId": "27a11e2634f59465cc02b098562b1e77f67047b7", "year": 2025, "problem_focus": "reasoning retrieval", "solution_type": "synthetic data training"}
+{"paperId": "fb970ce4383a78ad52c641bc38815d78ad737aad", "year": 2025, "problem_focus": "Reasoning Search Integration", "solution_type": "Reinforcement Learning"}
+{"paperId": "1fcaafeb72142fe3d1a5d698a072d69778d244b0", "year": 2025, "problem_focus": "Search Reasoning", "solution_type": "Reinforcement Learning"}
+{"paperId": "78f85a3a4e9d1b83ac33179c777e6eb2d756be82", "year": 2025, "problem_focus": "LLM search limitations", "solution_type": "Outcome-based RL"}
+{"paperId": "d750c9a13723df7a9ca0e3408e04a74b1cd38cf3", "year": 2025, "problem_focus": "PDF Extraction", "solution_type": "Fine-tuned VLM"}
+{"paperId": "5b86fbaf12fd50710066e3995e33ece2185f8ada", "year": 2025, "problem_focus": "Knowledge insufficiency", "solution_type": "Agentic RAG"}
+{"paperId": "63f2c402f5ddcdc65145b6cde29ad724e1923329", "year": 2024, "problem_focus": "RAG Degradation", "solution_type": "Retrieval Reordering"}
+{"paperId": "a02d446e4c302a084c2da95ef40b6f2a4e098b1b", "year": 2024, "problem_focus": "kNN-LM Reasoning", "solution_type": "Empirical Evaluation"}
+{"paperId": "f25cc8cfb985d1bad1f1a070d74dd6171d2d028c", "year": 2024, "problem_focus": "Datastore Scaling", "solution_type": "Large Datastore"}
+{"paperId": "b83a9e35c3aeeb37708e362473c7617d59b815b5", "year": 2024, "problem_focus": "pretraining data", "solution_type": "data curation"}
+{"paperId": "874e957f6bcbfeb9f69d4475456abb13335ec05b", "year": 2024, "problem_focus": "Dataset Curation", "solution_type": "Benchmark Testbed"}
+{"paperId": "c689c37c5367abe4790bff402c1d54944ae73b2a", "year": 2024, "problem_focus": "Evaluation reproducibility", "solution_type": "Standard framework"}
+{"paperId": "e310707f28c60e1f56820ab12272affe71818d17", "year": 2024, "problem_focus": "Task specialization", "solution_type": "Instruction tuning"}
+{"paperId": "ad1bb59e3e18a0dd8503c3961d6074f162baf710", "year": 2024, "problem_focus": "Pretraining Data Opacity", "solution_type": "Open Corpus"}
+{"paperId": "db633c6b1c286c0386f0078d8a2e6224e03a6227", "year": 2023, "problem_focus": "LLM Efficiency", "solution_type": "Attention Mechanisms"}
+{"paperId": "be8db99310602d66bba64bcf41a572c45816fbfc", "year": 2023, "problem_focus": "Logical Mistakes", "solution_type": "Process Supervision"}
+{"paperId": "69aef44e0e39f8823c12feb09cf0f0d7f7e143dc", "year": 2023, "problem_focus": "open-ended generation", "solution_type": "empirical analysis"}
+{"paperId": "459c82205d2a27a8542bba7a4d478a8a23be2f5d", "year": 2023, "problem_focus": "IR Re-ranking", "solution_type": "LLM Distillation"}
+{"paperId": "68c834c19cd126bbd6d25a3572d7205cfed76271", "year": 2023, "problem_focus": "foundation model evaluation", "solution_type": "human-centric benchmark"}
+{"paperId": "07b14c24833400b79978b0a5f084803337e30a15", "year": 2023, "problem_focus": "Black-box LM performance", "solution_type": "Retrieval augmentation"}
+{"paperId": "277dd00ab02f122133bf56b485dfb7c730acdcde", "year": 2023, "problem_focus": "NLP Tasks", "solution_type": "Retrieval LMs"}
+{"paperId": "dddc10c4ea096f156b2883d7c54460f0183adfbe", "year": 2025, "problem_focus": "GraphRAG Isolation", "solution_type": "Unified Agents"}
+{"paperId": "223f69ae654313fd56cca2b0f0eddb01d9313bf4", "year": 2025, "problem_focus": "LLM Limitations", "solution_type": "Retrieval Structuring"}
+{"paperId": "ba7fe04c0529bd86a9dc048c064472b1a3c08177", "year": 2025, "problem_focus": "Scalable Graph Learning", "solution_type": "Framework Update"}
+{"paperId": "40de5fd0c5b9d1fdc890b4b100845b716b676759", "year": 2025, "problem_focus": "GraphRAG Effectiveness", "solution_type": "Evaluation Benchmark"}
+{"paperId": "9cf732974468fc887a84c53568fa109cb19939e4", "year": 2025, "problem_focus": "GraphRAG Evaluation", "solution_type": "Evaluation Benchmark"}
+{"paperId": "e11bae115997359ccdc1235f2784ae0b54f3285b", "year": 2025, "problem_focus": "Domain Limitations", "solution_type": "Knowledge Injection"}
+{"paperId": "fef4addeb817b6594c426c352ee6ff3cba67fdba", "year": 2025, "problem_focus": "Graph Retrieval Efficiency", "solution_type": "Hierarchical Community Retrieval"}
+{"paperId": "b5d553aa0fc8e53c060014d399b2a2cde052dcf4", "year": 2025, "problem_focus": "Complex Knowledge Relationships", "solution_type": "Graph Foundation Model"}
+{"paperId": "12fb0a058ad69f85a2b59cf7a52a29cbb01d8a0b", "year": 2024, "problem_focus": "GraphRAG Challenges", "solution_type": "Comprehensive Survey"}
+{"paperId": "bf8041729f716bc6d9b3d838b5efe5500a4e567b", "year": 2024, "problem_focus": "Multihop Reasoning", "solution_type": "Hybrid Indexing"}
+{"paperId": "16b459de55727171aff6ea674535bea499e58261", "year": 2024, "problem_focus": "RAG Retrieval", "solution_type": "Subgraph Retrieval"}
+{"paperId": "e3662a0e4a1bff43237c9596b2ecd7efcf0faeee", "year": 2024, "problem_focus": "Knowledge Reasoning", "solution_type": "Hybrid Structurization"}
+{"paperId": "0113964c1dc23c494b5ff6d9cba0ccff927d4a03", "year": 2024, "problem_focus": "RAG Limitations", "solution_type": "Knowledge Augmentation"}
+{"paperId": "9ab45aa875b56335303398e84a59a3756cd9d530", "year": 2024, "problem_focus": "RAG Challenges", "solution_type": "GraphRAG"}
+{"paperId": "a681b1085c088c51347cdb9358dd344081d29c99", "year": 2024, "problem_focus": "retrieval incompleteness", "solution_type": "hybrid graph RAG"}
+{"paperId": "f0a3cc74df84803589b8e8850fa3434d06e0c8eb", "year": 2024, "problem_focus": "long tail knowledge", "solution_type": "LLM KG augmentation"}
+{"paperId": "55b6f5b907d75d14e0e8f3b6018a43351333e5d9", "year": 2024, "problem_focus": "Time-Sensitive Knowledge", "solution_type": "Dynamic Verification"}
+{"paperId": "a41d4a3b005c8ec4f821e6ee96672d930ca9596c", "year": 2024, "problem_focus": "Textual Graph QA", "solution_type": "Retrieval Augmented Generation"}
+{"paperId": "67239d6e9c2c5f8a6d19cb35154e5aa7eaa00f51", "year": 2023, "problem_focus": "LLMs Graphs", "solution_type": "Systematic Review"}
+{"paperId": "eb1fa5c23dd04690cbfb38e091c2b9dcbe269f18", "year": 2023, "problem_focus": "KG Reasoning", "solution_type": "Transferable Representations"}
+{"paperId": "629f44f5fb78ec390ef66633dc627f1d04f3eb85", "year": 2023, "problem_focus": "Multi-Document QA", "solution_type": "Knowledge Graph Prompting"}
+{"paperId": "2b967d82b25088566980aaaf5a7062d90b2fb14f", "year": 2023, "problem_focus": "LLM Graph Understanding", "solution_type": "Empirical Benchmarking"}
+{"paperId": "19943f0f4f7c34ad6ba0775f120b1693cc2d3ede", "year": 2025, "problem_focus": "Modality Gap", "solution_type": "Embedding Calibration"}
+{"paperId": "1df0c32bd7d008567b271325de7901097c68be28", "year": 2025, "problem_focus": "Reranker Feedback", "solution_type": "Large Scale Study"}
+{"paperId": "dd45c5182ad5af337853db64cbf660beae3f249f", "year": 2025, "problem_focus": "Text Image Retrieval", "solution_type": "Late Interaction Model"}
+{"paperId": "fd7dcb4a20948da8af9db3cca092a3f91d8319a9", "year": 2025, "problem_focus": "Multimodal Retrieval", "solution_type": "Embedding Model"}
+{"paperId": "e7ebae3e7ea31b056d01d250812a7bab6b7cc95e", "year": 2025, "problem_focus": "Hard Negative Mining", "solution_type": "Query Generation"}
+{"paperId": "1ac04e70b84e5fc2f48a1d5087809a70af3fa8ec", "year": 2025, "problem_focus": "Dense Text Reading", "solution_type": "Multimodal Benchmark"}
+{"paperId": "d7fa96a2e6729fdaa1e405127d113019e89b6fa6", "year": 2025, "problem_focus": "Benchmark Saturation", "solution_type": "Enhanced Benchmark"}
+{"paperId": "b75fb108e731ba9638ca5074257fe58382c88474", "year": 2025, "problem_focus": "Modality Gap", "solution_type": "Alignment Methods"}
+{"paperId": "4e57d2fa070c8c9e2f36341c5f86e35b6ca33f2c", "year": 2025, "problem_focus": "Fixed Weighting Schemes", "solution_type": "Dynamic Alpha Tuning"}
+{"paperId": "a05d2592138e9f1e84240004af2b4a589396f7e7", "year": 2024, "problem_focus": "Retrieval Performance", "solution_type": "Data Refinement"}
+{"paperId": "a22b23b65cdbc0335b872ed7c7a7206c710f8997", "year": 2024, "problem_focus": "Fixed Resolution Limits", "solution_type": "Dynamic Resolution Processing"}
+{"paperId": "3b4fa3c86ab02bb216a9d83085569dd5e9e21ccb", "year": 2024, "problem_focus": "PDF Conversion", "solution_type": "Open Source Package"}
+{"paperId": "440d7944dc701dbe4030d3fbad49036700fba788", "year": 2024, "problem_focus": "Vision Language Modeling", "solution_type": "Pretrained VLM"}
+{"paperId": "c948e2d00ac2628ed4098a009c67c81ea4cc00a2", "year": 2024, "problem_focus": "Visual Document Retrieval", "solution_type": "Vision Language Model"}
+{"paperId": "87c3b9e37b35912097cb8a9e5059bb0c4cc2e3d7", "year": 2025, "problem_focus": "Reward Granularity", "solution_type": "Data Curation"}
+{"paperId": "60ccc497e706c79ddb0d462030cc7e0bd427781f", "year": 2025, "problem_focus": "Agentic RL", "solution_type": "Literature Survey"}
+{"paperId": "9d5199546bfe6ec87eb58221e23d41be36b6d85c", "year": 2025, "problem_focus": "Reasoning Overthinking", "solution_type": "Stepwise Rewards"}
+{"paperId": "89a5223e14896e7404d8c2fbd246f989ab3bcaac", "year": 2025, "problem_focus": "Search Inefficiencies", "solution_type": "Reinforcement Learning"}
+{"paperId": "191cf833a0b9b5232ea34e055fe9ffc6b04decea", "year": 2025, "problem_focus": "LLM Hallucinations", "solution_type": "Reinforcement Learning"}
+{"paperId": "c4adaa35132733efc484b50fcd867a7da86b3f82", "year": 2025, "problem_focus": "RL LLM Agents", "solution_type": "Empirical Study"}
+{"paperId": "3a537f680591bb7d73ebdeeae5d3f3577e7fa6cc", "year": 2025, "problem_focus": "Redundant Retrievals", "solution_type": "Boundary Aware RL"}
+{"paperId": "61583512c4704120349a1a5f0acb14ee1d893e29", "year": 2025, "problem_focus": "Excessive Tool Calls", "solution_type": "RL Policy Optimization"}
+{"paperId": "e42054d042e2e5b3efe6e96cd6dd1c76ab3ca358", "year": 2025, "problem_focus": "tool reward design", "solution_type": "GRPO reward training"}
+{"paperId": "e0c33d7096a3767b595d2c3375be6daebd8dbc0d", "year": 2025, "problem_focus": "Tool Overuse", "solution_type": "Self-Aware Agent"}
+{"paperId": "61a955799c7429efabc46a60812ec13cb1b3fc26", "year": 2025, "problem_focus": "single retrieval", "solution_type": "iterative retrieval"}
+{"paperId": "a6782ec29a129088b5fa94f5fc20633163a5a10c", "year": 2025, "problem_focus": "Dynamic Retrieval", "solution_type": "Uncertainty Detection"}
+{"paperId": "f1d6bb6b8f0273986094b5e166538a980c674fea", "year": 2025, "problem_focus": "RAG Limitations", "solution_type": "Agentic RAG"}
+{"paperId": "d1932021a85b36144f6c355897b5ba55403751c8", "year": 2025, "problem_focus": "RAG Reasoning Limitations", "solution_type": "Trustworthy Process Rewarding"}
+{"paperId": "85dcdc3c6d6674e21a569c158eed8055bed4b19a", "year": 2025, "problem_focus": "Retrieval Inefficiency", "solution_type": "Adaptive Retrieval"}
+{"paperId": "785eeb07f7fb2dea4fa5bc160ceafc34147a964a", "year": 2024, "problem_focus": "Tool Abuse", "solution_type": "Calibration Framework"}
+{"paperId": "2a7720c878c20ed21608978e31507ca9d9936d1c", "year": 2024, "problem_focus": "LLM uncertainty", "solution_type": "adaptive retrieval"}
+{"paperId": "462d7a06a8f0c608a5bd79931cee067c7cd47902", "year": 2024, "problem_focus": "Adaptive RAG", "solution_type": "Inherent Control"}
+{"paperId": "1cc6cc4960f7df59e7813d9a8e11098d0a0d0720", "year": 2024, "problem_focus": "Retrieval Decisions", "solution_type": "Info Needs"}
+{"paperId": "35b142ea69598e6241f0011312128031df55895c", "year": 2024, "problem_focus": "Mathematical Reasoning", "solution_type": "Continued Pretraining"}
+{"paperId": "ef0e33fa685c8dc6b8199b199fd03e482089f5e7", "year": 2025, "problem_focus": "Sequential Query Processing", "solution_type": "Parallel Decomposition RL"}
+{"paperId": "10ab7d6caefec453d36640c7a839ed2080a2d060", "year": 2025, "problem_focus": "Long Horizon Search", "solution_type": "Asynchronous RL"}
+{"paperId": "b7015927974ae5994af8e479bf37f87b729a079d", "year": 2025, "problem_focus": "parallel reasoning termination", "solution_type": "semantic entropy"}
+{"paperId": "d8d8d50bde20280005a50ef9d0a89634dec20597", "year": 2025, "problem_focus": "single query limitations", "solution_type": "multi query parallelism"}
+{"paperId": "6101d3273f5f69a53c8c5999c4f66aff23a8209a", "year": 2025, "problem_focus": "Autoregressive Generation", "solution_type": "MapReduce Parallelism"}
+{"paperId": "0055c0e439e5185ac71cbed49f3bb619839899ad", "year": 2025, "problem_focus": "Reasoning Coordination", "solution_type": "Adaptive Parallel Reasoning"}
+{"paperId": "41d1ea36a9af136efc42f3c85516d00cc1d13458", "year": 2025, "problem_focus": "web browsing", "solution_type": "evaluation benchmark"}
+{"paperId": "4298a7bca88001f5df2d1ae15cca186d46271dc5", "year": 2025, "problem_focus": "Deep Research Scaling", "solution_type": "Real-world RL"}
+{"paperId": "a1675f47125aa409525c5f759b5e6bcc1c8831aa", "year": 2023, "problem_focus": "Retrieval Relevance", "solution_type": "Iterative Synergy"}
+{"paperId": "5aaec39784bb1791f0a1752621b4c0cc83ee4809", "year": 2025, "problem_focus": "Long Video Understanding", "solution_type": "Graph RAG"}
+{"paperId": "179424a9177b0ebb2e1729cedbc56264838ae458", "year": 2025, "problem_focus": "Temporal Grounding", "solution_type": "Reinforcement Learning"}
+{"paperId": "0632657e9c329f8fbf8eb2d9f733aefa09b0292b", "year": 2025, "problem_focus": "catastrophic forgetting", "solution_type": "reinforcement fine tuning"}
+{"paperId": "5507479066f8c79ee21025ded7a0547c07fcef6e", "year": 2025, "problem_focus": "Uniform Frame Sampling", "solution_type": "Query Aware Selection"}
+{"paperId": "ee59c51ae8d654645150bd86780b3211cc4f4ba7", "year": 2025, "problem_focus": "Video Temporal Grounding", "solution_type": "Generative MLLMs"}
+{"paperId": "821247d1e96d89e5c8df1118412b235a9fda0577", "year": 2025, "problem_focus": "closed source models", "solution_type": "open data models"}
+{"paperId": "ec3456950811ceb0bcb97601af57f812ece01744", "year": 2025, "problem_focus": "spatio-temporal perception", "solution_type": "reinforcement fine-tuning"}
+{"paperId": "a3cdf5d2d5c53370dd6173b509438481e32a0419", "year": 2025, "problem_focus": "video reasoning", "solution_type": "reinforcement learning"}
+{"paperId": "7837135c5d5b8c56881f5fba9b5c3c6c88f2bd36", "year": 2025, "problem_focus": "Temporal Video Grounding", "solution_type": "RL Post-Training"}
+{"paperId": "933e1246c24fed43eeb44e354796aa76c21746ca", "year": 2025, "problem_focus": "Long Video Tokens", "solution_type": "Keyframe Sampling"}
+{"paperId": "bba8cedcafbe2546b43c8a98ee1e0ae7e25c4eee", "year": 2025, "problem_focus": "Inefficient Frame Sampling", "solution_type": "M-LLM Frame Selector"}
+{"paperId": "f61cc9b5583c6295d5cd756ec0f34e4c003aab29", "year": 2025, "problem_focus": "Complex Visual Inputs", "solution_type": "Dynamic Resolution Processing"}
+{"paperId": "4b8588b56d5f0ffab3f19f7e90a9416f247b6f05", "year": 2025, "problem_focus": "Long Context Videos", "solution_type": "Retrieval Augmented Generation"}
+{"paperId": "6b5b910f03031a2b134c3152d368cf4231d408d4", "year": 2025, "problem_focus": "Temporal Grounding", "solution_type": "Preference Optimization"}
+{"paperId": "2eed1fad9bbf887d4395de40f20144c4fafefd7f", "year": 2025, "problem_focus": "LLM Reasoning", "solution_type": "Reinforcement Learning"}
+{"paperId": "985298bd0b6f4c84ab34bb15cfed0b092f43b83a", "year": 2024, "problem_focus": "Model Safety Risks", "solution_type": "Deliberative Alignment"}
+{"paperId": "b31335e597a9aa07d8f94b5355fb938548aa2b23", "year": 2024, "problem_focus": "Long Video Understanding", "solution_type": "Clue Grounded Benchmark"}
+{"paperId": "5f49ec9560ca9e03eff32a607f6caabc08f98926", "year": 2024, "problem_focus": "Multimodal Performance", "solution_type": "Scaling Strategies"}
+{"paperId": "d83e2f9b24ec92f5ff07420b665f07ff200e149a", "year": 2024, "problem_focus": "Long Video Understanding", "solution_type": "Spatiotemporal Compression"}
+{"paperId": "acd5445dfc6ff49622e5382fdb383472220d828f", "year": 2024, "problem_focus": "temporal grounding", "solution_type": "temporal modeling"}
+{"paperId": "1a71f7b216b710b936da666027014adb83af8e7a", "year": 2024, "problem_focus": "Visual Task Transfer", "solution_type": "Unified LMM"}
+{"paperId": "b0c47c96a2249db4c651d17689991ec42aa3b998", "year": 2024, "problem_focus": "Video Temporal Reasoning", "solution_type": "Benchmark Suite"}
+{"paperId": "d081584960c42f7793502bb496e46f682e3e43b3", "year": 2024, "problem_focus": "long video understanding", "solution_type": "context length transfer"}
+{"paperId": "94773f22b5befd0e167a7de525d29bec2b09937a", "year": 2024, "problem_focus": "visual grounding", "solution_type": "vision aggregator"}
+{"paperId": "74e0f1aa5aa3bda5991e421a9d168890ac7556fa", "year": 2024, "problem_focus": "Long Video Understanding", "solution_type": "Evaluation Benchmark"}
+{"paperId": "c6dd31c40836d616b50feab17aff569591c4262e", "year": 2024, "problem_focus": "multimodal understanding", "solution_type": "video LLM"}
+{"paperId": "22552dd0e7789f175a302055f06444a12e22b652", "year": 2024, "problem_focus": "MLLM Video Evaluation", "solution_type": "Evaluation Benchmark"}
+{"paperId": "f32b5b59fc4a988c49b112e4d4a06d684d4f117a", "year": 2024, "problem_focus": "Long-term Video Understanding", "solution_type": "Memory Bank"}
+{"paperId": "057fea4eb5bf72c923df2a00296f48a347863591", "year": 2024, "problem_focus": "Video Understanding", "solution_type": "Multimodal LLM"}
+{"paperId": "d068f7fbed51ffb542f7f54528955f48dace0934", "year": 2024, "problem_focus": "Temporal Localization", "solution_type": "Instructed Assistant"}
+{"paperId": "c811bedbe8f4c21d0cba9f9175f7c2eb203284a7", "year": 2024, "problem_focus": "long context", "solution_type": "multimodal models"}
+{"paperId": "eca8a3e6383e3618e0bc984382e08c09be3cca6c", "year": 2023, "problem_focus": "Long Video Understanding", "solution_type": "Multimodal LLM"}
+{"paperId": "17ff6a0844afe74796022e7aaf372553e9303d72", "year": 2023, "problem_focus": "Video Temporal Boundaries", "solution_type": "Three Stage Training"}
+{"paperId": "486c2df78cbb770a90a55f7fa3fe19102fba2c24", "year": 2023, "problem_focus": "Excessive Visual Tokens", "solution_type": "Dual Token Strategy"}
+{"paperId": "ea3448eb86a233189631d914721e587d45931b64", "year": 2023, "problem_focus": "Temporal Video Understanding", "solution_type": "Video Benchmark"}
+{"paperId": "107fb6eec2febbae12db29bf3e311aaf5680027c", "year": 2023, "problem_focus": "separate encodings", "solution_type": "unified representation"}
+{"paperId": "1ddbd08ad8cf22a5c66c4242194c4286328533bf", "year": 2023, "problem_focus": "vision language multitask", "solution_type": "task identifiers"}
+{"paperId": "f36c96827e629c86762bb96db70fab8f2660fc76", "year": 2023, "problem_focus": "Weak Visual Grounding", "solution_type": "Gaussian Mask Optimization"}
+{"paperId": "6f9b7c8cde1be2e62a503c31cac883c6d44c9d0d", "year": 2023, "problem_focus": "Long Video Understanding", "solution_type": "Sparse Memory"}
+{"paperId": "4c4d176c6e28f48041f215d563f6ee8633534cff", "year": 2023, "problem_focus": "Video Understanding", "solution_type": "Multimodal LLM"}
+{"paperId": "bf7025a2e5dbb3c09deae02a1aa98a256ca559e2", "year": 2023, "problem_focus": "Video Conversation", "solution_type": "Multimodal LLM"}
+{"paperId": "d48cb91b9e555194f7494c4d4bb9815021d3ee45", "year": 2023, "problem_focus": "video understanding", "solution_type": "LLM integration"}
+{"paperId": "ca6a2bc279be5a3349a22bfd6866ed633d18734b", "year": 2023, "problem_focus": "Multimodal Understanding", "solution_type": "LLM Alignment"}
+{"paperId": "a5036f31f0e629dc661f120b8c3b1f374d479ab8", "year": 2023, "problem_focus": "Multimodal Instruction Tuning", "solution_type": "GPT-4 Generated Data"}
+{"paperId": "3f5b31c4f7350dc88002c121aecbdc82f86eb5bb", "year": 2023, "problem_focus": "Pretraining Cost", "solution_type": "Bootstrapping Pretraining"}
+{"paperId": "e6810bcf0abfd5d559aa8c6664992ed1dd6c0138", "year": 2024, "problem_focus": "fine grained temporal", "solution_type": "query guided sampling"}
+{"paperId": "56238e34f905a76ea26ece18c23dc0e03be4c4e7", "year": 2024, "problem_focus": "Neural MI Evaluation", "solution_type": "Benchmark Suite"}
+{"paperId": "8a8eca2618b13a1581d9b49827572cffbc28b005", "year": 2024, "problem_focus": "Slow Sampling", "solution_type": "ReFlow Improvements"}
+{"paperId": "6adef6ea131e7b6e60bee09e7d95a95fac951c62", "year": 2024, "problem_focus": "Unpaired Translation", "solution_type": "Schrodinger Bridge Flow"}
+{"paperId": "b769565643cc6c36d9d3cf5ba48bc15e5a3c4dea", "year": 2024, "problem_focus": "Mutual Information Estimation", "solution_type": "Normalizing Flows"}
+{"paperId": "e959b547aad7777891b67a2863e39e9baf299f88", "year": 2024, "problem_focus": "Multivariate Dependencies", "solution_type": "Score Based Estimation"}
+{"paperId": "d3190f926126e414bfa2ea18deec0a665656d214", "year": 2024, "problem_focus": "Bridge Matching", "solution_type": "Optimal Parameterization"}
+{"paperId": "7b980b4e1c46b04e00ab0ef906baa3e2429ea557", "year": 2023, "problem_focus": "Noisy Diffusion Prior", "solution_type": "Schrodinger Bridge"}
+{"paperId": "6b3244d92c9af9ada85c4929403a4f8c4003f1a4", "year": 2023, "problem_focus": "coupling preservation", "solution_type": "drift augmentation"}
+{"paperId": "448cfe66236ce0cae83f0b2b2cb0db651979b48b", "year": 2023, "problem_focus": "PMI Profiles", "solution_type": "Bend Mix Models"}
+{"paperId": "cd05cdcee0c38216489ac3a192a26d60f2dc1867", "year": 2023, "problem_focus": "Mutual Information Estimation", "solution_type": "Neural Diffusion Models"}
+{"paperId": "0cd706d6175654ddeca3af48a42deefe71347182", "year": 2023, "problem_focus": "Complex SB Solvers", "solution_type": "Lightweight SB Solver"}
+{"paperId": "7198e6acc18981d8bd01ee2f904e53e73d2ad78d", "year": 2023, "problem_focus": "Non-noise inputs", "solution_type": "Diffusion bridges"}
+{"paperId": "4a6fc60ac2c69e9c34fc39073a7867c1c08560ec", "year": 2023, "problem_focus": "high dim dependence", "solution_type": "sliced mutual information"}
+{"paperId": "93cca81522fd4e11a89b59fa5f9030cd4556593e", "year": 2023, "problem_focus": "Retrosynthesis Planning", "solution_type": "Markov Bridges"}
+{"paperId": "a36eaec425c423c85923310a9c573ad2a8ff878b", "year": 2023, "problem_focus": "Conditional Independence Testing", "solution_type": "Normalizing Flows"}
+{"paperId": "38780dbcee61d67aeeb800d33eded440d7fcd32c", "year": 2023, "problem_focus": "Schrödinger Bridges", "solution_type": "Score Flow Matching"}
+{"paperId": "89e5426f2abecb211034851cbc5f4f4e1a0c8304", "year": 2023, "problem_focus": "MI Estimator Evaluation", "solution_type": "Benchmarking Platform"}
+{"paperId": "636a003ba2815342f10ee15b7850b4b2e7f0f28f", "year": 2023, "problem_focus": "Mutual Information Estimation", "solution_type": "Hybrid Method"}
+{"paperId": "0fddbd22dc5ba2820b4930d05f4738ca2da3e8d2", "year": 2023, "problem_focus": "Mutual Information Estimation", "solution_type": "f Divergence Derangements"}
+{"paperId": "fdb0f24fdf31b703921e4044ea1f55d82074b56f", "year": 2023, "problem_focus": "grounded dialog faithfulness", "solution_type": "PMI decoding"}
+{"paperId": "a0ba03e26658277b1b04c599cd8efbfdff3ba8d2", "year": 2023, "problem_focus": "High-dimensional MI", "solution_type": "Lossy Compression"}
+{"paperId": "7c33b6b0faba35fd56532bf2e5ef4f487365d054", "year": 2023, "problem_focus": "High-dimensional entropy estimation", "solution_type": "PCA dimensionality reduction"}
+{"paperId": "753d21e35f91097211147e8bf9efadea3f291dfb", "year": 2023, "problem_focus": "Schrodinger Bridge", "solution_type": "Diffusion Mixtures"}
+{"paperId": "7f91d6995fd80799006562be2220e9ff22f8707d", "year": 2023, "problem_focus": "Schrodinger Bridges", "solution_type": "Diffusion Matching"}
+{"paperId": "812fc76d4d475329377a223f4452cd492845ffc7", "year": 2023, "problem_focus": "Aligned DSBs", "solution_type": "h Transform"}
+{"paperId": "e18e7ad2b839a27da9f0f63e1b17aa4106027084", "year": 2023, "problem_focus": "Normalizing Flows", "solution_type": "PyTorch Package"}
+{"paperId": "3c8b92a8b6eee1377077ecfea95e53223845af20", "year": 2025, "problem_focus": "Tool-use uncertainty", "solution_type": "Agentic RL optimization"}
+{"paperId": "216fd8b8b8f5e7947f6bf1b121a394598934145c", "year": 2025, "problem_focus": "Web Navigation Uncertainty", "solution_type": "Post Training Methodology"}
+{"paperId": "d8cc743bc4f2e4f2fda4a7887b6ec5b213ae0d4b", "year": 2025, "problem_focus": "Web Agents", "solution_type": "Interaction Scaling"}
+{"paperId": "3557ade184b70202c33193e860de296a42d661d4", "year": 2025, "problem_focus": "Reasoning Search Interaction", "solution_type": "Multi Reward RL"}
+{"paperId": "4473f7186700c6fdc7b72bb798209e4aa32c09b5", "year": 2025, "problem_focus": "Information Seeking", "solution_type": "Reinforcement Learning"}
+{"paperId": "c67a16f1b60bdd5c0c3fdc201e1d88721cb86ba1", "year": 2025, "problem_focus": "Multi-hop Reasoning", "solution_type": "Multi-Agent RAG"}
+{"paperId": "47cb159c6da33fa630beb244099dd77d743d2091", "year": 2025, "problem_focus": "deep information seeking", "solution_type": "trajectory synthesis"}
+{"paperId": "ea9591cf281409ffcbc284129d52050fea9cc115", "year": 2025, "problem_focus": "GUI agent training", "solution_type": "replay policy optimization"}
+{"paperId": "a71c99d3836007721e8e6194f9c52f17ca77187d", "year": 2025, "problem_focus": "Long-context RAG", "solution_type": "Hierarchical Refinement"}
+{"paperId": "c778fad9acef0847c4f4e0f4ac033b7c4f1c217b", "year": 2025, "problem_focus": "Static Retrieval Limitations", "solution_type": "Reinforcement Learning Framework"}
+{"paperId": "6758a6db1bfb6ebc5134aea9ce0fc28dd2e031a4", "year": 2025, "problem_focus": "AI Agent Landscape", "solution_type": "Comprehensive Review"}
+{"paperId": "e7bf315327da6619462130c19771e5db896a2d86", "year": 2025, "problem_focus": "RAG Reasoning Synergy", "solution_type": "Systematic Review"}
+{"paperId": "f9aae0a851d4c58eebad0f48d4324f1bdb7232d4", "year": 2025, "problem_focus": "n-ary relations", "solution_type": "hypergraph RAG"}
+{"paperId": "57f0694199b43ccbba9c0d4224bebd450f7c3af8", "year": 2025, "problem_focus": "GUI Action Prediction", "solution_type": "Rule Based RL"}
+{"paperId": "a831fd6a128d6ceba352fd6757e4fe1603a2db2b", "year": 2025, "problem_focus": "RAG Reasoning", "solution_type": "MCTS RAG"}
+{"paperId": "d8deec80a4626d8a34b906dad99d1a2c23772031", "year": 2025, "problem_focus": "Long-Text Queries", "solution_type": "Dynamic Orchestration"}
+{"paperId": "225721f407a7a8cdefd4ba6bc61c43acba5a3b6a", "year": 2025, "problem_focus": "LLM Reasoning", "solution_type": "Reinforcement Learning"}
+{"paperId": "f2d0f3d47ae850f49a58f4977393bd0025af4bec", "year": 2024, "problem_focus": "RLHF Dataflow", "solution_type": "Hybrid Framework"}
+{"paperId": "61f8baae9aecadc8bed1ce263c32bd108b476ebd", "year": 2024, "problem_focus": "Unstructured Document Analysis", "solution_type": "Benchmark Suite"}
+{"paperId": "746b96ee17e329f1085a047116c05e12eaa3925a", "year": 2024, "problem_focus": "Query Ambiguity", "solution_type": "Query Refinement"}
+{"paperId": "d5d7b26dbdf09737878644530b226a79c9f43bfb", "year": 2024, "problem_focus": "Multi-Model Fine-Tuning", "solution_type": "Unified Framework"}
+{"paperId": "1e909e2a8cdacdcdff125ebcc566f37cb869a1c8", "year": 2023, "problem_focus": "LLM Hallucinations", "solution_type": "Survey Taxonomy"}
+{"paperId": "88884b8806262a4095036041e3567d450dba39f7", "year": 2023, "problem_focus": "LLM Hallucinations", "solution_type": "Active Retrieval"}
+{"paperId": "dd68e0654e7e7c4e9cb4ccda1279b2a82bd7416b", "year": 2024, "problem_focus": "LLM Training Efficiency", "solution_type": "Triton Kernels"}
+{"paperId": "2a3f83198ff20bb73cbcb3478a6e88d3a31e07d9", "year": 2024, "problem_focus": "Domain Generalization", "solution_type": "Distributionally Robust Optimization"}
+{"paperId": "d79927715a88825737d2ff44f70b1d6698e0bae9", "year": 2024, "problem_focus": "Reasoning Retrieval", "solution_type": "Retrieval Benchmark"}
+{"paperId": "b3fecc88d76a321a9f3d40050b6dad8da9aa95fc", "year": 2024, "problem_focus": "Padding Inefficiencies", "solution_type": "Masked Packing"}
+{"paperId": "de9f15655b268a052b94d15d23646758637d8cae", "year": 2024, "problem_focus": "Code Retrieval", "solution_type": "Benchmark Framework"}
+{"paperId": "ee8918225cc3c558b07cada34ac366a9dc081bdd", "year": 2024, "problem_focus": "Zero-shot Retrieval", "solution_type": "Prompted Representations"}
+{"paperId": "18594d3f15b39385bace39657d14f0c8c7479db1", "year": 2024, "problem_focus": "LLM Embeddings", "solution_type": "Unsupervised Adaptation"}
+{"paperId": "dba8ac91b0e6df8044ddf8d600eae534624e4fdb", "year": 2024, "problem_focus": "SPLADE baselines", "solution_type": "v3 models"}
+{"paperId": "85ceb93a797481b5203b36f4e77a0828107c42fd", "year": 2024, "problem_focus": "Multilingual Embeddings", "solution_type": "Contrastive Training"}
+{"paperId": "5cfa77bd7b328ee7606531d16dd1a61f35190507", "year": 2024, "problem_focus": "Decoder Overhead", "solution_type": "Bag of Word"}
+{"paperId": "88ca4ee548d07263386ca8e4effc4a001bb2716f", "year": 2023, "problem_focus": "text embeddings", "solution_type": "synthetic data"}
+{"paperId": "5fc1a3a49e8f1d106118b69d1d6be3b6caa23da0", "year": 2023, "problem_focus": "LLM Performance", "solution_type": "Pretrained Models"}
+{"paperId": "95dda1571f1a33245726fb53e9d5060ac7a0af25", "year": 2023, "problem_focus": "Chinese Embeddings", "solution_type": "Resource Package"}
+{"paperId": "83b90f4a0ae4cc214eb3cc140ccfef9cd99fac05", "year": 2023, "problem_focus": "KV Cache Waste", "solution_type": "Paged Attention"}
+{"paperId": "9e3facfdf48fc6fbdeab602647f360ceaf9c6313", "year": 2023, "problem_focus": "multilingual retrieval", "solution_type": "benchmark dataset"}
+{"paperId": "823ca4778e1027f2f0b356df051d762dcecaaba0", "year": 2023, "problem_focus": "Attention Bottleneck", "solution_type": "GPU Partitioning"}
+{"paperId": "fa0a537ae3bbf75d069b78fce2af2147f30f6eff", "year": 2023, "problem_focus": "SPLADE Representation", "solution_type": "Empirical Analyses"}
+{"paperId": "81e96e3c2565abae9b643d5443027b69522d4780", "year": 2023, "problem_focus": "Dense Retriever Efficiency", "solution_type": "Query Encoder Distillation"}
+{"paperId": "d0359d834e2d18a6aed634b085fa1cdc41559b2b", "year": 2023, "problem_focus": "Chinese Passage Ranking", "solution_type": "Benchmark Dataset"}
+{"paperId": "4be694b101230da39a035c0cf4ebb90aa569879c", "year": 2023, "problem_focus": "dense retrieval latency", "solution_type": "embedding alignment"}
+{"paperId": "57e849d0de13ed5f91d086936296721d4ff75a75", "year": 2023, "problem_focus": "Proprietary datasets", "solution_type": "Open models"}
+{"paperId": "0750a3c4581170928aa7169caf449ae15129b3d3", "year": 2025, "problem_focus": "deceased revival", "solution_type": "revival serum"}
+{"paperId": "dbeba509bdbda6e3696b5596a7f2d510508b21e1", "year": 2025, "problem_focus": "Inductive Tool Retrieval", "solution_type": "Logic Guided Bridging"}
+{"paperId": "f369bedc476451dd8d530e3d52300bc68f244666", "year": 2025, "problem_focus": "GraphRAG Limitations", "solution_type": "Dynamic Reasoning Graphs"}
+{"paperId": "2adeea94d79f479a8f81de61e1f08ba0a00ddea4", "year": 2025, "problem_focus": "reasoning hallucinations", "solution_type": "logic augmentation"}
+{"paperId": "7ed719bebe132d280bc437c04dfabe97cb6fe193", "year": 2025, "problem_focus": "Dynamic Updates", "solution_type": "Hierarchical LSH"}
+{"paperId": "937026a7f229377ab51452557a75aa4648c0cf40", "year": 2025, "problem_focus": "KG Reasoning Paths", "solution_type": "Path Distillation"}
+{"paperId": "e9fa27d3eab2c682afad207c6c35803a0656b6e6", "year": 2025, "problem_focus": "Knowledge Conflicts", "solution_type": "Conflict Modeling"}
+{"paperId": "7d03ca6b5062f11d7992f5fb77a6c81a9dbd3029", "year": 2025, "problem_focus": "KG Construction", "solution_type": "Schema Induction"}
+{"paperId": "680aeb24d20a4f2d10e45b9aa7f37b9a19a0e394", "year": 2025, "problem_focus": "MLLM Safety Evaluation", "solution_type": "Unified Benchmark"}
+{"paperId": "0acbaa06acee19890c6c457136ff68aae7c69a7f", "year": 2025, "problem_focus": "MLRM Safety", "solution_type": "Evaluation Toolkit"}
+{"paperId": "a7b77af6582d3ac66a6cb3d0c45e767be8f825d1", "year": 2025, "problem_focus": "Graph RAG Comparison", "solution_type": "Unified Framework"}
+{"paperId": "327067ead8c65d12aca2be732fdad310435c7127", "year": 2025, "problem_focus": "Schema Linking", "solution_type": "Knapsack Optimization"}
+{"paperId": "1a454582d3b3aaa6c6cd5b2be075958d13423f78", "year": 2025, "problem_focus": "RAG GraphRAG Comparison", "solution_type": "Systematic Evaluation"}
+{"paperId": "53d6719e20dec6af0b1f2de159f916efb545877b", "year": 2025, "problem_focus": "Long form Editing", "solution_type": "Autoregressive Editing"}
+{"paperId": "908d45b0d2b88ba72ee501c368eb618d29d61ce0", "year": 2025, "problem_focus": "RAG Limitations", "solution_type": "GraphRAG"}
+{"paperId": "dbf5054b6aa6ef75887174d0ea1f075974743765", "year": 2024, "problem_focus": "Specialized Knowledge Retrieval", "solution_type": "Ontology Grounded RAG"}
+{"paperId": "1ea143c34b9bc359780f79ba4d68dee68bcc1129", "year": 2024, "problem_focus": "Flat Representations", "solution_type": "Graph Retrieval"}
+{"paperId": "2f5c7a99445b73878b7c6e35a584ac30d9591d4a", "year": 2024, "problem_focus": "Entity Alignment", "solution_type": "Neuro-Symbolic Framework"}
+{"paperId": "125a9c020316341bde65ea374f19caf346cfecfa", "year": 2024, "problem_focus": "RAG Noise", "solution_type": "Graph RAG"}
+{"paperId": "0876202e04c47e591c8449e7050f3e094f0ab8aa", "year": 2024, "problem_focus": "ABSA Data Scarcity", "solution_type": "Iterative LLM Generation"}
+{"paperId": "4fff661078543f6ffb9fe2c0c04829a877f5cfa2", "year": 2024, "problem_focus": "Text to SQL", "solution_type": "LLM Approaches"}
+{"paperId": "9a51b92acd14b95c6195b9b0436f901b73bc1d3a", "year": 2024, "problem_focus": "Noisy LLM Annotations", "solution_type": "Active Learning Framework"}
+{"paperId": "4b465122275ad42c36e5cc151370c07569819b62", "year": 2023, "problem_focus": "LLM Hallucinations", "solution_type": "KG Prompting"}
+{"paperId": "6489640b1d30a8a3e7cb906bb6557f1ccd0d799d", "year": 2023, "problem_focus": "RALM Robustness", "solution_type": "Chain of Note"}
+{"paperId": "b47e96762351b2dbf7e863ece4640df6194bcc0c", "year": 2023, "problem_focus": "LLM hallucinations", "solution_type": "graph reasoning"}
+{"paperId": "50a89fa49f4f21adc08723335dd2325121362289", "year": 2025, "problem_focus": "Contextual Grounding", "solution_type": "Evaluation Framework"}
+{"paperId": "23506b44f1e5c1d0117d07ff1588a0b159296846", "year": 2025, "problem_focus": "RAG Hallucinations", "solution_type": "Semantic Entropy"}
+{"paperId": "6e656a4e3b8b0f0f78c11cd87673991eacbfe95f", "year": 2025, "problem_focus": "Hallucination Detection", "solution_type": "Steering Vector"}
+{"paperId": "271744b357177d9aa0370c40647a2fdda2a52139", "year": 2024, "problem_focus": "RAG Hallucinations", "solution_type": "Internal States"}
+{"paperId": "e37e0b8a320a8461075a102cffceb219751481b4", "year": 2024, "problem_focus": "Sequential Saturation", "solution_type": "Task Transition"}
+{"paperId": "f3658afcd181e4078e1e96ff86eac224fd92faab", "year": 2024, "problem_focus": "RAG Hallucinations", "solution_type": "Mechanistic Interpretability"}
+{"paperId": "648375ec8d90cb792de76030223539498612102e", "year": 2024, "problem_focus": "Model Hallucinations", "solution_type": "Entropy Probes"}
+{"paperId": "35a544ca04325006f7f2e2369d3e0aaa8ba36a07", "year": 2024, "problem_focus": "LLM Hallucinations", "solution_type": "Reference Checker"}
+{"paperId": "eb9c4a07a336e8deefe7b399c550d3af0241238e", "year": 2024, "problem_focus": "LLM Limitations", "solution_type": "Retrieval Augmentation"}
+{"paperId": "ab8e6df5001dbb9b48445220099425aff536b3e8", "year": 2024, "problem_focus": "Knowledge Conflicts", "solution_type": "Literature Survey"}
+{"paperId": "f62acb5a743ea4d47a045460a9ee346c2cec5068", "year": 2024, "problem_focus": "Hallucination Detection", "solution_type": "Internal States"}
+{"paperId": "4b580e434a222d031598f8a64c076c1f1954812e", "year": 2024, "problem_focus": "LLM Hallucinations", "solution_type": "Detection Mitigation"}
+{"paperId": "cfce709a65f90312d2bdc1a6cf0380c19becf694", "year": 2023, "problem_focus": "RAG Hallucinations", "solution_type": "Benchmark Corpus"}
+{"paperId": "2fae69cea48d332c5788537a0b5e9e76c10e3baf", "year": 2023, "problem_focus": "Hallucination Detection", "solution_type": "Uncertainty Detection"}
+{"paperId": "f406aceba4f29cc7cfbe7edb2f52f01374486589", "year": 2023, "problem_focus": "LLM Hallucinations", "solution_type": "Hidden State Classifier"}
+{"paperId": "38fcc3667a907d6c94267c674aad114aae68441e", "year": 2024, "problem_focus": "Context Compression", "solution_type": "Modality Fusion"}
+{"paperId": "c4aeec57b9ad4fa36cbd9bdad05dbbbd340183df", "year": 2024, "problem_focus": "retriever misalignment", "solution_type": "adaptive relevance labeling"}
+{"paperId": "80980cd10d19f021c14a6b7eee871b6a5d328024", "year": 2023, "problem_focus": "Context Length Limit", "solution_type": "Long Term Memory"}
+{"paperId": "2f7364d8e5cf94315bf8905f57de9c5543e9a4bf", "year": 2023, "problem_focus": "Context Window Limits", "solution_type": "Summary Vectors"}
+{"paperId": "e0384ba36555232c587d4a80d527895a095a9001", "year": 2023, "problem_focus": "LLM Hallucinations", "solution_type": "Evaluation Benchmark"}
+{"paperId": "e5c72b92c48d68594b290c84a8904da7c8335554", "year": 2023, "problem_focus": "LLM Hallucinations", "solution_type": "Knowledge Feedback Augmentation"}
+{"paperId": "d9b7a627485d0351048ef5793770108a9511ac16", "year": 2025, "problem_focus": "RAG Scalability", "solution_type": "Knowledge Distillation"}
+{"paperId": "18b4527c4da581e3ad1f7ad719e373aa297da60a", "year": 2025, "problem_focus": "Irrelevant Contexts", "solution_type": "Context Pruning"}
+{"paperId": "6bcd708d2e49b34f34f157daa6bf1c3e062f57c5", "year": 2024, "problem_focus": "LLM Inference", "solution_type": "KV Cache Management"}
+{"paperId": "650f7db2b37069614c0fb04ea77f099bb5d4efa5", "year": 2024, "problem_focus": "RAG Latency", "solution_type": "Precomputed KV Caches"}
+{"paperId": "bb8587e680bc3a432e22792604d12b34fd147c71", "year": 2024, "problem_focus": "RAG Prefilling Latency", "solution_type": "Block Attention"}
+{"paperId": "2e085c5bc9fb155d5b7e60b3072b7ba61b33dc7d", "year": 2024, "problem_focus": "Long Context Limits", "solution_type": "KV Cache Compression"}
+{"paperId": "0e2e91faa0409498f60b4c541eca87e41d7acd1e", "year": 2024, "problem_focus": "Prompt Compression Limits", "solution_type": "Rate Distortion Framework"}
+{"paperId": "7429fec29285ecc46113e05a5ab843f4036d620c", "year": 2024, "problem_focus": "Long RAG Contexts", "solution_type": "Context Embeddings"}
+{"paperId": "89d06465e506314dcf4723ee9667be23d87e0ebe", "year": 2024, "problem_focus": "Context Overload", "solution_type": "Active Compression"}
+{"paperId": "20a8a84db1ebf5a8b75525671f5baf431a32f1a3", "year": 2024, "problem_focus": "RAG Benchmarking", "solution_type": "Benchmarking Library"}
+{"paperId": "99161a4b8fd2c7e4b39c3782b41e86fcc45c0c59", "year": 2024, "problem_focus": "KV Cache Size", "solution_type": "L2 Norm Compression"}
+{"paperId": "5605e5bbe71a6d52be0930865f1635ed8644dea8", "year": 2023, "problem_focus": "reranking gap", "solution_type": "open source LLM"}
+{"paperId": "7848d4b4e6ba0897a85cebb6467e94eb0b60d583", "year": 2023, "problem_focus": "Irrelevant Contexts", "solution_type": "Context Filtering"}
+{"paperId": "a531e9a328ad1488567fa68c15d5bf30bfb90c78", "year": 2023, "problem_focus": "multi stage retrieval", "solution_type": "llm fine tuning"}

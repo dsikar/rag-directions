@@ -1,0 +1,52 @@
+[
+    {
+        "title": "AdaCache: Adaptive Caching and Context Augmentation for Efficient LLM Serving",
+        "found": false
+    },
+    {
+        "title": "AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations",
+        "found": false
+    },
+    {
+        "title": "AtlasKV: Augmenting LLMs with Billion-Scale Knowledge Graphs in 20GB VRAM",
+        "found": true,
+        "authors": [
+            {
+                "authorId": "2332517415",
+                "name": "Haoyu Huang"
+            },
+            {
+                "authorId": "2329077004",
+                "name": "Hong Ting Tsang"
+            },
+            {
+                "authorId": "145677395",
+                "name": "Jiaxin Bai"
+            },
+            {
+                "authorId": "2364360585",
+                "name": "Xi Peng"
+            },
+            {
+                "authorId": "2386931097",
+                "name": "Gong Zhang"
+            },
+            {
+                "authorId": "2275626612",
+                "name": "Yangqiu Song"
+            }
+        ],
+        "abstract": "Retrieval-augmented generation (RAG) has shown some success in augmenting large language models (LLMs) with external knowledge. However, as a non-parametric knowledge integration paradigm for LLMs, RAG methods heavily rely on external retrieval modules and the retrieved textual context prior. Especially for very large scale knowledge augmentation, they would introduce substantial inference latency due to expensive searches and much longer relevant context. In this paper, we propose a parametric knowledge integration method, called \textbf{AtlasKV}, a scalable, effective, and general way to augment LLMs with billion-scale knowledge graphs (KGs) (e.g. 1B triples) using very little GPU memory cost (e.g. less than 20GB VRAM). In AtlasKV, we introduce KG2KV and HiKVP to integrate KG triples into LLMs at scale with sub-linear time and memory complexity. It maintains strong knowledge grounding and generalization performance using the LLMs'inherent attention mechanism, and requires no external retrievers, long context priors, or retraining when adapting to new knowledge.",
+        "references": [
+            {
+                "paperId": "e30c2fee3befe8b1b2dff1e1d84020d82758071d",
+                "title": "LeanRAG: Knowledge-Graph-Based Generation with Semantic Aggregation and Hierarchical Retrieval"
+            },
+            {
+                "paperId": "78ee2f9ecf1774d1777e54a3b86e1ac94ade06c7",
+                "title": "Memory Decoder: A Pretrained, Plug-and-Play Memory for Large Language Models"
+            }
+        ],
+        "url": "https://www.semanticscholar.org/paper/b0f9963c8a274e8a3b44e3ca51547e9368ee8343"
+    }
+]

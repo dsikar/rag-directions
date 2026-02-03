@@ -1,0 +1,73 @@
+Title
+AdaCache: Adaptive Caching and Context Augmentation for Efficient LLM Serving
+AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations
+AtlasKV: Augmenting LLMs with Billion-Scale Knowledge Graphs in 20GB VRAM
+Attributing Response to Context: A Jensen�Shannon Divergence Driven Mechanistic Study of Context Attribution in Retrieval-Augmented Generation
+Automated Formalization via Conceptual Retrieval-Augmented LLMs
+Beyond RAG vs. Long-Context: Learning Distraction-Aware Retrieval for Efficient Knowledge Grounding
+BrowseNet: Knowledge Graph-Based Associative Memory for Contextual Information Retrieval
+CFT-RAG: An Entity Tree Based Retrieval Augmented Generation Algorithm With Cuckoo Filter
+ChronoPlay: A Framework for Modeling Dual Dynamics and Authenticity in Game RAG Benchmarks
+CLAUSE: Agentic Neuro-Symbolic Knowledge Graph Reasoning via Dynamic Learnable Context Engineering
+Completing Missing Annotation: Multi-Agent Debate for Accurate and Scalable Relevant Assessment for IR Benchmarks
+Copy-Paste to Mitigate Large Language Model Hallucinations
+Counterfactual Reasoning for Retrieval-Augmented Generation
+DeepRAG: Thinking to Retrieve Step by Step for Large Language Models
+Demystifying Deep Search: A Holistic Evaluation with Hint-free Multi-Hop Questions and Factorised Metrics
+Distill-SynthKG: Distilling Knowledge Graph Synthesis Workflow for Improved Coverage and Efficiency
+EIGEN-1: Adaptive Multi-Agent Scientific Reasoning with Monitor-based RAG
+Embedding-Based Context-Aware Reranker
+Erase to Improve: Erasable Reinforcement Learning for Search-Augmented LLMs
+Error Notebook-Guided, Training-Free Part Retrieval in 3D CAD Assemblies via Vision-Language Models
+EVALUATING MEMORY IN LLM AGENTS VIA INCREMENTAL MULTI-TURN INTERACTIONS
+FilMaster: Bridging Cinematic Principles and Generative AI for Automated Film Generation
+Fine-Grained Privacy Extraction from Retrieval-Augmented Generation Systems by Exploiting Knowledge Asymmetry
+FrugalRAG: Less is More in RL Finetuning for Multi-hop Question Answering
+"Frustratingly Simple Retrieval Improves Challenging, Reasoning-Intensive Benchmarks"
+GPS: Directed Acyclic Graph guided Proactive Information Seeking in Large Language Models
+G-reasoner: Foundation Models for Unified Reasoning over Graph-structured Knowledge
+GRO-RAG: Gradient-aware Re-rank Optimization for Multi-source Retrieval-Augmented Generation
+Guided Query Refinement: Multimodal Hybrid Retrieval with Test-Time Optimization
+HiPRAG: Hierarchical Process Rewards for Efficient Agentic Retrieval Augmented Generation
+Hybrid Deep Searcher: Scalable Parallel and Sequential Search Reasoning
+ImageRAG: Dynamic Image Retrieval for Reference-Guided Image Generation
+Improving Attributed Long-form Question Answering with Intent Awareness
+InfoBRIDGE: MUTUAL INFORMATION ESTIMATION VIA BRIDGE MATCHING
+"Interact-RAG: Reason and Interact with the Corpus, Beyond Black-Box Retrieval"
+LightRetriever: A LLM-based Text Retrieval Architecture with Extremely Faster Query Inference
+LinearRAG: Linear Graph Retrieval Augmented Generation on Large-scale Corpora
+LUMINA: Detecting Hallucinations in RAG System with Context�Knowledge Signals
+MathNet: A Global Multimodal Benchmark for Mathematical Reasoning and Retrieval
+MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains
+MLP Memory: A Retriever-Pretrained Memory for Large Language Models
+"Not Search, But Scan: Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning"
+OSCAR: Online Soft Compression for RAG
+Parameters vs. Context: Fine-Grained Control of Knowledge Reliance in Language Models
+PerFit: Exploring Personalization Shifts in Representation Space of LLMs
+Pisces: Cryptography-based Private Retrieval-Augmented Generation with Dual-Path Retrieval
+Q-RAG: Long Context Multi?Step Retrieval via Value?Based Embedder Training
+Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees
+Query-Level Uncertainty in Large Language Models
+R4: Nested Reasoning-Retrieval for Reward Modeling in Role-Playing Agents
+parameters vs. Context: Fine-Grained Control of Knowledge Reliance in Language Models
+RAVENEA: A Benchmark for Multimodal Retrieval-Augmented Visual Culture Understanding
+RESCUE: Retrieval Augmented Secure Code Generation
+Resisting Contextual Interference in RAG via Parametric-Knowledge Reinforcement
+Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts
+Retro*: Optimizing LLMs for Reasoning-Intensive Document Retrieval
+Safeguarding Multimodal Knowledge Copyright in the RAG-as-a-Service Environment
+Search Self-Play: Pushing the Frontier of Agent Capability without Supervision
+Silent Leaks: Implicit Knowledge Extraction Attack on RAG Systems
+SmartChunk Retrieval: Query-Aware Chunk Compression with Planning for Efficient Document RAG
+SynthWorlds: Controlled Parallel Worlds for Disentangling Reasoning and Knowledge in Language Models
+TFHE-Coder: Evaluating LLM Agents for secure Fully Homomorphic Encryption Code Generation
+Token-Guard: Towards Token-Level Hallucination Control via Self-Checking Decoding
+Topology of Reasoning: Retrieved Cell Complex-Augmented Generation for Textual Graph Question Answering
+Toward Faithful Retrieval-Augmented Generation with Sparse Autoencoders
+Towards Knowledge?and?Data?Driven Organic Reaction Prediction: RAG?Enhanced and Reasoning?Powered Hybrid System with LLMs
+Uncertainty as Feature Gaps: Epistemic Uncertainty Quantification of LLMs in Contextual Question-Answering
+UNIFIED MULTI-MODAL INTERACTIVE & REACTIVE 3D MOTION GENERATION VIA RECTIFIED FLOW
+Vertically Unified Agents for Graph Retrieval-Augmented Complex Reasoning
+Welfarist Formulations for Diverse Similarity Search
+When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation
+Your Language Model Secretly Contains Personality Subnetworks
